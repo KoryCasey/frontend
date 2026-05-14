@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shadowskings</title>
+
+    <!-- ========================= -->
+    <!-- GLOBAL STYLES -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/global/base.css" />
+    <link rel="stylesheet" href="css/global/panel.css" />
+    <link rel="stylesheet" href="css/global/buttons.css" />
+
+    <!-- ========================= -->
+    <!-- LOGIN + ACCOUNT CREATION -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/login/loginPanel.css" />
+    <link rel="stylesheet" href="css/login/raceSelectionPanel.css" />
+    <link rel="stylesheet" href="css/login/createAccountPanel.css" />
+
+    <!-- ========================= -->
+    <!-- THRONE + SHADOW NETWORK -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/throne/thronePanel.css" />
+    <link rel="stylesheet" href="css/shadowNetwork/shadowNetworkPanel.css" />
+
+    <!-- ========================= -->
+    <!-- HEROES -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/heroes/heroesPanel.css" />
+    <link rel="stylesheet" href="css/heroes/inventoryPanel.css" />
+
+    <!-- ========================= -->
+    <!-- QUESTS + COMBAT -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/quests/questsPanel.css" />
+    <link rel="stylesheet" href="css/combat/combatPanel.css" />
+    <link rel="stylesheet" href="css/combat/battleReportPanel.css" />
+
+    <!-- ========================= -->
+    <!-- ARMIES -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/armies/armiesPanel.css" />
+
+    <!-- ========================= -->
+    <!-- TACTICAL COMBAT -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/tacticalCombat/tacticalCombatPanel.css" />
+
+    <!-- ========================= -->
+    <!-- COMBAT HUB -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/combatHub/combatHub.css" />
+
+    <!-- ========================= -->
+    <!-- FACTIONS -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/factions/factionsPanel.css" />
+    <link rel="stylesheet" href="css/factions/manageFactionPanel.css" />
+
+    <!-- ========================= -->
+    <!-- OTHER SYSTEMS -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/knownKingdoms/kingdomsPanel.css" />
+    <link rel="stylesheet" href="css/reports/reportsPanel.css" />
+    <link rel="stylesheet" href="css/market/marketPanel.css" />
+    <link rel="stylesheet" href="css/market/marketListingsPanel.css" />
+    <link rel="stylesheet" href="css/research/researchPanel.css" />
+
+    <!-- ========================= -->
+    <!-- KEEP SYSTEM -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/keep/keepPanel.css" />
+    <link rel="stylesheet" href="css/keep/castlePanel.css" />
+    <link rel="stylesheet" href="css/keep/towerPanel.css" />
+    <link rel="stylesheet" href="css/keep/mageTowerPanel.css" />
+    <link rel="stylesheet" href="css/keep/wallsPanel.css" />
+    <link rel="stylesheet" href="css/keep/keepUpgradesPanel.css" />
+    <link rel="stylesheet" href="css/keep/jailPanel.css" />
+
+    <!-- ========================= -->
+    <!-- ARCANE -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/arcane/arcanePanel.css" />
+
+    <!-- ========================= -->
+    <!-- COMMUNICATION -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/communication/chat.css" />
+
+    <!-- ========================= -->
+    <!-- MAP / SEAT PANEL -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="css/map/seatPanel.css" />
+</head>
+
+<body>
+
+<div id="app"></div>
+
+<!-- ========================= -->
+<!-- SEAT PANEL HTML -->
+<!-- ========================= -->
+<div id="seat-panel">
+    <div class="seat-panel-header">
+        <span id="seat-panel-title">Seat</span>
+        <button onclick="SeatPanel.hide()">X</button>
+    </div>
+
+    <div class="seat-section">
+        <div class="seat-section-title">Owner</div>
+        <div>Player: <span id="seat-owner-player"></span></div>
+        <div>Faction: <span id="seat-owner-faction"></span></div>
+        <div>House: <span id="seat-owner-house"></span></div>
+        <button class="seat-message-btn">Message</button>
+    </div>
+
+    <div class="seat-section">
+        <div class="seat-section-title">Stationed Forces</div>
+        <button id="seat-select-all">Select All</button>
+
+        <div class="seat-subtitle">Heroes</div>
+        <div id="seat-heroes-list"></div>
+
+        <div class="seat-subtitle">Troops</div>
+        <div id="seat-troops-list"></div>
+    </div>
+
+    <div class="seat-section">
+        <div class="seat-section-title">Actions</div>
+        <button id="seat-action-attack">Attack</button>
+        <button id="seat-action-recall">Recall Troops</button>
+        <button id="seat-action-unassign">Unassign Hero</button>
+    </div>
+
+    <div class="seat-footer">
+        (Defends automatically with stationed troops)
+    </div>
+</div>
+
+<!-- ========================= -->
+<!-- CORE SYSTEMS -->
+<!-- ========================= -->
+<script src="ui/core/overlay.js"></script>
+<script src="ui/core/PanelManager.js"></script>
+<script src="ui/core/PlayerPlacementEngine.js"></script>
+
+<!-- KEEP ENGINES -->
+<script src="ui/core/CastleEngine.js"></script>
+<script src="ui/core/MageTowerEngine.js"></script>
+
+<!-- POLITICAL ENGINES -->
+<script src="ui/core/HouseEngine.js"></script>
+<script src="ui/core/WarlordEngine.js"></script>
+<script src="ui/core/FactionEngine.js"></script>
+<script src="ui/core/ElectionEngine.js"></script>
+<script src="ui/core/ShadowNetworkEngine.js"></script>
+
+<!-- GAME ENGINE -->
+<script src="ui/core/GameEngine.js"></script>
+<script src="ui/core/loader.js"></script>
+<script src="ui/core/saveHandlers.js"></script>
+<script src="ui/core/SaveSystem.js"></script>
+
+<!-- ========================= -->
+<!-- LOGIN SYSTEM -->
+<!-- ========================= -->
+<script src="ui/loginPanel/loginPanel.js"></script>
+<script src="ui/loginPanel/createAccountPanel.js"></script>
+<script src="ui/loginPanel/raceSelectionPanel.js"></script>
+
+<!-- ========================= -->
+<!-- THRONE -->
+<!-- ========================= -->
+<script src="ui/throne/thronePanel.js"></script>
+
+<!-- ========================= -->
+<!-- SHADOW NETWORK -->
+<!-- ========================= -->
+<script src="ui/shadowNetwork/shadowNetworkPanel.js"></script>
+
+<!-- ========================= -->
+<!-- HERO SYSTEM -->
+<!-- ========================= -->
+<script src="ui/heroes/HeroSlotMap.js"></script>
+<script src="ui/heroes/GearStatCalculator.js"></script>
+<script src="ui/heroes/StatBarRenderer.js"></script>
+<script src="ui/heroes/HeroAbilities.js"></script>
+<script src="ui/core/HeroesDashboardEngine.js"></script>
+<script src="ui/heroes/heroesPanel.js"></script>
+<script src="ui/heroes/inventoryPanel.js"></script>
+
+<!-- ========================= -->
+<!-- QUESTS + COMBAT -->
+<!-- ========================= -->
+<script src="ui/quests/questData.js"></script>
+<script src="ui/quests/questsPanel.js"></script>
+<script src="ui/combat/abilities.js"></script>
+<script src="ui/combat/difficulty.js"></script>
+<script src="ui/combat/HeroCombatAdapter.js"></script>
+<script src="ui/combat/EnemyDatabase.js"></script>
+<script src="ui/combat/partyCombatEngine.js"></script>
+<script src="ui/quests/questCombat.js"></script>
+<script src="ui/combat/QuestCombatUI.js"></script>
+<script src="ui/combat/CombatPanel.js"></script>
+<script src="ui/combat/battleReportPanel.js"></script>
+
+<!-- ========================= -->
+<!-- ARMIES -->
+<!-- ========================= -->
+<script src="ui/armies/armiesPanel.js"></script>
+
+<!-- ========================= -->
+<!-- ARCANE -->
+<!-- ========================= -->
+<script src="data/arcane/ArcaneData.js"></script>
+<script src="ui/arcane/ArcaneFX.js"></script>
+<script src="ui/arcane/arcanePanel.js"></script>
+
+<!-- ========================= -->
+<!-- KINGDOMS + REPORTS -->
+<!-- ========================= -->
+<script src="ui/knownKingdoms/kingdomsPanel.js"></script>
+<script src="ui/reports/reportsPanel.js"></script>
+
+<!-- ========================= -->
+<!-- MARKET + RESEARCH -->
+<!-- ========================= -->
+<script src="ui/market/marketPanel.js"></script>
+<script src="ui/market/marketListingsPanel.js"></script>
+<script src="ui/research/researchPanel.js"></script>
+
+<!-- ========================= -->
+<!-- FACTIONS -->
+<!-- ========================= -->
+<script src="ui/factions/housesPanel.js?v=1"></script>
+<script src="ui/factions/houses/housesOverview.js?v=1"></script>
+<script src="ui/factions/createFactionPanel.js?v=1"></script>
+<script src="ui/factions/factionsPanel.js?v=1"></script>
+<script src="ui/factions/elections/officerGeneralPanel.js?v=1"></script>
+<script src="ui/factions/elections/generalMarshalPanel.js?v=1"></script>
+<script src="ui/factions/elections/marshalWarlordPanel.js?v=1"></script>
+
+<!-- ========================= -->
+<!-- KEEP SYSTEM -->
+<!-- ========================= -->
+<script src="ui/keep/keep/keepPanel.js"></script>
+<script src="ui/keep/castle/castlePanel.js"></script>
+<script src="ui/keep/tower/towerPanel.js"></script>
+<script src="ui/keep/mageTower/mageTowerPanel.js"></script>
+<script src="ui/keep/walls/wallsPanel.js"></script>
+<script src="ui/keep/upgrades/keepUpgradesPanel.js"></script>
+<script src="ui/keep/jail/jailPanel.js"></script>
+
+<!-- ========================= -->
+<!-- COMBAT HUB -->
+<!-- ========================= -->
+<script src="ui/combatHub/combatHub.js"></script>
+
+<!-- ========================= -->
+<!-- RACE DATA -->
+<!-- ========================= -->
+<script src="data/races/raceDetails.js"></script>
+<script src="ui/shared/RaceTroopGenerator.js"></script>
+
+<!-- ========================= -->
+<!-- TACTICAL COMBAT -->
+<!-- ========================= -->
+<script src="ui/tacticalCombat/TroopsModule.js"></script>
+<script src="ui/tacticalCombat/TrainingModule.js"></script>
+<script src="ui/tacticalCombat/OperationsModule.js"></script>
+<script src="ui/tacticalCombat/TacticalCombatPanel.js"></script>
+
+<!-- ========================= -->
+<!-- WORLD MAP SYSTEM -->
+<!-- ========================= -->
+<script src="ui/map/worldMapState.js"></script>
+<script src="ui/map/worldMapLoader.js"></script>
+<script src="ui/map/seatPlacement.js"></script>
+<script src="ui/map/SeatPanel.js"></script>
+<script src="ui/map/tileSystem.js"></script>
+<script src="ui/map/TreeSystem.js"></script>
+
+<!-- MISSION ENGINES -->
+<script src="ui/core/ReportEngine.js"></script>
+<script src="ui/map/ScoutEngine.js"></script>
+<script src="ui/map/LootEngine.js"></script>
+<script src="ui/map/SabotageEngine.js"></script>
+<script src="ui/map/WorldCombatEngine.js"></script>
+<script src="ui/map/ThiefEngine.js"></script>
+
+<!-- MAP ENGINE -->
+<script src="ui/map/MapUnits.js"></script>
+<script src="ui/map/worldMapRefresh.js"></script>
+<script src="ui/map/mapEngine.js"></script>
+
+<!-- MAP OVERLAY -->
+<script src="ui/overlays/map/selection.js"></script>
+<script src="ui/overlays/map/tooltip.js"></script>
+<script src="ui/overlays/map/MapActionController.js"></script>
+<script src="ui/overlays/map/MapActionBar.js"></script>
+<script src="ui/overlays/map/inputHandler.js"></script>
+<script src="ui/overlays/map/mapOverlay.js"></script>
+
+<!-- WORLD RENDERER -->
+<script src="ui/render/worldRenderer.js"></script>
+
+<!-- STASH SYSTEM -->
+<script src="ui/Stash/stash.js"></script>
+
+<!-- COMMUNICATION -->
+<script src="ui/communication/factionChatPanel.js"></script>
+<script src="ui/communication/officerChatPanel.js"></script>
+<script src="ui/communication/houseChatPanel.js"></script>
+<script src="ui/communication/diplomacyChatPanel.js"></script>
+
+<!-- CAMERA RESTORE -->
+<script>
+document.addEventListener("WorldReady", () => {
+    if (window.__lastSavedCamera && window.worldMapState?.camera) {
+        worldMapState.camera.x = window.__lastSavedCamera.x;
+        worldMapState.camera.y = window.__lastSavedCamera.y;
+        worldMapState.camera.zoom = window.__lastSavedCamera.zoom;
+    }
+});
+</script>
+
+</body>
+</html>

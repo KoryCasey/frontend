@@ -1,0 +1,73 @@
+<!-- REQUIRED JS FILES FOR ARMY OVERVIEW -->
+<script src="ui/armies/ArmyPanelElements.js"></script>
+<script src="ui/armies/ArmyPanelRenderer.js"></script>
+<script src="ui/armies/armiesPanel.js"></script>
+
+<div id="armies-panel" class="army-panel">
+
+    <div class="army-header">
+        <h2>Army Overview</h2>
+        <button id="army-refresh-btn" class="army-refresh-btn">Refresh Overview</button>
+    </div>
+
+    <!-- TROOP SUMMARY -->
+    <div class="army-section">
+        <h3>Troop Summary</h3>
+        <div id="army-troop-summary" class="army-box">
+            <div class="army-empty">No troop data available.</div>
+        </div>
+    </div>
+
+    <!-- AGENT SUMMARY (THIEVES & SABOTEURS) -->
+    <div class="army-section">
+        <h3>Agents</h3>
+        <div id="army-agent-summary" class="army-box">
+            <div class="army-empty">No agent data available.</div>
+        </div>
+    </div>
+
+    <!-- HERO SUMMARY -->
+    <div class="army-section">
+        <h3>Heroes</h3>
+        <div id="army-hero-summary" class="army-box">
+            <div class="army-empty">No hero data available.</div>
+        </div>
+    </div>
+
+    <!-- ACTIVE MISSIONS -->
+    <div class="army-section">
+        <h3>Active Missions</h3>
+        <div id="army-missions" class="army-box army-missions-list">
+            <div class="army-empty">No active missions.</div>
+        </div>
+    </div>
+
+    <!-- ARMY STRENGTH -->
+    <div class="army-section">
+        <h3>Army Strength</h3>
+        <div id="army-strength" class="army-box">
+            <div class="army-empty">No strength data available.</div>
+        </div>
+    </div>
+
+    <!-- UPKEEP -->
+    <div class="army-section">
+        <h3>Upkeep</h3>
+        <div id="army-upkeep" class="army-box">
+            <div class="army-empty">No upkeep data available.</div>
+        </div>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="army-section">
+        <h3>Army Actions</h3>
+        <div id="army-actions" class="army-box">
+            <div class="army-actions">
+                <button id="army-recall-heroes-btn">Recall All Heroes</button>
+                <button id="army-recall-agents-btn">Recall All Agents</button>
+                <button id="army-cleanup-btn">Disband Empty Stacks</button>
+            </div>
+        </div>
+    </div>
+
+</div>

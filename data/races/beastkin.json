@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_BEASTKIN",
+  "name": "Beastkin",
+  "portrait": "beastkin_hero.png",
+
+  "description": "Savage warriors shaped by primal instincts and the untamed wilds.",
+  "identity": "High‑morale frontline race with ferocity‑based damage spikes and strong physical resilience.",
+
+  "specialAbilities": [
+    "Primal Roar – Boosts morale and attack for nearby allies at battle start.",
+    "Blood Hunt – Increased damage against weakened enemies.",
+    "Pack Instinct – Gains bonuses when multiple Beastkin units are deployed together."
+  ],
+
+  "passiveTraits": [
+    "Ferocity",
+    "Heightened Senses",
+    "Wild Resilience"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "beastkin_t1",
+      "name": "Feral Cub",
+      "category": "infantry",
+      "element": "earth",
+      "baseStats": {
+        "attack": 11,
+        "defense": 7,
+        "speed": 8,
+        "magicPower": 2,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 45,
+        "mana": 5
+      },
+      "lore": "Young but fierce fighters who rely on instinct and raw aggression to overwhelm foes."
+    },
+
+    "tier2": {
+      "id": "beastkin_t2",
+      "name": "Clawstrider",
+      "category": "skirmisher",
+      "element": "earth",
+      "baseStats": {
+        "attack": 18,
+        "defense": 12,
+        "speed": 12,
+        "magicPower": 4,
+        "morale": 15
+      },
+      "trainCost": {
+        "gold": 115,
+        "mana": 18
+      },
+      "lore": "Swift hunters who dart between enemy lines, striking with razor‑sharp claws and coordinated pack tactics."
+    },
+
+    "tier3": {
+      "id": "beastkin_t3",
+      "name": "Shaman of the Wilds",
+      "category": "caster",
+      "element": "earth",
+      "baseStats": {
+        "attack": 9,
+        "defense": 10,
+        "speed": 9,
+        "magicPower": 24,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 165,
+        "mana": 60
+      },
+      "lore": "Mystics who channel the spirits of the forest, empowering allies and unleashing primal magic."
+    },
+
+    "tier4": {
+      "id": "beastkin_t4",
+      "name": "Direfang Champion",
+      "category": "heavy",
+      "element": "earth",
+      "baseStats": {
+        "attack": 28,
+        "defense": 26,
+        "speed": 8,
+        "magicPower": 8,
+        "morale": 24
+      },
+      "trainCost": {
+        "gold": 310,
+        "mana": 70
+      },
+      "lore": "Massive warriors clad in bone‑reinforced armor, feared for their unstoppable charges."
+    },
+
+    "mythic": {
+      "id": "beastkin_mythic",
+      "name": "Primeval Behemoth",
+      "category": "mythic",
+      "element": "earth",
+      "baseStats": {
+        "attack": 42,
+        "defense": 38,
+        "speed": 10,
+        "magicPower": 20,
+        "morale": 32
+      },
+      "trainCost": {
+        "gold": 820,
+        "mana": 210
+      },
+      "lore": "A colossal embodiment of the wilds, its roar alone can shatter enemy morale and send armies fleeing."
+    }
+  }
+}

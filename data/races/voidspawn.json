@@ -1,0 +1,117 @@
+{
+  "id": "RACE_VOIDSPAWN",
+  "name": "Voidspawn",
+  "portrait": "voidspawn_hero.png",
+
+  "description": "Entities born of the cosmic void, warping reality and unraveling life with entropy and distortion.",
+  "identity": "Entropy‑based disruptors with anti‑magic, reality distortion, and unpredictable stat surges.",
+
+  "specialAbilities": [
+    "Entropy Lash – Deals damage that ignores a portion of armor and corrodes defenses over time.",
+    "Null Distortion – Reduces enemy spell potency and may interrupt casting.",
+    "Warp Presence – Enemies near Voidspawn suffer reduced accuracy and morale."
+  ],
+
+  "passiveTraits": [
+    "Void Affinity",
+    "Anti‑Magic Field",
+    "Unstable Essence"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "voidspawn_t1",
+      "name": "Fragmented Wisp",
+      "category": "skirmisher",
+      "element": "void",
+      "baseStats": {
+        "attack": 9,
+        "defense": 6,
+        "speed": 12,
+        "magicPower": 8,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 14
+      },
+      "lore": "Small shards of void‑essence that flicker unpredictably, phasing in and out of reality as they strike."
+    },
+
+    "tier2": {
+      "id": "voidspawn_t2",
+      "name": "Abyssal Stalker",
+      "category": "infantry",
+      "element": "void",
+      "baseStats": {
+        "attack": 18,
+        "defense": 12,
+        "speed": 11,
+        "magicPower": 12,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 150,
+        "mana": 28
+      },
+      "lore": "Predatory void creatures that distort space around them, making their movements erratic and hard to predict."
+    },
+
+    "tier3": {
+      "id": "voidspawn_t3",
+      "name": "Voidweaver",
+      "category": "caster",
+      "element": "void",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 10,
+        "magicPower": 34,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 210,
+        "mana": 90
+      },
+      "lore": "Spellcasters who unravel magic itself, twisting spells, corrupting energies, and bending the flow of battle."
+    },
+
+    "tier4": {
+      "id": "voidspawn_t4",
+      "name": "Realitybreaker",
+      "category": "heavy",
+      "element": "void",
+      "baseStats": {
+        "attack": 28,
+        "defense": 26,
+        "speed": 10,
+        "magicPower": 20,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 110
+      },
+      "lore": "Massive void entities whose presence fractures the battlefield, weakening the fabric of reality around them."
+    },
+
+    "mythic": {
+      "id": "voidspawn_mythic",
+      "name": "Eternal Null Titan",
+      "category": "mythic",
+      "element": "void",
+      "baseStats": {
+        "attack": 40,
+        "defense": 36,
+        "speed": 14,
+        "magicPower": 46,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 320
+      },
+      "lore": "A colossal manifestation of the void whose entropy field unravels magic, matter, and will itself."
+    }
+  }
+}

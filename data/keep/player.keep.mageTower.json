@@ -1,0 +1,86 @@
+{
+    "buildings": [
+        {
+            "id": "mana_well",
+            "name": "Mana Well",
+            "level": 1,
+            "description": "A deep arcane reservoir that increases natural mana regeneration.",
+            "effect": "+2 Mana Regen per level",
+            "cost": 400,
+            "time": 25
+        },
+        {
+            "id": "arcane_library",
+            "name": "Arcane Library",
+            "level": 1,
+            "description": "A repository of ancient tomes that accelerates magical research.",
+            "effect": "+3% Research Speed per level",
+            "cost": 650,
+            "time": 45
+        },
+        {
+            "id": "spell_forge",
+            "name": "Spell Forge",
+            "level": 1,
+            "description": "A powerful forge where raw mana is shaped into potent spellforms.",
+            "effect": "+2% Spell Power per level",
+            "cost": 800,
+            "time": 60
+        },
+        {
+            "id": "scrying_pool",
+            "name": "Scrying Pool",
+            "level": 1,
+            "description": "A reflective pool used for divination and foresight.",
+            "effect": "+3% Scout Detection per level",
+            "cost": 700,
+            "time": 60
+        },
+        {
+            "id": "astral_observatory",
+            "name": "Astral Observatory",
+            "level": 1,
+            "description": "A tower for studying celestial magic.",
+            "effect": "+4% Spell Power per level",
+            "cost": 1500,
+            "time": 120
+        },
+        {
+            "id": "runic_lab",
+            "name": "Runic Laboratory",
+            "level": 1,
+            "description": "A lab for crafting runes and enchantments.",
+            "effect": "+3% Enchanting Speed per level",
+            "cost": 1000,
+            "time": 80
+        },
+        {
+            "id": "summoning_circle",
+            "name": "Summoning Circle",
+            "level": 1,
+            "description": "A ritual circle for calling forth magical entities.",
+            "effect": "+2% Summoning Strength per level",
+            "cost": 1300,
+            "time": 100
+        },
+        {
+            "id": "eldritch_vault",
+            "name": "Eldritch Vault",
+            "level": 1,
+            "description": "A vault for storing unstable magical artifacts.",
+            "effect": "+5% Artifact Stability per level",
+            "cost": 1600,
+            "time": 130
+        },
+        {
+            "id": "crystal_focus",
+            "name": "Crystal Focus",
+            "level": 1,
+            "description": "A massive crystal that amplifies magical output.",
+            "effect": "+3% Spell Power per level",
+            "cost": 1400,
+            "time": 110
+        }
+    ],
+    "queue": []
+}

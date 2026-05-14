@@ -1,0 +1,46 @@
+{
+    "id": "ardyn",
+    "name": "Ardyn",
+    "portrait": "assets/portraits/heroes/ardyn.png",
+
+    "stats": {
+        "power": 100,
+        "defense": 70,
+        "health": 850,
+        "speed": 20,
+        "resistance": 15,
+
+        "ranged": 65,
+        "attack": 0,
+        "magic": 0,
+
+        "dodge": 8,
+        "block": 2,
+        "crit": 10
+    },
+
+    "abilities": [
+        "rangedShot",
+        "multiShot",
+        "poisonArrow"
+    ],
+
+    "gear": {
+        "helmet": null,
+        "shoulder_left": null,
+        "shoulder_right": null,
+        "breastplate": null,
+        "cloak": null,
+        "gauntlet_left": null,
+        "gauntlet_right": null,
+        "vambrace_left": null,
+        "vambrace_right": null,
+        "belt": null,
+        "cuisse_left": null,
+        "cuisse_right": null,
+        "knee_piece": null,
+        "jambeau": null,
+        "solleret": null,
+        "sword": null
+    }
+}

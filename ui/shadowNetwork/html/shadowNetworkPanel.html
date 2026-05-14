@@ -1,0 +1,39 @@
+<div id="shadow-network-panel" class="throne-subpanel shadow-network-panel">
+
+    <!-- CLOSE BUTTON -->
+    <div class="panel-close-btn" onclick="PanelManager.close('shadowNetworkPanel')">✕</div>
+
+    <div class="sn-header">
+        <div class="sn-header-main">
+            <div id="sn-network-name" class="sn-title">Shadow Network</div>
+            <div id="sn-network-motto" class="sn-motto">"No motto set"</div>
+        </div>
+        <div class="sn-header-meta">
+            <div id="sn-network-description" class="sn-description">
+                No description set.
+            </div>
+            <div id="sn-network-stats" class="sn-stats">
+                Influence: 0 • Risk: 0 • Created: -
+            </div>
+        </div>
+        <div class="sn-header-actions">
+            <button id="sn-edit-motto-button">Edit Motto</button>
+            <button id="sn-edit-description-button">Edit Description</button>
+            <button id="sn-disband-button">Disband Network</button>
+        </div>
+    </div>
+
+    <div class="sn-tabs">
+        <div class="sn-tab sn-tab-active" data-sn-tab="overview">Overview</div>
+        <div class="sn-tab" data-sn-tab="agents">Agents</div>
+        <div class="sn-tab" data-sn-tab="invites">Invitations</div>
+        <div class="sn-tab" data-sn-tab="messages">Messages</div>
+        <div class="sn-tab" data-sn-tab="logistics">Logistics</div>
+        <div class="sn-tab" data-sn-tab="operations">Operations</div>
+    </div>
+
+    <div id="sn-dynamic-container" class="sn-dynamic-container">
+        <!-- Filled by shadowNetworkPanel.js -->
+    </div>
+
+</div>

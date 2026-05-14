@@ -1,0 +1,169 @@
+<div id="heroes-panel" class="shadowmere-heroes-panel">
+
+  <!-- CLOSE BUTTON -->
+  <div class="panel-close-btn" onclick="PanelManager.close()">✕</div>
+
+  <!-- HERO TABS -->
+  <div class="hero-tabs">
+    <button class="hero-tab active" data-hero-id="kael">Kael</button>
+    <button class="hero-tab" data-hero-id="uncrowned">The Uncrowned</button>
+    <button class="hero-tab" data-hero-id="ardyn">Ardyn</button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="hero-content">
+
+    <!-- STATS SECTION -->
+    <div class="hero-stats-section">
+
+      <div class="stat-bar-row" data-stat="power">
+        <div class="stat-bar-label">
+          <span class="stat-name">Power</span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+      <div class="stat-bar-row" data-stat="defense">
+        <div class="stat-bar-label">
+          <span class="stat-name">Defense</span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+      <div class="stat-bar-row" data-stat="health">
+        <div class="stat-bar-label">
+          <span class="stat-name">Health</span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+      <div class="stat-bar-row" data-stat="speed">
+        <div class="stat-bar-label">
+          <span class="stat-name">Speed</span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+      <div class="stat-bar-row" data-stat="resistance">
+        <div class="stat-bar-label">
+          <span class="stat-name">Resistance</span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+      <!-- OFFENSIVE STAT -->
+      <div class="stat-bar-row offensive-stat-row" data-stat="offense">
+        <div class="stat-bar-label">
+          <span class="stat-name offensive-name"></span>
+          <span class="stat-values">
+            <span class="stat-base"></span>
+            <span class="stat-arrow">→</span>
+            <span class="stat-final"></span>
+            <span class="stat-percent"></span>
+          </span>
+        </div>
+        <div class="stat-bar-track"><div class="stat-bar-fill"></div></div>
+      </div>
+
+    </div>
+
+    <!-- HERO MAIN SECTION -->
+    <div class="hero-main">
+
+      <!-- PORTRAIT + META -->
+      <div class="hero-portrait-panel">
+        <img class="hero-portrait" src="" alt="Hero Portrait" />
+        <div class="hero-meta">
+          <div class="hero-name"></div>
+          <div class="hero-title"></div>
+          <div class="hero-level-power">
+            <span class="hero-level"></span>
+            <span class="hero-power"></span>
+          </div>
+          <div class="hero-status"></div>
+        </div>
+
+        <div class="hero-secondary-stats">
+          <div class="secondary-stat"><span>Dodge</span><span class="value dodge"></span></div>
+          <div class="secondary-stat"><span>Block</span><span class="value block"></span></div>
+          <div class="secondary-stat"><span>Crit</span><span class="value crit"></span></div>
+        </div>
+      </div>
+
+      <!-- GEAR PANEL -->
+      <div class="hero-gear-panel">
+        <div class="gear-grid">
+
+          <div class="gear-slot" data-slot="helmet">Helmet</div>
+          <div class="gear-slot" data-slot="shoulder_left">Shoulder L</div>
+          <div class="gear-slot" data-slot="shoulder_right">Shoulder R</div>
+          <div class="gear-slot" data-slot="breastplate">Breastplate</div>
+          <div class="gear-slot" data-slot="cloak">Cloak</div>
+
+          <div class="gear-slot" data-slot="gauntlet_left">Gauntlet L</div>
+          <div class="gear-slot" data-slot="gauntlet_right">Gauntlet R</div>
+
+          <div class="gear-slot" data-slot="vambrace_left">Vambrace L</div>
+          <div class="gear-slot" data-slot="vambrace_right">Vambrace R</div>
+
+          <div class="gear-slot" data-slot="belt">Belt</div>
+
+          <div class="gear-slot" data-slot="cuisse_left">Cuisse L</div>
+          <div class="gear-slot" data-slot="cuisse_right">Cuisse R</div>
+
+          <div class="gear-slot" data-slot="knee_piece">Knee Piece</div>
+
+          <div class="gear-slot" data-slot="jambeau">Jambeau</div>
+          <div class="gear-slot" data-slot="solleret">Sollerets</div>
+
+          <div class="gear-slot" data-slot="sword">Weapon</div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ACTION BUTTONS -->
+  <div class="hero-actions">
+    <button id="send-quest-btn" class="hero-action-btn">Send on Quest</button>
+    <button class="hero-action-btn">Abilities</button>
+    <button class="hero-action-btn">History</button>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="hero-footer">
+    <button id="open-inventory-btn" class="inventory-btn">Open Inventory</button>
+  </div>
+
+</div>

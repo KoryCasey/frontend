@@ -1,0 +1,28 @@
+﻿{
+  "diplomacy": [
+    {
+      "pair": [
+        "faction_shadow_claw",
+        "faction_iron_vanguard"
+      ],
+      "stance": "neutral",
+      "lastChanged": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "pair": [
+        "faction_shadow_claw",
+        "faction_stormborn"
+      ],
+      "stance": "ally",
+      "lastChanged": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "pair": [
+        "faction_iron_vanguard",
+        "faction_stormborn"
+      ],
+      "stance": "enemy",
+      "lastChanged": "2026-04-14T00:00:00.000Z"
+    }
+  ]
+}

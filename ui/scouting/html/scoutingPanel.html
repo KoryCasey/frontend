@@ -1,0 +1,40 @@
+<div id="scouting-panel" class="panel scouting-panel">
+    <div class="panel-header">
+        <h2>Scouting</h2>
+    </div>
+
+    <div class="panel-body">
+        <div class="scouting-controls">
+            <button id="scout-random-btn" class="btn primary">Scout Random Kingdom</button>
+
+            <div class="scout-target">
+                <label for="scout-kingdom-id">Scout Kingdom #</label>
+                <input type="number" id="scout-kingdom-id" min="1" />
+                <button id="scout-specific-btn" class="btn secondary">Scout</button>
+            </div>
+
+            <div id="scout-status" class="scout-status"></div>
+        </div>
+    </div>
+
+    <!-- SCOUT REPORT MODAL -->
+    <div id="scout-report-modal" class="scout-report-modal hidden">
+        <div class="scout-report-backdrop"></div>
+        <div class="scout-report-content">
+            <div class="scout-report-header">
+                <h3>Scout Report</h3>
+                <button id="scout-report-close" class="btn close-btn">✕</button>
+            </div>
+
+            <div id="scout-report-body" class="scout-report-body">
+                <!-- filled by scoutingPanel.js -->
+            </div>
+
+            <div class="scout-report-footer">
+                <button id="scout-report-save" class="btn primary">Save to Known Kingdoms</button>
+                <button id="scout-report-send" class="btn secondary">Send to Player</button>
+                <button id="scout-report-discard" class="btn tertiary">Discard</button>
+            </div>
+        </div>
+    </div>
+</div>

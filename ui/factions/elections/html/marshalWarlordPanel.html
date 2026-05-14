@@ -1,0 +1,29 @@
+<div id="marshal-warlord-root" class="panel">
+
+    <div class="panel-header">
+        <span class="panel-title">Marshal → Warlord Election</span>
+        <button id="marshalWarlordClose" class="close-button">X</button>
+    </div>
+
+    <div class="panel-body">
+
+        <div class="section-header">WARLORD</div>
+        <div class="player-row warlord-row">
+            <span class="player-name" id="warlordName"></span>
+        </div>
+
+        <div class="section-header">MARSHALS</div>
+        <div id="marshalList"></div>
+
+        <div class="section-header">MEMBERS</div>
+        <div id="memberList"></div>
+
+    </div>
+
+</div>
+
+<script>
+document.getElementById("marshalWarlordClose").addEventListener("click", () => {
+    PanelManager.show("factionsPanel");
+});
+</script>

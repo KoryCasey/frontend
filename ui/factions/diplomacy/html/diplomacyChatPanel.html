@@ -1,0 +1,32 @@
+<!-- ============================================
+     HOUSE DIPLOMACY CHAT PANEL
+============================================ -->
+
+<div id="diplomacy-chat-panel" class="panel hidden">
+
+    <div class="panel-header">
+        <h2>Diplomacy Chat</h2>
+        <button id="close-diplomacy-chat-btn" class="panel-close">X</button>
+    </div>
+
+    <div class="panel-content">
+
+        <div class="diplomacy-target-row">
+            <label>Select House:</label>
+            <select id="diplomacy-target-select"></select>
+        </div>
+
+        <!-- REQUIRED: stance buttons container -->
+        <div id="diplomacy-stance-buttons"></div>
+
+        <div id="diplomacy-chat-log" class="chat-log"></div>
+
+        <div class="chat-input-row">
+            <input id="diplomacy-chat-input" type="text" placeholder="Type your message...">
+            <button id="diplomacy-chat-send" class="primary-btn">Send</button>
+        </div>
+
+        <div id="diplomacy-chat-status" class="status-text"></div>
+
+    </div>
+</div>

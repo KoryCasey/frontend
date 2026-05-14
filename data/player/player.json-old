@@ -1,0 +1,139 @@
+{
+    "name": "Player",
+    "createdAt": "2026-01-01T00:00:00Z",
+
+    "race": {
+        "id": "shadowborn",
+        "name": "Shadowborn",
+        "portrait": "shadowborn_hero.png"
+    },
+
+    "resources": {
+        "acres": 20,
+        "gold": 1000,
+        "vaultGold": 5000,
+        "mana": 200,
+        "troops": 50,
+        "thieves": 10,
+        "income": 0,
+        "upkeep": 0,
+        "armyPower": 0,
+        "defensePower": 0
+    },
+
+    "structures": {
+        "castles": { "count": 0, "levels": [] },
+        "towers": { "count": 0, "levels": [] },
+        "mageTowers": { "count": 0, "levels": [] }
+    },
+
+    "stats": {
+        "razes": 0,
+        "troopsKilled": 0,
+        "defensiveKills": 0
+    },
+
+    "achievements": {
+        "unlocked": 0,
+        "title": "None"
+    },
+
+    "kingdomLevel": 1,
+
+    "inventory": [],
+
+    "heroes": [
+        {
+            "id": "kael",
+            "name": "Kael",
+            "class": "Battlemage",
+            "level": 1,
+            "portrait": "kael.png",
+
+            "hp": 120,
+            "maxHp": 120,
+            "power": 0,
+            "maxPower": 100,
+            "attack": 12,
+            "defense": 6,
+            "cooldowns": {},
+
+            "gear": {
+                "helmet": null,
+                "chest": null,
+                "legs": null,
+                "boots": null,
+                "gloves": null,
+                "cloak": null,
+                "belt": null,
+                "weapon": null,
+                "offhand": null
+            }
+        },
+        {
+            "id": "ardyn",
+            "name": "Ardyn",
+            "class": "Warlord",
+            "level": 1,
+            "portrait": "ardyn.png",
+
+            "hp": 150,
+            "maxHp": 150,
+            "power": 0,
+            "maxPower": 100,
+            "attack": 15,
+            "defense": 10,
+            "cooldowns": {},
+
+            "gear": {
+                "helmet": null,
+                "chest": null,
+                "legs": null,
+                "boots": null,
+                "gloves": null,
+                "cloak": null,
+                "belt": null,
+                "weapon": null,
+                "offhand": null
+            }
+        },
+        {
+            "id": "uncrowned",
+            "name": "The Uncrowned",
+            "class": "Shadowblade",
+            "level": 1,
+            "portrait": "uncrowned.png",
+
+            "hp": 100,
+            "maxHp": 100,
+            "power": 0,
+            "maxPower": 100,
+            "attack": 10,
+            "defense": 5,
+            "cooldowns": {},
+
+            "gear": {
+                "helmet": null,
+                "chest": null,
+                "legs": null,
+                "boots": null,
+                "gloves": null,
+                "cloak": null,
+                "belt": null,
+                "weapon": null,
+                "offhand": null
+            }
+        }
+    ],
+
+    "researchTiers": 0,
+    "heroPower": 0,
+    "buildingLevels": 0,
+
+    "factionHierarchy": {
+        "officers": [],
+        "general": null,
+        "marshals": [],
+        "warlord": null
+    }
+}

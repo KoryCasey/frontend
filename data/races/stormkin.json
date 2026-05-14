@@ -1,0 +1,117 @@
+{
+  "id": "RACE_STORMKIN",
+  "name": "Stormkin",
+  "portrait": "stormkin_hero.png",
+
+  "description": "Lightning‑touched warriors who channel the fury of storms, striking with volatile electrical power.",
+  "identity": "High‑speed, lightning‑focused disruptors with chaining attacks, storm synergy, and unstable energy surges.",
+
+  "specialAbilities": [
+    "Chain Lightning – Attacks may arc to additional nearby enemies.",
+    "Storm Surge – Gains temporary speed and attack when triggering or entering storm‑affected tiles.",
+    "Static Overload – Enemies struck multiple times become slowed or stunned."
+  ],
+
+  "passiveTraits": [
+    "Lightning Affinity",
+    "Stormborn Reflexes",
+    "Volatile Essence"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "stormkin_t1",
+      "name": "Sparkrunner",
+      "category": "skirmisher",
+      "element": "lightning",
+      "baseStats": {
+        "attack": 10,
+        "defense": 6,
+        "speed": 13,
+        "magicPower": 6,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 12
+      },
+      "lore": "Fast, lightly armored scouts who dart across the battlefield, leaving crackling trails of static energy."
+    },
+
+    "tier2": {
+      "id": "stormkin_t2",
+      "name": "Thunderblade Warrior",
+      "category": "infantry",
+      "element": "lightning",
+      "baseStats": {
+        "attack": 20,
+        "defense": 12,
+        "speed": 12,
+        "magicPower": 10,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 24
+      },
+      "lore": "Frontline fighters who channel lightning through their weapons, delivering electrified strikes that disrupt enemy formations."
+    },
+
+    "tier3": {
+      "id": "stormkin_t3",
+      "name": "Tempest Caller",
+      "category": "caster",
+      "element": "lightning",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 11,
+        "magicPower": 32,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 80
+      },
+      "lore": "Storm mages who summon lightning bolts, electrified winds, and battlefield storms that empower allies and hinder foes."
+    },
+
+    "tier4": {
+      "id": "stormkin_t4",
+      "name": "Stormbreaker Titan",
+      "category": "heavy",
+      "element": "lightning",
+      "baseStats": {
+        "attack": 28,
+        "defense": 24,
+        "speed": 11,
+        "magicPower": 18,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 95
+      },
+      "lore": "Massive storm‑infused warriors whose every movement crackles with destructive electrical force."
+    },
+
+    "mythic": {
+      "id": "stormkin_mythic",
+      "name": "Avatar of the Tempest",
+      "category": "mythic",
+      "element": "lightning",
+      "baseStats": {
+        "attack": 42,
+        "defense": 34,
+        "speed": 15,
+        "magicPower": 42,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 280
+      },
+      "lore": "A living embodiment of storm and sky, unleashing devastating lightning storms that reshape the battlefield."
+    }
+  }
+}

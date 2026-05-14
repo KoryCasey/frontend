@@ -1,0 +1,588 @@
+{
+  "enemies": [
+    {
+      "id": "shadow_wolf",
+      "name": "Shadow Wolf",
+      "portrait": "assets/portraits/enemies/shadow_wolf.png",
+      "attack": 6,
+      "defense": 3,
+      "hp": 40,
+      "maxHp": 40,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": ["bite"]
+    },
+    {
+      "id": "grave_stalker",
+      "name": "Grave Stalker",
+      "portrait": "assets/portraits/enemies/grave_stalker.png",
+      "attack": 8,
+      "defense": 4,
+      "hp": 55,
+      "maxHp": 55,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 4,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "wraith_hunter",
+      "name": "Wraith Hunter",
+      "portrait": "assets/portraits/enemies/wraith_hunter.png",
+      "attack": 10,
+      "defense": 6,
+      "hp": 70,
+      "maxHp": 70,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 6,
+      "abilities": ["shadow_bolt"]
+    },
+    {
+      "id": "fallen_knight",
+      "name": "Fallen Knight",
+      "portrait": "assets/portraits/enemies/fallen_knight.png",
+      "attack": 14,
+      "defense": 10,
+      "hp": 90,
+      "maxHp": 90,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 4,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "shadowmere_champion",
+      "name": "Shadowmere Champion",
+      "portrait": "assets/portraits/enemies/shadowmere_champion.png",
+      "attack": 18,
+      "defense": 14,
+      "hp": 120,
+      "maxHp": 120,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "chimera_raven",
+      "name": "Chimera – Raven Head",
+      "type": "boss",
+      "element": "lightning",
+      "portrait": "assets/portraits/enemies/chimera_raven.png",
+      "attack": 22,
+      "defense": 10,
+      "hp": 300,
+      "maxHp": 300,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 14,
+      "abilities": [
+        { "name": "Lightning Bolt", "type": "ranged", "element": "lightning", "power": 28 },
+        { "name": "Lightning Breath", "type": "cone", "element": "lightning", "power": 35, "knockback": true }
+      ],
+      "ui": { "healthBarColor": "blue" }
+    },
+    {
+      "id": "chimera_lion",
+      "name": "Chimera – Lion Head",
+      "type": "boss",
+      "element": "fire",
+      "portrait": "assets/portraits/enemies/chimera_lion.png",
+      "attack": 26,
+      "defense": 12,
+      "hp": 350,
+      "maxHp": 350,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 12,
+      "abilities": [
+        { "name": "Fire Bolt", "type": "ranged", "element": "fire", "power": 30 },
+        { "name": "Fire Breath", "type": "cone", "element": "fire", "power": 40, "knockback": true }
+      ],
+      "ui": { "healthBarColor": "red" }
+    },
+    {
+      "id": "chimera_snake",
+      "name": "Chimera – Snake Head",
+      "type": "boss",
+      "element": "acid",
+      "portrait": "assets/portraits/enemies/chimera_snake.png",
+      "attack": 24,
+      "defense": 11,
+      "hp": 320,
+      "maxHp": 320,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 16,
+      "abilities": [
+        { "name": "Acid Bolt", "type": "ranged", "element": "acid", "power": 27, "dot": 6 },
+        { "name": "Acid Breath", "type": "cone", "element": "acid", "power": 33, "dot": 8, "knockback": true }
+      ],
+      "ui": { "healthBarColor": "green" }
+    },
+    {
+      "id": "ganondorf_demon_king",
+      "name": "Ganondorf – Demon King",
+      "type": "boss",
+      "element": "shadow",
+      "portrait": "assets/portraits/enemies/ganondorf_demon_king.png",
+      "attack": 40,
+      "defense": 25,
+      "hp": 900,
+      "maxHp": 900,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 10,
+      "phases": [
+        {
+          "name": "Human Form",
+          "health": 450,
+          "abilities": [
+            { "name": "Dark Blast", "type": "ranged", "element": "shadow", "power": 35 },
+            { "name": "Power Strike", "type": "melee", "element": "physical", "power": 45 },
+            { "name": "Teleport Slash", "type": "melee", "element": "shadow", "power": 38 }
+          ]
+        },
+        {
+          "name": "Demon Form",
+          "health": 450,
+          "abilities": [
+            { "name": "Shadow Flame", "type": "cone", "element": "shadowfire", "power": 50, "dot": 10 },
+            { "name": "Triforce Crush", "type": "aoe", "element": "force", "power": 60, "stun": true },
+            { "name": "Void Storm", "type": "ranged", "element": "void", "power": 55, "aoe": true }
+          ]
+        }
+      ],
+      "ui": { "healthBarColor": "purple" }
+    },
+    {
+      "id": "forest_bandit",
+      "name": "Forest Bandit",
+      "portrait": "assets/portraits/enemies/forest_bandit.png",
+      "attack": 5,
+      "defense": 2,
+      "hp": 35,
+      "maxHp": 35,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 6,
+      "abilities": ["claw"]
+    },
+    {
+      "id": "shadow_bat",
+      "name": "Shadow Bat",
+      "portrait": "assets/portraits/enemies/shadow_bat.png",
+      "attack": 4,
+      "defense": 1,
+      "hp": 28,
+      "maxHp": 28,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 10,
+      "abilities": ["bite"]
+    },
+    {
+      "id": "rotting_crawler",
+      "name": "Rotting Crawler",
+      "portrait": "assets/portraits/enemies/rotting_crawler.png",
+      "attack": 6,
+      "defense": 3,
+      "hp": 40,
+      "maxHp": 40,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 4,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "bog_spider",
+      "name": "Bog Spider",
+      "portrait": "assets/portraits/enemies/bog_spider.png",
+      "attack": 7,
+      "defense": 2,
+      "hp": 38,
+      "maxHp": 38,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 7,
+      "abilities": ["poison"]
+    },
+    {
+      "id": "ashen_scout",
+      "name": "Ashen Scout",
+      "portrait": "assets/portraits/enemies/ashen_scout.png",
+      "attack": 6,
+      "defense": 3,
+      "hp": 42,
+      "maxHp": 42,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 8,
+      "abilities": ["claw"]
+    },
+    {
+      "id": "wild_boar_corrupted",
+      "name": "Corrupted Wild Boar",
+      "portrait": "assets/portraits/enemies/wild_boar_corrupted.png",
+      "attack": 8,
+      "defense": 4,
+      "hp": 50,
+      "maxHp": 50,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": ["charge"]
+    },
+    {
+      "id": "grave_widow",
+      "name": "Grave Widow",
+      "portrait": "assets/portraits/enemies/grave_widow.png",
+      "attack": 10,
+      "defense": 5,
+      "hp": 65,
+      "maxHp": 65,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 6,
+      "abilities": ["bleed", "poison"]
+    },
+    {
+      "id": "shadow_stalker",
+      "name": "Shadow Stalker",
+      "portrait": "assets/portraits/enemies/shadow_stalker.png",
+      "attack": 12,
+      "defense": 6,
+      "hp": 70,
+      "maxHp": 70,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 9,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "ashen_hunter",
+      "name": "Ashen Hunter",
+      "portrait": "assets/portraits/enemies/ashen_hunter.png",
+      "attack": 11,
+      "defense": 5,
+      "hp": 68,
+      "maxHp": 68,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 7,
+      "abilities": ["claw"]
+    },
+    {
+      "id": "bone_slasher",
+      "name": "Bone Slasher",
+      "portrait": "assets/portraits/enemies/bone_slasher.png",
+      "attack": 13,
+      "defense": 7,
+      "hp": 75,
+      "maxHp": 75,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "void_touched_wolf",
+      "name": "Void‑Touched Wolf",
+      "portrait": "assets/portraits/enemies/void_touched_wolf.png",
+      "attack": 14,
+      "defense": 6,
+      "hp": 80,
+      "maxHp": 80,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 10,
+      "abilities": ["void_bite"]
+    },
+    {
+      "id": "frostfang_spirit",
+      "name": "Frostfang Spirit",
+      "portrait": "assets/portraits/enemies/frostfang_spirit.png",
+      "attack": 12,
+      "defense": 5,
+      "hp": 72,
+      "maxHp": 72,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 11,
+      "abilities": ["frost_bite"]
+    },
+    {
+      "id": "void_reaver",
+      "name": "Void Reaver",
+      "portrait": "assets/portraits/enemies/void_reaver.png",
+      "attack": 18,
+      "defense": 10,
+      "hp": 120,
+      "maxHp": 120,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 7,
+      "abilities": ["void_slash"]
+    },
+    {
+      "id": "nightmare_hound",
+      "name": "Nightmare Hound",
+      "portrait": "assets/portraits/enemies/nightmare_hound.png",
+      "attack": 20,
+      "defense": 9,
+      "hp": 130,
+      "maxHp": 130,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 12,
+      "abilities": ["fear_bite"]
+    },
+    {
+      "id": "ashen_blade_knight",
+      "name": "Ashen Blade Knight",
+      "portrait": "assets/portraits/enemies/ashen_blade_knight.png",
+      "attack": 22,
+      "defense": 12,
+      "hp": 150,
+      "maxHp": 150,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 6,
+      "abilities": ["bleed"]
+    },
+    {
+      "id": "spectral_archer",
+      "name": "Spectral Archer",
+      "portrait": "assets/portraits/enemies/spectral_archer.png",
+      "attack": 24,
+      "defense": 8,
+      "hp": 110,
+      "maxHp": 110,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 14,
+      "abilities": ["spectral_shot"]
+    },
+    {
+      "id": "bloodthorn_sentinel",
+      "name": "Bloodthorn Sentinel",
+      "portrait": "assets/portraits/enemies/bloodthorn_sentinel.png",
+      "attack": 23,
+      "defense": 14,
+      "hp": 160,
+      "maxHp": 160,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": ["thorn_strike"]
+    },
+    {
+      "id": "ironbound_enforcer",
+      "name": "Ironbound Enforcer",
+      "portrait": "assets/portraits/enemies/ironbound_enforcer.png",
+      "attack": 26,
+      "defense": 18,
+      "hp": 180,
+      "maxHp": 180,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 4,
+      "abilities": ["shield_bash"]
+    },
+    {
+      "id": "stormcaller_titan",
+      "name": "Stormcaller Titan",
+      "portrait": "assets/portraits/enemies/stormcaller_titan.png",
+      "attack": 32,
+      "defense": 20,
+      "hp": 350,
+      "maxHp": 350,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 8,
+      "abilities": [
+        { "name": "Thunder Slam", "type": "aoe", "power": 40 },
+        { "name": "Storm Burst", "type": "ranged", "power": 45 }
+      ]
+    },
+    {
+      "id": "embermaw_behemoth",
+      "name": "Embermaw Behemoth",
+      "portrait": "assets/portraits/enemies/embermaw_behemoth.png",
+      "attack": 34,
+      "defense": 22,
+      "hp": 380,
+      "maxHp": 380,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 7,
+      "abilities": [
+        { "name": "Flame Burst", "type": "cone", "power": 48 },
+        { "name": "Inferno Stomp", "type": "aoe", "power": 52 }
+      ]
+    },
+    {
+      "id": "frostveil_specter",
+      "name": "Frostveil Specter",
+      "portrait": "assets/portraits/enemies/frostveil_specter.png",
+      "attack": 30,
+      "defense": 18,
+      "hp": 320,
+      "maxHp": 320,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 12,
+      "abilities": [
+        { "name": "Frost Nova", "type": "aoe", "power": 38 },
+        { "name": "Ice Spear", "type": "ranged", "power": 42 }
+      ]
+    },
+    {
+      "id": "shadowforge_colossus",
+      "name": "Shadowforge Colossus",
+      "portrait": "assets/portraits/enemies/shadowforge_colossus.png",
+      "attack": 36,
+      "defense": 25,
+      "hp": 420,
+      "maxHp": 420,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 5,
+      "abilities": [
+        { "name": "Shadow Hammer", "type": "melee", "power": 50 },
+        { "name": "Void Pulse", "type": "aoe", "power": 55 }
+      ]
+    },
+   {
+  "id": "dreadroot_ancient",
+  "name": "Dreadroot Ancient",
+  "portrait": "assets/portraits/enemies/dreadroot_ancient.png",
+	      "attack": 28,
+      "defense": 30,
+      "hp": 500,
+      "maxHp": 500,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 4,
+      "abilities": [
+        { "name": "Root Crush", "type": "melee", "power": 45 },
+        { "name": "Toxic Spores", "type": "aoe", "power": 40, "dot": 8 }
+      ]
+    },
+    {
+      "id": "voidfang_hydra",
+      "name": "Voidfang Hydra",
+      "portrait": "assets/portraits/enemies/voidfang_hydra.png",
+      "attack": 38,
+      "defense": 22,
+      "hp": 450,
+      "maxHp": 450,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 9,
+      "abilities": [
+        { "name": "Void Spit", "type": "ranged", "power": 44, "dot": 6 },
+        { "name": "Hydra Crush", "type": "melee", "power": 52 }
+      ]
+    },
+    {
+      "id": "abyssal_warlord",
+      "name": "Abyssal Warlord",
+      "portrait": "assets/portraits/enemies/abyssal_warlord.png",
+      "attack": 50,
+      "defense": 35,
+      "hp": 800,
+      "maxHp": 800,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 10,
+      "abilities": [
+        { "name": "Abyssal Cleave", "type": "melee", "power": 60 },
+        { "name": "Dark Wave", "type": "aoe", "power": 70 }
+      ]
+    },
+    {
+      "id": "voidborn_leviathan",
+      "name": "Voidborn Leviathan",
+      "portrait": "assets/portraits/enemies/voidborn_leviathan.png",
+      "attack": 55,
+      "defense": 40,
+      "hp": 900,
+      "maxHp": 900,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 8,
+      "abilities": [
+        { "name": "Void Surge", "type": "aoe", "power": 75 },
+        { "name": "Leviathan Crush", "type": "melee", "power": 80 }
+      ]
+    },
+    {
+      "id": "stormking_astral",
+      "name": "Astral Stormking",
+      "portrait": "assets/portraits/enemies/stormking_astral.png",
+      "attack": 52,
+      "defense": 32,
+      "hp": 850,
+      "maxHp": 850,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 14,
+      "abilities": [
+        { "name": "Astral Bolt", "type": "ranged", "power": 68 },
+        { "name": "Cosmic Tempest", "type": "aoe", "power": 78 }
+      ]
+    },
+    {
+      "id": "dread_knight_eternal",
+      "name": "Dread Knight Eternal",
+      "portrait": "assets/portraits/enemies/dread_knight_eternal.png",
+      "attack": 60,
+      "defense": 45,
+      "hp": 950,
+      "maxHp": 950,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 9,
+      "abilities": [
+        { "name": "Eternal Slash", "type": "melee", "power": 85 },
+        { "name": "Soul Rend", "type": "aoe", "power": 90 }
+      ]
+    },
+    {
+      "id": "shadow_sovereign",
+      "name": "Shadow Sovereign",
+      "portrait": "assets/portraits/enemies/shadow_sovereign.png",
+      "attack": 58,
+      "defense": 38,
+      "hp": 880,
+      "maxHp": 880,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 15,
+      "abilities": [
+        { "name": "Shadow Spear", "type": "ranged", "power": 72 },
+        { "name": "Nightfall Nova", "type": "aoe", "power": 82 }
+      ]
+    },
+    {
+      "id": "riftbreaker_tyrant",
+      "name": "Riftbreaker Tyrant",
+      "portrait": "assets/portraits/enemies/riftbreaker_tyrant.png",
+      "attack": 65,
+      "defense": 50,
+      "hp": 1000,
+      "maxHp": 1000,
+      "power": 0,
+      "maxPower": 100,
+      "speed": 11,
+      "abilities": [
+        { "name": "Rift Smash", "type": "melee", "power": 90 },
+        { "name": "Dimensional Collapse", "type": "aoe", "power": 100 }
+      ]
+    }
+  ]
+}
+

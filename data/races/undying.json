@@ -1,0 +1,117 @@
+{
+  "id": "RACE_UNDYING",
+  "name": "Undying",
+  "portrait": "undying_hero.png",
+
+  "description": "Immortal beings sustained by necrotic essence, resisting death and spreading decay across the battlefield.",
+  "identity": "Death‑resistant necrotic race with revive mechanics, decay magic, and relentless attrition.",
+
+  "specialAbilities": [
+    "Soul Anchor – When reduced to 0 HP, has a chance to reform with partial health.",
+    "Necrotic Decay – Attacks inflict decay, reducing healing and defense over time.",
+    "Deathless Will – Immune to morale loss and fear effects."
+  ],
+
+  "passiveTraits": [
+    "Necrotic Affinity",
+    "Undying Resilience",
+    "Morale Immunity"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "undying_t1",
+      "name": "Bonewalker",
+      "category": "infantry",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 9,
+        "defense": 10,
+        "speed": 7,
+        "magicPower": 4,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 45,
+        "mana": 12
+      },
+      "lore": "Reanimated skeletal warriors bound by necrotic essence, immune to fear and tireless in battle."
+    },
+
+    "tier2": {
+      "id": "undying_t2",
+      "name": "Gravebound Knight",
+      "category": "infantry",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 18,
+        "defense": 16,
+        "speed": 8,
+        "magicPower": 6,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 140,
+        "mana": 24
+      },
+      "lore": "Heavily armored revenants who retain fragments of their former martial skill, striking with cold precision."
+    },
+
+    "tier3": {
+      "id": "undying_t3",
+      "name": "Deathshaper Acolyte",
+      "category": "caster",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 9,
+        "magicPower": 30,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 80
+      },
+      "lore": "Necrotic spellcasters who channel decay, soul‑binding magic, and battlefield‑wide weakening effects."
+    },
+
+    "tier4": {
+      "id": "undying_t4",
+      "name": "Eternal Warden",
+      "category": "heavy",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 26,
+        "defense": 30,
+        "speed": 8,
+        "magicPower": 14,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 95
+      },
+      "lore": "Massive armored guardians whose necrotic cores allow them to reform even after being shattered."
+    },
+
+    "mythic": {
+      "id": "undying_mythic",
+      "name": "Lich Ascendant",
+      "category": "mythic",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 34,
+        "defense": 36,
+        "speed": 10,
+        "magicPower": 44,
+        "morale": 0
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 300
+      },
+      "lore": "A master of necrotic immortality whose phylactery binds their soul, allowing them to return again and again."
+    }
+  }
+}

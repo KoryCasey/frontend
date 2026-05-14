@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_FAEBORN",
+  "name": "Faeborn",
+  "portrait": "faeborn_hero.png",
+
+  "description": "Enigmatic beings of the Feywild, weaving illusions, enchantments, and unpredictable magic.",
+  "identity": "Evasion‑focused, magic‑trickster race with charm effects, illusions, and high mobility.",
+
+  "specialAbilities": [
+    "Fey Trickery – Chance to avoid attacks entirely through illusion.",
+    "Charmweave – Attacks may briefly reduce enemy morale or disable actions.",
+    "Glimmerstep – Gains speed when switching targets or repositioning."
+  ],
+
+  "passiveTraits": [
+    "Nature Affinity",
+    "Illusioncraft",
+    "Unpredictable Magic"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "faeborn_t1",
+      "name": "Sprite Skirmisher",
+      "category": "skirmisher",
+      "element": "nature",
+      "baseStats": {
+        "attack": 8,
+        "defense": 6,
+        "speed": 13,
+        "magicPower": 6,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 45,
+        "mana": 12
+      },
+      "lore": "Tiny but swift fey warriors who harass enemies with darting strikes and shimmering illusions."
+    },
+
+    "tier2": {
+      "id": "faeborn_t2",
+      "name": "Glamourblade",
+      "category": "infantry",
+      "element": "nature",
+      "baseStats": {
+        "attack": 16,
+        "defense": 12,
+        "speed": 14,
+        "magicPower": 10,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 120,
+        "mana": 26
+      },
+      "lore": "Warriors who blend swordplay with illusion magic, appearing in multiple places at once."
+    },
+
+    "tier3": {
+      "id": "faeborn_t3",
+      "name": "Enchanter of the Glade",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 7,
+        "defense": 10,
+        "speed": 12,
+        "magicPower": 30,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 180,
+        "mana": 75
+      },
+      "lore": "Mystics who bend minds and twist perceptions, turning the battlefield into a maze of illusions."
+    },
+
+    "tier4": {
+      "id": "faeborn_t4",
+      "name": "Feywild Guardian",
+      "category": "heavy",
+      "element": "nature",
+      "baseStats": {
+        "attack": 24,
+        "defense": 22,
+        "speed": 11,
+        "magicPower": 18,
+        "morale": 24
+      },
+      "trainCost": {
+        "gold": 310,
+        "mana": 90
+      },
+      "lore": "Powerful protectors infused with ancient fey magic, shifting between forms to confuse attackers."
+    },
+
+    "mythic": {
+      "id": "faeborn_mythic",
+      "name": "Archfey Sovereign",
+      "category": "mythic",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 34,
+        "defense": 32,
+        "speed": 16,
+        "magicPower": 42,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 900,
+        "mana": 260
+      },
+      "lore": "A ruler of the Feywild whose illusions blur reality itself, commanding overwhelming arcane power."
+    }
+  }
+}

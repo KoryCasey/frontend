@@ -1,0 +1,140 @@
+{
+    "buildings": [
+        {
+            "id": "guard_tower",
+            "name": "Guard Tower",
+            "level": 1,
+            "description": "Improves defensive strength and increases scout detection.",
+            "effect": "+2% Defense per level",
+            "cost": 500,
+            "time": 30
+        },
+        {
+            "id": "vault",
+            "name": "Vault",
+            "level": 1,
+            "description": "Protects gold from raids and theft.",
+            "effect": "+5% Gold Protection per level",
+            "cost": 600,
+            "time": 40
+        },
+        {
+            "id": "barracks",
+            "name": "Barracks",
+            "level": 1,
+            "description": "Improves troop training speed and readiness.",
+            "effect": "+3% Training Speed per level",
+            "cost": 700,
+            "time": 50
+        },
+        {
+            "id": "walls",
+            "name": "Walls",
+            "level": 1,
+            "description": "Strengthens the outer defenses of your kingdom.",
+            "effect": "+4% Defense per level",
+            "cost": 800,
+            "time": 60
+        },
+        {
+            "id": "watch_post",
+            "name": "Watch Post",
+            "level": 1,
+            "description": "Improves early warning and scouting defense.",
+            "effect": "+3% Scout Detection per level",
+            "cost": 450,
+            "time": 25
+        },
+        {
+            "id": "ballista_towers",
+            "name": "Ballista Towers",
+            "level": 1,
+            "description": "Heavy siege-breaking ballistas mounted along the walls.",
+            "effect": "+6% Ranged Defense per level",
+            "cost": 1200,
+            "time": 90
+        },
+        {
+            "id": "boiling_oil_pots",
+            "name": "Boiling Oil Pots",
+            "level": 1,
+            "description": "Cauldrons of boiling oil for repelling melee attackers at the gate.",
+            "effect": "+4% Melee Defense per level",
+            "cost": 900,
+            "time": 75
+        },
+        {
+            "id": "murder_holes",
+            "name": "Murder Holes",
+            "level": 1,
+            "description": "Stone openings above the gate for dropping stones, oil, and arrows.",
+            "effect": "+3% Gate Defense per level",
+            "cost": 700,
+            "time": 60
+        },
+        {
+            "id": "reinforced_gate",
+            "name": "Reinforced Gate",
+            "level": 1,
+            "description": "A heavily reinforced gate with steel bracing.",
+            "effect": "+5% Gate Durability per level",
+            "cost": 1500,
+            "time": 120
+        },
+        {
+            "id": "archer_perches",
+            "name": "Archer Perches",
+            "level": 1,
+            "description": "Raised platforms for archers to fire safely from above.",
+            "effect": "+3% Ranged Attack per level",
+            "cost": 600,
+            "time": 45
+        },
+        {
+            "id": "scout_tower",
+            "name": "Scout Tower",
+            "level": 1,
+            "description": "Tall tower for spotting incoming threats.",
+            "effect": "+5% Scout Detection per level",
+            "cost": 800,
+            "time": 60
+        },
+        {
+            "id": "training_yard",
+            "name": "Training Yard",
+            "level": 1,
+            "description": "Dedicated space for drilling troops.",
+            "effect": "+2% Training Speed per level",
+            "cost": 500,
+            "time": 40
+        },
+        {
+            "id": "war_room",
+            "name": "War Room",
+            "level": 1,
+            "description": "Strategic planning chamber for commanders.",
+            "effect": "+2% Defense Coordination per level",
+            "cost": 1000,
+            "time": 80
+        },
+        {
+            "id": "signal_fires",
+            "name": "Signal Fires",
+            "level": 1,
+            "description": "Allows rapid communication across the keep.",
+            "effect": "+3% Scout Detection per level",
+            "cost": 400,
+            "time": 30
+        },
+        {
+            "id": "siege_workshop",
+            "name": "Siege Workshop",
+            "level": 1,
+            "description": "Constructs and maintains defensive siege equipment.",
+            "effect": "+4% Siege Defense per level",
+            "cost": 1300,
+            "time": 100
+        }
+    ],
+    "queue": []
+}

@@ -1,0 +1,54 @@
+<!-- ============================================================
+     SHADOWSKINGS — UNIFIED SEAT PANEL (HTML TEMPLATE)
+     ============================================================ -->
+
+<div id="seat-panel" class="seat-panel">
+
+    <!-- HEADER -->
+    <div class="seat-panel-header">
+        <span id="seat-panel-title">Seat</span>
+        <button class="seat-close-btn" onclick="SeatPanel.hide()">X</button>
+    </div>
+
+    <!-- OWNER SECTION -->
+    <div class="seat-section">
+        <div class="seat-section-title">Owner</div>
+
+        <div>Player: <span id="seat-owner-player">-</span></div>
+        <div>Faction: <span id="seat-owner-faction">-</span></div>
+        <div>House: <span id="seat-owner-house">-</span></div>
+
+        <!-- GOOD BUTTON STYLE -->
+        <button class="seat-message-btn">Message</button>
+    </div>
+
+    <!-- FORCES SECTION -->
+    <div class="seat-section">
+        <div class="seat-section-title">Stationed Forces</div>
+
+        <!-- CHANGE THIS -->
+        <button id="seat-select-all" class="seat-message-btn">Select All</button>
+
+        <div class="seat-subtitle">Heroes</div>
+        <div id="seat-heroes-list" class="seat-force-list"></div>
+
+        <div class="seat-subtitle">Troops</div>
+        <div id="seat-troops-list" class="seat-force-list"></div>
+    </div>
+
+    <!-- ACTIONS SECTION -->
+    <div class="seat-section">
+        <div class="seat-section-title">Actions</div>
+
+        <!-- CHANGE ALL OF THESE -->
+        <button id="seat-action-attack" class="seat-message-btn">Attack</button>
+        <button id="seat-action-recall" class="seat-message-btn">Recall Troops</button>
+        <button id="seat-action-unassign" class="seat-message-btn">Unassign Hero</button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="seat-footer">
+        (Defends automatically with stationed troops)
+    </div>
+
+</div>

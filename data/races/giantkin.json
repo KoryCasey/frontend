@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_GIANTKIN",
+  "name": "Giantkin",
+  "portrait": "giantkin_hero.png",
+
+  "description": "Towering descendants of ancient titans, wielding immense strength and earth‑shaking power.",
+  "identity": "Slow, high‑impact frontline race with massive physical strength and exceptional durability.",
+
+  "specialAbilities": [
+    "Titan’s Momentum – Gains bonus attack after moving or charging.",
+    "Earthshatter – Attacks may stagger enemies, reducing their next action.",
+    "Stoneblood – Reduced damage from ranged and physical attacks."
+  ],
+
+  "passiveTraits": [
+    "Earth Affinity",
+    "Titanic Strength",
+    "Unyielding Endurance"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "giantkin_t1",
+      "name": "Stoneborn Youth",
+      "category": "infantry",
+      "element": "earth",
+      "baseStats": {
+        "attack": 12,
+        "defense": 10,
+        "speed": 5,
+        "magicPower": 3,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 60,
+        "mana": 10
+      },
+      "lore": "Young Giantkin learning to control their immense strength, already stronger than most trained soldiers."
+    },
+
+    "tier2": {
+      "id": "giantkin_t2",
+      "name": "Boulderbreaker",
+      "category": "infantry",
+      "element": "earth",
+      "baseStats": {
+        "attack": 20,
+        "defense": 18,
+        "speed": 6,
+        "magicPower": 6,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 24
+      },
+      "lore": "Warriors capable of smashing shields and armor with a single swing of their colossal weapons."
+    },
+
+    "tier3": {
+      "id": "giantkin_t3",
+      "name": "Runecarved Shaman",
+      "category": "caster",
+      "element": "earth",
+      "baseStats": {
+        "attack": 10,
+        "defense": 14,
+        "speed": 7,
+        "magicPower": 26,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 195,
+        "mana": 70
+      },
+      "lore": "Mystics who carve ancient titan‑runes into their skin, channeling seismic magic and protective wards."
+    },
+
+    "tier4": {
+      "id": "giantkin_t4",
+      "name": "Colossus Vanguard",
+      "category": "heavy",
+      "element": "earth",
+      "baseStats": {
+        "attack": 30,
+        "defense": 32,
+        "speed": 6,
+        "magicPower": 12,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 95
+      },
+      "lore": "Massive frontline champions whose footsteps shake the battlefield, breaking enemy lines through sheer force."
+    },
+
+    "mythic": {
+      "id": "giantkin_mythic",
+      "name": "Titanblood Behemoth",
+      "category": "mythic",
+      "element": "earth",
+      "baseStats": {
+        "attack": 44,
+        "defense": 42,
+        "speed": 8,
+        "magicPower": 30,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 940,
+        "mana": 260
+      },
+      "lore": "A colossal being infused with the blood of ancient titans, capable of crushing entire formations beneath its might."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "thief",
+  "name": "Thief",
+  "category": "agent",
+  "element": "shadow",
+
+  "tiers": {
+    "1": {
+      "name": "Shadow Initiate",
+      "baseStats": {
+        "attack": 6,
+        "defense": 4,
+        "speed": 14,
+        "morale": 10,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 10
+      }
+    },
+
+    "2": {
+      "name": "Silent Operative",
+      "baseStats": {
+        "attack": 10,
+        "defense": 7,
+        "speed": 18,
+        "morale": 14,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 120,
+        "mana": 25
+      }
+    },
+
+    "3": {
+      "name": "Master Infiltrator",
+      "baseStats": {
+        "attack": 14,
+        "defense": 10,
+        "speed": 22,
+        "morale": 18,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 50
+      }
+    }
+  }
+}

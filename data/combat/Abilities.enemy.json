@@ -1,0 +1,277 @@
+{
+  "enemy": {
+
+    /* ---------------------------------------------------------
+       BASIC / COMMON ENEMY ABILITIES
+    --------------------------------------------------------- */
+
+    "bite": {
+      "name": "Bite",
+      "cost": 0,
+      "cooldown": 0,
+      "execute": "function(user, target) { const dmg = Math.max(1, user.attack - target.defense); target.hp -= dmg; return `${user.name} bites ${target.name} for ${dmg} damage.`; }"
+    },
+
+    "claw": {
+      "name": "Claw",
+      "cost": 0,
+      "cooldown": 0,
+      "execute": "function(user, target) { const dmg = Math.max(1, user.attack - target.defense); target.hp -= dmg; return `${user.name} claws ${target.name} for ${dmg} damage.`; }"
+    },
+
+    "bleed": {
+      "name": "Bleed",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.max(1, user.attack - target.defense); target.hp -= dmg; return `${user.name} slashes ${target.name}, causing bleed for ${dmg} damage.`; }"
+    },
+
+    "poison": {
+      "name": "Poison Bite",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.max(1, user.attack - target.defense); target.hp -= dmg; return `${user.name} poisons ${target.name} for ${dmg} damage.`; }"
+    },
+
+    "charge": {
+      "name": "Charge",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.4); target.hp -= dmg; return `${user.name} charges into ${target.name} for ${dmg} damage.`; }"
+    },
+
+    /* ---------------------------------------------------------
+       UNCOMMON / RARE ENEMY ABILITIES
+    --------------------------------------------------------- */
+
+    "void_bite": {
+      "name": "Void Bite",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.3); target.hp -= dmg; return `${user.name} bites with void energy for ${dmg} damage.`; }"
+    },
+
+    "frost_bite": {
+      "name": "Frost Bite",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.2); target.hp -= dmg; return `${user.name} freezes ${target.name} for ${dmg} damage.`; }"
+    },
+
+    "void_slash": {
+      "name": "Void Slash",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.5); target.hp -= dmg; return `${user.name} slashes with void energy for ${dmg} damage.`; }"
+    },
+
+    "fear_bite": {
+      "name": "Fear Bite",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.4); target.hp -= dmg; return `${user.name} terrifies ${target.name} with a fear bite for ${dmg} damage.`; }"
+    },
+
+    "spectral_shot": {
+      "name": "Spectral Shot",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.3); target.hp -= dmg; return `${user.name} fires a spectral arrow for ${dmg} damage.`; }"
+    },
+
+    "thorn_strike": {
+      "name": "Thorn Strike",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.4); target.hp -= dmg; return `${user.name} impales ${target.name} with thorned vines for ${dmg} damage.`; }"
+    },
+
+    "shield_bash": {
+      "name": "Shield Bash",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.2); target.hp -= dmg; return `${user.name} shield-bashes ${target.name} for ${dmg} damage.`; }"
+    },
+
+    /* ---------------------------------------------------------
+       CHIMERA ELEMENTAL ABILITIES
+    --------------------------------------------------------- */
+
+    "lightning_bolt": {
+      "name": "Lightning Bolt",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.3); target.hp -= dmg; return `${user.name} strikes ${target.name} with lightning for ${dmg} damage.`; }"
+    },
+
+    "lightning_breath": {
+      "name": "Lightning Breath",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.5); target.hp -= dmg; return `${user.name} unleashes lightning breath for ${dmg} damage.`; }"
+    },
+
+    "fire_bolt": {
+      "name": "Fire Bolt",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.3); target.hp -= dmg; return `${user.name} hurls a fire bolt for ${dmg} damage.`; }"
+    },
+
+    "fire_breath": {
+      "name": "Fire Breath",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.5); target.hp -= dmg; return `${user.name} breathes fire for ${dmg} damage.`; }"
+    },
+
+    "acid_bolt": {
+      "name": "Acid Bolt",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.3); target.hp -= dmg; return `${user.name} spits acid for ${dmg} damage.`; }"
+    },
+
+    "acid_breath": {
+      "name": "Acid Breath",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.5); target.hp -= dmg; return `${user.name} unleashes acid breath for ${dmg} damage.`; }"
+    },
+
+    /* ---------------------------------------------------------
+       EPIC MINI‑BOSS ABILITIES
+    --------------------------------------------------------- */
+
+    "thunder_slam": {
+      "name": "Thunder Slam",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.6); target.hp -= dmg; return `${user.name} slams the ground with thunder for ${dmg} damage.`; }"
+    },
+
+    "storm_burst": {
+      "name": "Storm Burst",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.7); target.hp -= dmg; return `${user.name} fires a burst of storm energy for ${dmg} damage.`; }"
+    },
+
+    "flame_burst": {
+      "name": "Flame Burst",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.6); target.hp -= dmg; return `${user.name} erupts in flame for ${dmg} damage.`; }"
+    },
+
+    "inferno_stomp": {
+      "name": "Inferno Stomp",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.8); target.hp -= dmg; return `${user.name} stomps with infernal force for ${dmg} damage.`; }"
+    },
+
+    "frost_nova": {
+      "name": "Frost Nova",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.5); target.hp -= dmg; return `${user.name} unleashes a frost nova for ${dmg} damage.`; }"
+    },
+
+    "ice_spear": {
+      "name": "Ice Spear",
+      "cost": 0,
+      "cooldown": 1,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 1.4); target.hp -= dmg; return `${user.name} hurls an ice spear for ${dmg} damage.`; }"
+    },
+
+    /* ---------------------------------------------------------
+       LEGENDARY BOSS ABILITIES
+    --------------------------------------------------------- */
+
+    "abyssal_cleave": {
+      "name": "Abyssal Cleave",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.0); target.hp -= dmg; return `${user.name} cleaves ${target.name} with abyssal power for ${dmg} damage.`; }"
+    },
+
+    "dark_wave": {
+      "name": "Dark Wave",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.2); target.hp -= dmg; return `${user.name} unleashes a dark wave for ${dmg} damage.`; }"
+    },
+
+    "void_surge": {
+      "name": "Void Surge",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.3); target.hp -= dmg; return `${user.name} surges with void energy for ${dmg} damage.`; }"
+    },
+
+    "leviathan_crush": {
+      "name": "Leviathan Crush",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.4); target.hp -= dmg; return `${user.name} crushes ${target.name} with leviathan force for ${dmg} damage.`; }"
+    },
+
+    "astral_bolt": {
+      "name": "Astral Bolt",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.0); target.hp -= dmg; return `${user.name} fires an astral bolt for ${dmg} damage.`; }"
+    },
+
+    "cosmic_tempest": {
+      "name": "Cosmic Tempest",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.3); target.hp -= dmg; return `${user.name} summons a cosmic tempest for ${dmg} damage.`; }"
+    },
+
+    "eternal_slash": {
+      "name": "Eternal Slash",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.1); target.hp -= dmg; return `${user.name} performs an eternal slash for ${dmg} damage.`; }"
+    },
+
+    "soul_rend": {
+      "name": "Soul Rend",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.4); target.hp -= dmg; return `${user.name} rends ${target.name}'s soul for ${dmg} damage.`; }"
+    },
+
+    "shadow_spear": {
+      "name": "Shadow Spear",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.0); target.hp -= dmg; return `${user.name} hurls a shadow spear for ${dmg} damage.`; }"
+    },
+
+    "nightfall_nova": {
+      "name": "Nightfall Nova",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.3); target.hp -= dmg; return `${user.name} unleashes a nightfall nova for ${dmg} damage.`; }"
+    },
+
+    "rift_smash": {
+      "name": "Rift Smash",
+      "cost": 0,
+      "cooldown": 2,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.2); target.hp -= dmg; return `${user.name} smashes ${target.name} with rift energy for ${dmg} damage.`; }"
+    },
+
+    "dimensional_collapse": {
+      "name": "Dimensional Collapse",
+      "cost": 0,
+      "cooldown": 3,
+      "execute": "function(user, target) { const dmg = Math.floor(user.attack * 2.5); target.hp -= dmg; return `${user.name} collapses space around ${target.name} for ${dmg} damage.`; }"
+    }
+
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "RACE_IRONBOUND",
+  "name": "Ironbound",
+  "portrait": "ironbound_hero.png",
+
+  "description": "A disciplined, militaristic people clad in heavy armor and trained to resist magic and chaos.",
+  "identity": "Heavily armored, anti‑magic race with disciplined formations and strong physical resilience.",
+
+  "specialAbilities": [
+    "Iron Discipline – Reduced morale loss and increased resistance to fear effects.",
+    "Aegis Plating – Strong physical armor that reduces incoming melee and ranged damage.",
+    "Nullfield Training – Increased resistance to magical attacks and debuffs."
+  ],
+
+  "passiveTraits": [
+    "Magic Resistance",
+    "Heavy Armor Training",
+    "Disciplined Formation"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "ironbound_t1",
+      "name": "Iron Recruit",
+      "category": "infantry",
+      "element": "none",
+      "baseStats": {
+        "attack": 10,
+        "defense": 12,
+        "speed": 6,
+        "magicPower": 2,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 0
+      },
+      "lore": "New soldiers trained in the Ironbound doctrine of discipline, armor maintenance, and shield formations."
+    },
+
+    "tier2": {
+      "id": "ironbound_t2",
+      "name": "Shieldwall Soldier",
+      "category": "infantry",
+      "element": "none",
+      "baseStats": {
+        "attack": 16,
+        "defense": 20,
+        "speed": 7,
+        "magicPower": 4,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 10
+      },
+      "lore": "Elite infantry who form impenetrable shieldwalls, excelling at holding choke points and resisting magic."
+    },
+
+    "tier3": {
+      "id": "ironbound_t3",
+      "name": "Runebreaker Templar",
+      "category": "caster",
+      "element": "light",
+      "baseStats": {
+        "attack": 12,
+        "defense": 16,
+        "speed": 8,
+        "magicPower": 24,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 190,
+        "mana": 70
+      },
+      "lore": "Templars trained to disrupt enemy magic, wielding light‑based spells that weaken casters and dispel enchantments."
+    },
+
+    "tier4": {
+      "id": "ironbound_t4",
+      "name": "Ironclad Champion",
+      "category": "heavy",
+      "element": "none",
+      "baseStats": {
+        "attack": 28,
+        "defense": 32,
+        "speed": 8,
+        "magicPower": 10,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 40
+      },
+      "lore": "Heavily armored warriors who embody Ironbound discipline, capable of withstanding overwhelming force."
+    },
+
+    "mythic": {
+      "id": "ironbound_mythic",
+      "name": "Aegis Warlord",
+      "category": "mythic",
+      "element": "light",
+      "baseStats": {
+        "attack": 36,
+        "defense": 44,
+        "speed": 10,
+        "magicPower": 30,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 240
+      },
+      "lore": "A legendary commander whose presence strengthens allied formations and nullifies enemy magic across the battlefield."
+    }
+  }
+}

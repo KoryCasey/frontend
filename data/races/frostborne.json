@@ -1,0 +1,117 @@
+{
+  "id": "RACE_FROSTBORNE",
+  "name": "Frostborne",
+  "portrait": "frostborne_hero.png",
+
+  "description": "Warriors shaped by eternal winter, wielding ice‑forged weapons and chilling magic.",
+  "identity": "Defensive, control‑focused race with freezing effects, high resilience, and powerful ice magic.",
+
+  "specialAbilities": [
+    "Winter’s Grasp – Attacks may slow enemy speed for several turns.",
+    "Frozen Resolve – Gains defense when morale drops below 50%.",
+    "Glacial Barrier – Chance to reduce incoming physical damage through ice shielding."
+  ],
+
+  "passiveTraits": [
+    "Ice Affinity",
+    "Cold Immunity",
+    "Enduring Spirit"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "frostborne_t1",
+      "name": "Icebound Recruit",
+      "category": "infantry",
+      "element": "ice",
+      "baseStats": {
+        "attack": 9,
+        "defense": 10,
+        "speed": 6,
+        "magicPower": 5,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 12
+      },
+      "lore": "Newly initiated warriors hardened by the frozen wastes, trained to endure harsh conditions."
+    },
+
+    "tier2": {
+      "id": "frostborne_t2",
+      "name": "Frostguard Soldier",
+      "category": "infantry",
+      "element": "ice",
+      "baseStats": {
+        "attack": 16,
+        "defense": 18,
+        "speed": 7,
+        "magicPower": 8,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 135,
+        "mana": 28
+      },
+      "lore": "Elite defenders clad in ice‑reinforced armor, capable of slowing enemies with chilling strikes."
+    },
+
+    "tier3": {
+      "id": "frostborne_t3",
+      "name": "Glacier Mystic",
+      "category": "caster",
+      "element": "ice",
+      "baseStats": {
+        "attack": 7,
+        "defense": 12,
+        "speed": 8,
+        "magicPower": 30,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 190,
+        "mana": 75
+      },
+      "lore": "Powerful ice mages who conjure blizzards, freezing winds, and frost‑shaping spells."
+    },
+
+    "tier4": {
+      "id": "frostborne_t4",
+      "name": "Winterborn Colossus",
+      "category": "heavy",
+      "element": "ice",
+      "baseStats": {
+        "attack": 24,
+        "defense": 30,
+        "speed": 6,
+        "magicPower": 14,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 330,
+        "mana": 90
+      },
+      "lore": "Massive warriors infused with ancient frost magic, shrugging off blows as if carved from glacier stone."
+    },
+
+    "mythic": {
+      "id": "frostborne_mythic",
+      "name": "Ancient Ice Titan",
+      "category": "mythic",
+      "element": "ice",
+      "baseStats": {
+        "attack": 36,
+        "defense": 42,
+        "speed": 8,
+        "magicPower": 38,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 900,
+        "mana": 260
+      },
+      "lore": "A towering being of eternal frost, capable of freezing entire battalions beneath its glacial presence."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "attack": {
+      "name": "Attack",
+      "powerMultiplier": 1.0,
+      "cost": 0,
+      "cooldown": 0
+    },
+    "power_strike": {
+      "name": "Power Strike",
+      "powerMultiplier": 1.5,
+      "cost": 20,
+      "cooldown": 1
+    },
+    "heavy_slash": {
+      "name": "Heavy Slash",
+      "powerMultiplier": 1.8,
+      "cost": 25,
+      "cooldown": 2
+    },
+    "shield_bash": {
+      "name": "Shield Bash",
+      "powerMultiplier": 1.2,
+      "cost": 15,
+      "cooldown": 1
+    },
+    "taunt": {
+      "name": "Taunt",
+      "powerMultiplier": 0,
+      "cost": 10,
+      "cooldown": 2
+    },
+
+    "fireball": {
+      "name": "Fireball",
+      "powerMultiplier": 1.6,
+      "cost": 25,
+      "cooldown": 1
+    },
+    "ice_spike": {
+      "name": "Ice Spike",
+      "powerMultiplier": 1.4,
+      "cost": 20,
+      "cooldown": 1
+    },
+    "arcane_blast": {
+      "name": "Arcane Blast",
+      "powerMultiplier": 2.0,
+      "cost": 35,
+      "cooldown": 2
+    },
+    "heal": {
+      "name": "Heal",
+      "powerMultiplier": -1.2,
+      "cost": 20,
+      "cooldown": 1
+    },
+    "greater_heal": {
+      "name": "Greater Heal",
+      "powerMultiplier": -2.0,
+      "cost": 35,
+      "cooldown": 2
+    },
+
+    "arrow_shot": {
+      "name": "Arrow Shot",
+      "powerMultiplier": 1.2,
+      "cost": 0,
+      "cooldown": 0
+    },
+    "multi_shot": {
+      "name": "Multi Shot",
+      "powerMultiplier": 1.4,
+      "cost": 20,
+      "cooldown": 2
+    },
+    "poison_arrow": {
+      "name": "Poison Arrow",
+      "powerMultiplier": 1.3,
+      "cost": 15,
+      "cooldown": 1
+    },
+    "rapid_fire": {
+      "name": "Rapid Fire",
+      "powerMultiplier": 1.6,
+      "cost": 25,
+      "cooldown": 2
+    }
+  }
+}

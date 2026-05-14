@@ -1,0 +1,62 @@
+<!-- ============================================================
+     SHADOWSKINGS — QUESTS PANEL (PARTY COMBAT VERSION)
+     ============================================================ -->
+
+<div id="quests-panel" class="overlay-dashboard">
+
+    <!-- CLOSE BUTTON -->
+    <button id="quests-close-btn" class="quests-close-btn">✕</button>
+
+    <h2>Quests</h2>
+    <div class="subtitle">Threads of fate woven through Shadowmere.</div>
+
+    <div class="arcane-console">
+
+        <!-- ============================
+             HERO SELECTION
+             ============================ -->
+        <div class="arcane-panel">
+            <h3>Select Heroes</h3>
+
+            <!-- questsPanel.js populates this -->
+            <div id="quests-hero-list" class="simple-list"></div>
+        </div>
+
+        <!-- ============================
+             QUEST LIST
+             ============================ -->
+        <div class="arcane-panel">
+            <h3>Available Quests</h3>
+
+            <!-- questsPanel.js populates this -->
+            <div id="quests-list" class="simple-list"></div>
+        </div>
+
+        <!-- ============================
+             QUEST STATUS / TIMER / LOG
+             ============================ -->
+        <div class="arcane-panel">
+            <h3>Quest Status</h3>
+
+            <div id="quest-status">
+
+                <!-- TIMER -->
+                <div id="quest-timer" class="quest-timer">
+                    Time Remaining: --
+                </div>
+
+                <!-- LOG -->
+                <div id="quest-log" class="quest-log">
+                    <!-- questsPanel.js writes quest start, progress, and completion -->
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="overlay-footer-hint">
+        Combat quests launch battles. Timer quests resolve automatically.
+    </div>
+
+</div>

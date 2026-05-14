@@ -1,0 +1,117 @@
+{
+  "id": "RACE_SHADOWBORN",
+  "name": "Shadowborn",
+  "portrait": "shadowborn_hero.png",
+
+  "description": "Beings touched by living darkness, striking from the shadows with fear, corruption, and spectral magic.",
+  "identity": "Stealth‑focused, fear‑inducing shadow casters with debuffs, evasion, and life‑drain abilities.",
+
+  "specialAbilities": [
+    "Shadowstep – Increased evasion and accuracy after moving through shadowed tiles.",
+    "Terror Aura – Chance to reduce enemy morale at the start of each round.",
+    "Life‑Drain Strike – A portion of damage dealt restores health."
+  ],
+
+  "passiveTraits": [
+    "Shadow Affinity",
+    "Fear Resistance",
+    "Silent Footfall"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "shadowborn_t1",
+      "name": "Gloom Initiate",
+      "category": "skirmisher",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 10,
+        "defense": 6,
+        "speed": 12,
+        "magicPower": 6,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 12
+      },
+      "lore": "Novices who channel faint shadow magic, slipping between darkness to strike unexpectedly."
+    },
+
+    "tier2": {
+      "id": "shadowborn_t2",
+      "name": "Nightblade Assassin",
+      "category": "infantry",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 20,
+        "defense": 12,
+        "speed": 13,
+        "magicPower": 8,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 24
+      },
+      "lore": "Deadly assassins who blend martial skill with shadow magic, crippling foes before they can react."
+    },
+
+    "tier3": {
+      "id": "shadowborn_t3",
+      "name": "Umbral Warlock",
+      "category": "caster",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 11,
+        "magicPower": 32,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 80
+      },
+      "lore": "Masters of shadow curses, draining spells, and illusions that unravel enemy morale and strength."
+    },
+
+    "tier4": {
+      "id": "shadowborn_t4",
+      "name": "Dreadshade Enforcer",
+      "category": "heavy",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 28,
+        "defense": 24,
+        "speed": 11,
+        "magicPower": 16,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 95
+      },
+      "lore": "Heavily armored shadow warriors who radiate fear, breaking enemy lines through terror and attrition."
+    },
+
+    "mythic": {
+      "id": "shadowborn_mythic",
+      "name": "Eclipse Revenant",
+      "category": "mythic",
+      "element": "shadow",
+      "baseStats": {
+        "attack": 42,
+        "defense": 34,
+        "speed": 14,
+        "magicPower": 40,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 280
+      },
+      "lore": "A spectral champion born of pure darkness, draining life and hope from entire battalions."
+    }
+  }
+}

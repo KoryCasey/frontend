@@ -1,0 +1,77 @@
+<div id="reports-panel" class="overlay-dashboard reports-panel">
+
+    <div class="reports-header">
+        <h2>Mission Reports</h2>
+
+        <!-- ⭐ CLOSE BUTTON ADDED -->
+        <button id="reports-close-btn" class="close-btn">✕</button>
+
+        <div class="subtitle">
+            All scouting, loot, sabotage, reinforce, combat, and future mission reports.
+        </div>
+    </div>
+
+    <div class="reports-controls">
+        <div class="reports-filters" id="reports-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="scouting">Scouting</button>
+            <button class="filter-btn" data-category="loot">Loot</button>
+            <button class="filter-btn" data-category="sabotage">Sabotage</button>
+            <button class="filter-btn" data-category="reinforce">Reinforce</button>
+            <button class="filter-btn" data-category="combat">Combat</button>
+            <button class="filter-btn" data-category="tactical">Tactical</button>
+        </div>
+
+        <div class="reports-tools">
+            <input
+                id="reports-search"
+                class="reports-search"
+                type="text"
+                placeholder="Search reports..."
+            />
+            <button id="reports-delete-all" class="btn-danger">
+                Delete All
+            </button>
+        </div>
+    </div>
+
+    <div id="reports-actions" class="reports-actions hidden">
+        <span id="reports-selected-count">0 selected</span>
+        <button id="reports-delete-selected" class="btn-danger">Delete Selected</button>
+        <button id="reports-forward-selected" class="btn primary">Forward Selected</button>
+    </div>
+
+    <div id="reports-list" class="reports-list">
+        <!-- Filled dynamically by reportsPanel.js -->
+    </div>
+
+    <!-- FORWARD REPORT MODAL -->
+    <div id="send-report-modal" class="send-report-modal hidden">
+        <div class="send-report-backdrop"></div>
+        <div class="send-report-content">
+
+            <div class="send-report-header">
+                <h3>Forward Reports</h3>
+                <button id="send-report-close" class="btn close-btn">✕</button>
+            </div>
+
+            <div class="send-report-body">
+                <label>Recipient Player Name</label>
+                <input type="text" id="send-report-recipient" />
+
+                <label>Optional Message</label>
+                <textarea id="send-report-message"></textarea>
+
+                <div id="send-report-preview" class="send-report-preview">
+                    <!-- Filled by JS -->
+                </div>
+            </div>
+
+            <div class="send-report-footer">
+                <button id="send-report-confirm" class="btn primary">Send</button>
+            </div>
+
+        </div>
+    </div>
+
+</div>

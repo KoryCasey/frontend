@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_DRAGONKIN",
+  "name": "Dragonkin",
+  "portrait": "dragonkin_hero.png",
+
+  "description": "Descendants of ancient dragons, wielding overwhelming strength and elemental fury.",
+  "identity": "High‑damage, high‑morale race with strong elemental attacks and elite frontline dominance.",
+
+  "specialAbilities": [
+    "Draconic Fury – Attack increases each time the unit takes damage.",
+    "Elemental Breath – Chance to unleash a powerful breath attack based on lineage.",
+    "Scaled Hide – Natural armor reduces incoming physical damage."
+  ],
+
+  "passiveTraits": [
+    "Elemental Affinity",
+    "Draconic Resilience",
+    "Ancient Bloodline"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "dragonkin_t1",
+      "name": "Wyrmling Disciple",
+      "category": "infantry",
+      "element": "fire",
+      "baseStats": {
+        "attack": 12,
+        "defense": 9,
+        "speed": 7,
+        "magicPower": 6,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 60,
+        "mana": 14
+      },
+      "lore": "Young Dragonkin who train relentlessly to awaken their dormant draconic power."
+    },
+
+    "tier2": {
+      "id": "dragonkin_t2",
+      "name": "Scaled Vanguard",
+      "category": "infantry",
+      "element": "fire",
+      "baseStats": {
+        "attack": 20,
+        "defense": 16,
+        "speed": 8,
+        "magicPower": 10,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 32
+      },
+      "lore": "Elite warriors clad in thick scales, capable of shrugging off blows that would fell lesser soldiers."
+    },
+
+    "tier3": {
+      "id": "dragonkin_t3",
+      "name": "Flamebound Sorcerer",
+      "category": "caster",
+      "element": "fire",
+      "baseStats": {
+        "attack": 10,
+        "defense": 12,
+        "speed": 9,
+        "magicPower": 30,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 80
+      },
+      "lore": "Mages who channel the ancient fire of their ancestors, unleashing devastating elemental spells."
+    },
+
+    "tier4": {
+      "id": "dragonkin_t4",
+      "name": "Drakeguard Champion",
+      "category": "heavy",
+      "element": "fire",
+      "baseStats": {
+        "attack": 32,
+        "defense": 30,
+        "speed": 9,
+        "magicPower": 16,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 100
+      },
+      "lore": "Towering champions whose scales rival steel, leading charges with unstoppable force."
+    },
+
+    "mythic": {
+      "id": "dragonkin_mythic",
+      "name": "Ancient Dragonlord",
+      "category": "mythic",
+      "element": "fire",
+      "baseStats": {
+        "attack": 48,
+        "defense": 40,
+        "speed": 12,
+        "magicPower": 40,
+        "morale": 36
+      },
+      "trainCost": {
+        "gold": 950,
+        "mana": 280
+      },
+      "lore": "A near‑mythical being of overwhelming power, embodying the full might of the ancient dragon lineage."
+    }
+  }
+}

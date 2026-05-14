@@ -1,0 +1,47 @@
+{
+    "id": "kael",
+    "name": "Kael",
+    "portrait": "assets/portraits/heroes/kael.png",
+
+    "stats": {
+        "power": 120,
+        "defense": 80,
+        "health": 900,
+        "speed": 15,
+        "resistance": 10,
+
+        "magic": 70,
+        "attack": 0,
+        "ranged": 0,
+
+        "dodge": 5,
+        "block": 3,
+        "crit": 7
+    },
+
+    "abilities": [
+        "magicBolt",
+        "fireball",
+        "heal",
+        "arcaneShield"
+    ],
+
+    "gear": {
+        "helmet": null,
+        "shoulder_left": null,
+        "shoulder_right": null,
+        "breastplate": null,
+        "cloak": null,
+        "gauntlet_left": null,
+        "gauntlet_right": null,
+        "vambrace_left": null,
+        "vambrace_right": null,
+        "belt": null,
+        "cuisse_left": null,
+        "cuisse_right": null,
+        "knee_piece": null,
+        "jambeau": null,
+        "solleret": null,
+        "sword": null
+    }
+}

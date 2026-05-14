@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_AVIAN",
+  "name": "Avian",
+  "portrait": "avian_hero.png",
+
+  "description": "Skyborn warriors who command the winds and strike with unmatched speed.",
+  "identity": "High‑mobility race specializing in aerial assaults and wind‑based magic.",
+
+  "specialAbilities": [
+    "Windborne Agility – Increased evasion while above 50% morale.",
+    "Sky Commander – Bonus damage when attacking from initiative advantage.",
+    "Gale Barrier – Small chance to deflect ranged attacks."
+  ],
+
+  "passiveTraits": [
+    "Featherlight Movement",
+    "Wind Affinity",
+    "Aerial Discipline"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "avian_t1",
+      "name": "Feather Scout",
+      "category": "skirmisher",
+      "element": "wind",
+      "baseStats": {
+        "attack": 8,
+        "defense": 6,
+        "speed": 12,
+        "magicPower": 4,
+        "morale": 10
+      },
+      "trainCost": {
+        "gold": 45,
+        "mana": 8
+      },
+      "lore": "Swift scouts who glide on thermal currents, gathering intelligence and harassing enemy lines."
+    },
+
+    "tier2": {
+      "id": "avian_t2",
+      "name": "Skyblade Warrior",
+      "category": "infantry",
+      "element": "wind",
+      "baseStats": {
+        "attack": 16,
+        "defense": 12,
+        "speed": 14,
+        "magicPower": 6,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 110,
+        "mana": 20
+      },
+      "lore": "Elite aerial fighters who dive from above with bladed wings and unmatched precision."
+    },
+
+    "tier3": {
+      "id": "avian_t3",
+      "name": "Stormcaller Adept",
+      "category": "caster",
+      "element": "wind",
+      "baseStats": {
+        "attack": 10,
+        "defense": 10,
+        "speed": 13,
+        "magicPower": 24,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 170,
+        "mana": 55
+      },
+      "lore": "Mystics who channel the fury of the skies, unleashing slicing winds and crackling storm magic."
+    },
+
+    "tier4": {
+      "id": "avian_t4",
+      "name": "Tempest Guardian",
+      "category": "heavy",
+      "element": "wind",
+      "baseStats": {
+        "attack": 24,
+        "defense": 22,
+        "speed": 11,
+        "magicPower": 14,
+        "morale": 22
+      },
+      "trainCost": {
+        "gold": 290,
+        "mana": 75
+      },
+      "lore": "Armored sky‑sentinels who ride violent gusts, shielding allies and disrupting enemy formations."
+    },
+
+    "mythic": {
+      "id": "avian_mythic",
+      "name": "Storm Sovereign",
+      "category": "mythic",
+      "element": "wind",
+      "baseStats": {
+        "attack": 36,
+        "defense": 30,
+        "speed": 18,
+        "magicPower": 32,
+        "morale": 30
+      },
+      "trainCost": {
+        "gold": 780,
+        "mana": 190
+      },
+      "lore": "A legendary ruler of the skies, commanding hurricanes with a single cry and striking faster than sight."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1713639200000,
+        "category": "scouting",
+        "type": "scoutunit_shadowmere",
+        "origin": { "x": 12, "y": 44 },
+        "target": { "x": 15, "y": 47 },
+        "payload": { ... },
+        "selection": { ... },
+        "createdAt": 1713639200000
+    },
+    ...
+]

@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_HUMAN",
+  "name": "Human",
+  "portrait": "humans_hero.png",
+
+  "description": "Adaptable and determined, humans excel through discipline, strategy, and coordinated tactics.",
+  "identity": "Balanced, versatile race with strong morale, formation bonuses, and adaptable unit roles.",
+
+  "specialAbilities": [
+    "Battle Drills – Increased accuracy and defense when adjacent to allies.",
+    "Adaptive Tactics – Gains small bonuses when switching targets or roles.",
+    "Rallying Cry – Boosts morale of nearby allies when a human unit defeats an enemy."
+  ],
+
+  "passiveTraits": [
+    "Adaptability",
+    "Coordinated Training",
+    "Steadfast Will"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "human_t1",
+      "name": "Militia Recruit",
+      "category": "infantry",
+      "element": "none",
+      "baseStats": {
+        "attack": 9,
+        "defense": 8,
+        "speed": 8,
+        "magicPower": 2,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 45,
+        "mana": 0
+      },
+      "lore": "Ordinary citizens trained to defend their homeland, forming the backbone of early armies."
+    },
+
+    "tier2": {
+      "id": "human_t2",
+      "name": "Longbow Archer",
+      "category": "ranged",
+      "element": "none",
+      "baseStats": {
+        "attack": 18,
+        "defense": 10,
+        "speed": 11,
+        "magicPower": 4,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 130,
+        "mana": 10
+      },
+      "lore": "Skilled archers trained in precision volleys, capable of controlling the battlefield from afar."
+    },
+
+    "tier3": {
+      "id": "human_t3",
+      "name": "Battle Cleric",
+      "category": "caster",
+      "element": "light",
+      "baseStats": {
+        "attack": 10,
+        "defense": 12,
+        "speed": 10,
+        "magicPower": 26,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 180,
+        "mana": 70
+      },
+      "lore": "Holy warriors who blend martial skill with restorative and protective magic."
+    },
+
+    "tier4": {
+      "id": "human_t4",
+      "name": "Knight of the Realm",
+      "category": "heavy",
+      "element": "none",
+      "baseStats": {
+        "attack": 26,
+        "defense": 26,
+        "speed": 10,
+        "magicPower": 10,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 330,
+        "mana": 40
+      },
+      "lore": "Elite cavalry trained in honor and discipline, forming the core of human heavy forces."
+    },
+
+    "mythic": {
+      "id": "human_mythic",
+      "name": "Paragon Champion",
+      "category": "mythic",
+      "element": "light",
+      "baseStats": {
+        "attack": 36,
+        "defense": 34,
+        "speed": 14,
+        "magicPower": 30,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 900,
+        "mana": 220
+      },
+      "lore": "A legendary hero whose deeds inspire nations, embodying the pinnacle of human potential."
+    }
+  }
+}

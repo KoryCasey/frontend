@@ -1,0 +1,117 @@
+{
+  "id": "RACE_HALFLING",
+  "name": "Halfling",
+  "portrait": "halfling_hero.png",
+
+  "description": "Small but spirited folk known for their agility, optimism, and uncanny luck.",
+  "identity": "Evasive, morale‑driven support race with high speed, trickery, and luck‑based effects.",
+
+  "specialAbilities": [
+    "Lucky Escape – Chance to completely avoid incoming attacks.",
+    "Inspiring Cheer – Boosts morale of nearby allies at the start of battle.",
+    "Quickstep – Gains temporary speed when dodging an attack."
+  ],
+
+  "passiveTraits": [
+    "Lightfooted",
+    "High Spirits",
+    "Fortunate Soul"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "halfling_t1",
+      "name": "Burrow Scout",
+      "category": "skirmisher",
+      "element": "nature",
+      "baseStats": {
+        "attack": 7,
+        "defense": 6,
+        "speed": 12,
+        "magicPower": 4,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 40,
+        "mana": 8
+      },
+      "lore": "Swift scouts who rely on agility and luck to outmaneuver foes and relay vital information."
+    },
+
+    "tier2": {
+      "id": "halfling_t2",
+      "name": "Slingrunner",
+      "category": "ranged",
+      "element": "nature",
+      "baseStats": {
+        "attack": 16,
+        "defense": 9,
+        "speed": 14,
+        "magicPower": 6,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 120,
+        "mana": 20
+      },
+      "lore": "Expert slingers who strike from afar with surprising accuracy, often hitting weak points by sheer luck."
+    },
+
+    "tier3": {
+      "id": "halfling_t3",
+      "name": "Hearthmage",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 8,
+        "defense": 10,
+        "speed": 11,
+        "magicPower": 26,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 175,
+        "mana": 70
+      },
+      "lore": "Mages who channel comforting hearth‑magic to bolster allies and confound enemies with warm illusions."
+    },
+
+    "tier4": {
+      "id": "halfling_t4",
+      "name": "Boundfoot Defender",
+      "category": "heavy",
+      "element": "nature",
+      "baseStats": {
+        "attack": 20,
+        "defense": 22,
+        "speed": 10,
+        "magicPower": 10,
+        "morale": 24
+      },
+      "trainCost": {
+        "gold": 300,
+        "mana": 80
+      },
+      "lore": "Stout defenders who use clever positioning and unshakable morale to hold the line far longer than expected."
+    },
+
+    "mythic": {
+      "id": "halfling_mythic",
+      "name": "Fortune‑Touched Hero",
+      "category": "mythic",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 32,
+        "defense": 30,
+        "speed": 16,
+        "magicPower": 34,
+        "morale": 36
+      },
+      "trainCost": {
+        "gold": 880,
+        "mana": 240
+      },
+      "lore": "A legendary halfling blessed by fate itself, turning the tide of battle through impossible strokes of luck."
+    }
+  }
+}

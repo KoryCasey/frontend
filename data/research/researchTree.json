@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "pillars": {
+
+    "military": {
+      "id": "military",
+      "name": "Military Research",
+      "nodes": [
+        {
+          "id": "military_infantry_mastery_1",
+          "name": "Infantry Mastery I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 500,
+          "costMana": 0,
+          "timeSeconds": 600,
+          "effects": {
+            "infantry.hp.mult": 0.02,
+            "infantry.def.mult": 0.01
+          }
+        },
+        {
+          "id": "military_infantry_mastery_2",
+          "name": "Infantry Mastery II",
+          "pillar": "military",
+          "tier": 1,
+          "requires": ["military_infantry_mastery_1"],
+          "costGold": 1000,
+          "costMana": 0,
+          "timeSeconds": 900,
+          "effects": {
+            "infantry.hp.mult": 0.04,
+            "infantry.def.mult": 0.02
+          }
+        },
+        {
+          "id": "military_archer_mastery_1",
+          "name": "Archer Mastery I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 500,
+          "costMana": 0,
+          "timeSeconds": 600,
+          "effects": {
+            "archer.atk.mult": 0.03,
+            "archer.accuracy.mult": 0.02
+          }
+        },
+        {
+          "id": "military_cavalry_mastery_1",
+          "name": "Cavalry Mastery I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 500,
+          "costMana": 0,
+          "timeSeconds": 600,
+          "effects": {
+            "cavalry.atk.mult": 0.03,
+            "cavalry.charge.mult": 0.02
+          }
+        },
+        {
+          "id": "military_mage_mastery_1",
+          "name": "Mage Mastery I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 400,
+          "costMana": 100,
+          "timeSeconds": 600,
+          "effects": {
+            "mage.magicAtk.mult": 0.04,
+            "mage.manaEfficiency.mult": 0.02
+          }
+        },
+        {
+          "id": "military_weapon_forging_1",
+          "name": "Weapon Forging I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 1500,
+          "costMana": 0,
+          "timeSeconds": 1200,
+          "effects": {
+            "all.atk.mult": 0.03
+          }
+        },
+        {
+          "id": "military_armor_reinforcement_1",
+          "name": "Armor Reinforcement I",
+          "pillar": "military",
+          "tier": 1,
+          "requires": [],
+          "costGold": 1500,
+          "costMana": 0,
+          "timeSeconds": 1200,
+          "effects": {
+            "all.def.mult": 0.03
+          }
+        },
+        {
+          "id": "military_siege_mastery_1",
+          "name": "Siege Mastery I",
+          "pillar": "military",
+          "tier": 2,
+          "requires": ["military_weapon_forging_1"],
+          "costGold": 2000,
+          "costMana": 0,
+          "timeSeconds": 1800,
+          "effects": {
+            "siege.wallDmg.mult": 0.10,
+            "siege.towerDmg.mult": 0.10
+          }
+        }
+      ]
+    },
+
+    "castle": {
+      "id": "castle",
+      "name": "Castle & Defense",
+      "nodes": [
+        {
+          "id": "castle_level_1",
+          "name": "Castle Level I",
+          "pillar": "castle",
+          "tier": 1,
+          "requires": [],
+          "costGold": 1000,
+          "costMana": 0,
+          "timeSeconds": 900,
+          "effects": {
+            "castle.level": 1
+          }
+        },
+        {
+          "id": "castle_wall_strength_1",
+          "name": "Wall Reinforcement I",
+          "pillar": "castle",
+          "tier": 1,
+          "requires": ["castle_level_1"],
+          "costGold": 1500,
+          "costMana": 0,
+          "timeSeconds": 1200,
+          "effects": {
+            "castle.wall.hp.mult": 0.10
+          }
+        },
+        {
+          "id": "castle_archer_tower_1",
+          "name": "Archer Tower I",
+          "pillar": "castle",
+          "tier": 1,
+          "requires": ["castle_level_1"],
+          "costGold": 1200,
+          "costMana": 0,
+          "timeSeconds": 900,
+          "effects": {
+            "tower.archer.dmg.mult": 0.10
+          }
+        },
+        {
+          "id": "castle_ballista_tower_1",
+          "name": "Ballista Tower I",
+          "pillar": "castle",
+          "tier": 2,
+          "requires": ["castle_archer_tower_1"],
+          "costGold": 2000,
+          "costMana": 0,
+          "timeSeconds": 1800,
+          "effects": {
+            "tower.ballista.dmg.mult": 0.15
+          }
+        },
+        {
+          "id": "castle_mage_tower_1",
+          "name": "Mage Tower I",
+          "pillar": "castle",
+          "tier": 2,
+          "requires": ["castle_level_1"],
+          "costGold": 1500,
+          "costMana": 300,
+          "timeSeconds": 1800,
+          "effects": {
+            "tower.mage.dmg.mult": 0.15,
+            "tower.mage.debuffChance.mult": 0.05
+          }
+        },
+        {
+          "id": "castle_reinforcement_efficiency_1",
+          "name": "Reinforcement Efficiency I",
+          "pillar": "castle",
+          "tier": 2,
+          "requires": ["castle_level_1"],
+          "costGold": 1000,
+          "costMana": 200,
+          "timeSeconds": 1200,
+          "effects": {
+            "stationed.bonus.mult": 0.05
+          }
+        }
+      ]
+    },
+
+    "magic": {
+      "id": "magic",
+      "name": "Magic & Arcana",
+      "nodes": [
+        {
+          "id": "magic_arcane_theory_1",
+          "name": "Arcane Theory I",
+          "pillar": "magic",
+          "tier": 1,
+          "requires": [],
+          "costGold": 300,
+          "costMana": 200,
+          "timeSeconds": 600,
+          "effects": {
+            "magic.power.mult": 0.05
+          }
+        },
+        {
+          "id": "magic_elemental_affinity_fire",
+          "name": "Elemental Affinity: Fire",
+          "pillar": "magic",
+          "tier": 1,
+          "requires": ["magic_arcane_theory_1"],
+          "costGold": 500,
+          "costMana": 300,
+          "timeSeconds": 900,
+          "effects": {
+            "magic.fire.unlock": 1
+          }
+        },
+        {
+          "id": "magic_elemental_affinity_frost",
+          "name": "Elemental Affinity: Frost",
+          "pillar": "magic",
+          "tier": 1,
+          "requires": ["magic_arcane_theory_1"],
+          "costGold": 500,
+          "costMana": 300,
+          "timeSeconds": 900,
+          "effects": {
+            "magic.frost.unlock": 1
+          }
+        },
+        {
+          "id": "magic_elemental_affinity_storm",
+          "name": "Elemental Affinity: Storm",
+          "pillar": "magic",
+          "tier": 1,
+          "requires": ["magic_arcane_theory_1"],
+          "costGold": 500,
+          "costMana": 300,
+          "timeSeconds": 900,
+          "effects": {
+            "magic.storm.unlock": 1
+          }
+        },
+        {
+          "id": "magic_elemental_affinity_shadow",
+          "name": "Elemental Affinity: Shadow",
+          "pillar": "magic",
+          "tier": 1,
+          "requires": ["magic_arcane_theory_1"],
+          "costGold": 500,
+          "costMana": 300,
+          "timeSeconds": 900,
+          "effects": {
+            "magic.shadow.unlock": 1
+          }
+        },
+        {
+          "id": "magic_ritual_inferno_circle",
+          "name": "Ritual: Inferno Circle",
+          "pillar": "magic",
+          "tier": 2,
+          "requires": ["magic_elemental_affinity_fire"],
+          "costGold": 1500,
+          "costMana": 800,
+          "timeSeconds": 2400,
+          "effects": {
+            "spell.infernoCircle.unlock": 1
+          }
+        },
+        {
+          "id": "magic_ritual_blizzard_veil",
+          "name": "Ritual: Blizzard Veil",
+          "pillar": "magic",
+          "tier": 2,
+          "requires": ["magic_elemental_affinity_frost"],
+          "costGold": 1500,
+          "costMana": 800,
+          "timeSeconds": 2400,
+          "effects": {
+            "spell.blizzardVeil.unlock": 1
+          }
+        },
+        {
+          "id": "magic_ritual_chain_lightning",
+          "name": "Ritual: Chain Lightning Storm",
+          "pillar": "magic",
+          "tier": 2,
+          "requires": ["magic_elemental_affinity_storm"],
+          "costGold": 1500,
+          "costMana": 800,
+          "timeSeconds": 2400,
+          "effects": {
+            "spell.chainLightning.unlock": 1
+          }
+        },
+        {
+          "id": "magic_ritual_nightfall",
+          "name": "Ritual: Nightfall",
+          "pillar": "magic",
+          "tier": 2,
+          "requires": ["magic_elemental_affinity_shadow"],
+          "costGold": 1500,
+          "costMana": 800,
+          "timeSeconds": 2400,
+          "effects": {
+            "spell.nightfall.unlock": 1
+          }
+        },
+        {
+          "id": "magic_world_meteor_strike",
+          "name": "World Magic: Meteor Strike",
+          "pillar": "magic",
+          "tier": 3,
+          "requires": ["magic_ritual_inferno_circle"],
+          "costGold": 5000,
+          "costMana": 5000,
+          "timeSeconds": 7200,
+          "effects": {
+            "worldSpell.meteorStrike.unlock": 1
+          }
+        },
+        {
+          "id": "magic_world_absolute_zero",
+          "name": "World Magic: Absolute Zero",
+          "pillar": "magic",
+          "tier": 3,
+          "requires": ["magic_ritual_blizzard_veil"],
+          "costGold": 5000,
+          "costMana": 5000,
+          "timeSeconds": 7200,
+          "effects": {
+            "worldSpell.absoluteZero.unlock": 1
+          }
+        },
+        {
+          "id": "magic_world_tempest_wrath",
+          "name": "World Magic: Tempest Wrath",
+          "pillar": "magic",
+          "tier": 3,
+          "requires": ["magic_ritual_chain_lightning"],
+          "costGold": 5000,
+          "costMana": 5000,
+          "timeSeconds": 7200,
+          "effects": {
+            "worldSpell.tempestWrath.unlock": 1
+          }
+        },
+        {
+          "id": "magic_world_eclipse",
+          "name": "World Magic: Eclipse",
+          "pillar": "magic",
+          "tier": 3,
+          "requires": ["magic_ritual_nightfall"],
+          "costGold": 5000,
+          "costMana": 5000,
+          "timeSeconds": 7200,
+          "effects": {
+            "worldSpell.eclipse.unlock": 1
+          }
+        },
+        {
+          "id": "magic_summon_emberwyrm",
+          "name": "Summon Emberwyrm",
+          "pillar": "magic",
+          "tier": 4,
+          "requires": ["magic_world_meteor_strike"],
+          "costGold": 8000,
+          "costMana": 12000,
+          "timeSeconds": 14400,
+          "effects": {
+            "summon.emberwyrm.unlock": 1
+          }
+        },
+        {
+          "id": "magic_summon_frostwyrm",
+          "name": "Summon Frostwyrm",
+          "pillar": "magic",
+          "tier": 4,
+          "requires": ["magic_world_absolute_zero"],
+          "costGold": 8000,
+          "costMana": 12000,
+          "timeSeconds": 14400,
+          "effects": {
+            "summon.frostwyrm.unlock": 1
+          }
+        },
+        {
+          "id": "magic_summon_storm_dragon",
+          "name": "Summon Storm Dragon",
+          "pillar": "magic",
+          "tier": 4,
+          "requires": ["magic_world_tempest_wrath"],
+          "costGold": 8000,
+          "costMana": 12000,
+          "timeSeconds": 14400,
+          "effects": {
+            "summon.stormDragon.unlock": 1
+          }
+        },
+        {
+          "id": "magic_summon_void_dragon",
+          "name": "Summon Void Dragon",
+          "pillar": "magic",
+          "tier": 4,
+          "requires": ["magic_world_eclipse"],
+          "costGold": 8000,
+          "costMana": 12000,
+          "timeSeconds": 14400,
+          "effects": {
+            "summon.voidDragon.unlock": 1
+          }
+        }
+      ]
+    },
+
+    "mythic": {
+      "id": "mythic",
+      "name": "Mythic & Faction",
+      "nodes": [
+        {
+          "id": "mythic_alliance_coordination_1",
+          "name": "Alliance Coordination I",
+          "pillar": "mythic",
+          "tier": 1,
+          "requires": [],
+          "costGold": 1000,
+          "costMana": 300,
+          "timeSeconds": 1200,
+          "effects": {
+            "alliance.reinforcement.mult": 0.05
+          }
+        },
+        {
+          "id": "mythic_hero_aura_1",
+          "name": "Hero Aura Amplification I",
+          "pillar": "mythic",
+          "tier": 1,
+          "requires": [],
+          "costGold": 1500,
+          "costMana": 500,
+          "timeSeconds": 1800,
+          "effects": {
+            "hero.aura.mult": 0.10
+          }
+        },
+        {
+          "id": "mythic_stationed_bonus_1",
+          "name": "Stationed Troop Synergy I",
+          "pillar": "mythic",
+          "tier": 2,
+          "requires": ["mythic_alliance_coordination_1"],
+          "costGold": 2000,
+          "costMana": 800,
+          "timeSeconds": 2400,
+          "effects": {
+            "stationed.bonus.mult": 0.10
+          }
+        }
+      ]
+    }
+
+  }
+}

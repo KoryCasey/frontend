@@ -1,0 +1,117 @@
+{
+  "id": "RACE_CELESTIALS",
+  "name": "Celestials",
+  "portrait": "celestials_hero.png",
+
+  "description": "Radiant beings forged from starlight and divine essence.",
+  "identity": "Defensive, high‑morale race with powerful light magic and exceptional resilience.",
+
+  "specialAbilities": [
+    "Radiant Aegis – Reduces incoming magic damage.",
+    "Starlit Blessing – Chance to heal allies at the start of each round.",
+    "Judgment Beam – Bonus damage against dark‑aligned enemies."
+  ],
+
+  "passiveTraits": [
+    "Light Affinity",
+    "Divine Resilience",
+    "Unshakable Will"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "celestials_t1",
+      "name": "Luminary Initiate",
+      "category": "infantry",
+      "element": "light",
+      "baseStats": {
+        "attack": 9,
+        "defense": 10,
+        "speed": 7,
+        "magicPower": 6,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 12
+      },
+      "lore": "Novice warriors who channel faint celestial light to protect their allies."
+    },
+
+    "tier2": {
+      "id": "celestials_t2",
+      "name": "Starborne Guardian",
+      "category": "infantry",
+      "element": "light",
+      "baseStats": {
+        "attack": 15,
+        "defense": 18,
+        "speed": 8,
+        "magicPower": 10,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 130,
+        "mana": 30
+      },
+      "lore": "Shieldbearers infused with astral energy, forming the radiant bulwark of Celestial armies."
+    },
+
+    "tier3": {
+      "id": "celestials_t3",
+      "name": "Dawncaller Priest",
+      "category": "caster",
+      "element": "light",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 9,
+        "magicPower": 26,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 185,
+        "mana": 70
+      },
+      "lore": "Priests who wield the first light of dawn, healing allies and smiting foes with holy brilliance."
+    },
+
+    "tier4": {
+      "id": "celestials_t4",
+      "name": "Seraphic Vanguard",
+      "category": "heavy",
+      "element": "light",
+      "baseStats": {
+        "attack": 22,
+        "defense": 30,
+        "speed": 10,
+        "magicPower": 16,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 320,
+        "mana": 90
+      },
+      "lore": "Winged champions clad in radiant armor, descending upon battlefields as divine protectors."
+    },
+
+    "mythic": {
+      "id": "celestials_mythic",
+      "name": "Eternal Archon",
+      "category": "mythic",
+      "element": "light",
+      "baseStats": {
+        "attack": 34,
+        "defense": 40,
+        "speed": 12,
+        "magicPower": 36,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 850,
+        "mana": 240
+      },
+      "lore": "A transcendent being of pure celestial radiance, embodying the will of the heavens themselves."
+    }
+  }
+}

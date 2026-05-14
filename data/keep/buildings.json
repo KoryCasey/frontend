@@ -1,0 +1,122 @@
+{
+    "castle": {
+        "guardTower": {
+            "acresCost": 1,
+            "buildTime": 3,
+            "effects": {
+                "defenseRating": 2,
+                "scoutDetection": 1
+            },
+            "description": "Basic defensive tower increasing defense and scout detection."
+        },
+        "watchTower": {
+            "acresCost": 1,
+            "buildTime": 4,
+            "effects": {
+                "scoutDetection": 3
+            },
+            "description": "Improves visibility and scout detection."
+        },
+        "vault": {
+            "acresCost": 2,
+            "buildTime": 5,
+            "effects": {
+                "goldStorage": 250
+            },
+            "description": "Increases gold storage capacity."
+        },
+        "ballista": {
+            "acresCost": 2,
+            "buildTime": 6,
+            "effects": {
+                "siegeDefense": 4
+            },
+            "description": "Powerful anti‑siege weapon increasing siege defense."
+        },
+        "catapult": {
+            "acresCost": 3,
+            "buildTime": 7,
+            "effects": {
+                "siegeDefense": 6
+            },
+            "description": "Heavy siege weapon providing strong defensive capability."
+        },
+        "oilPot": {
+            "acresCost": 1,
+            "buildTime": 2,
+            "effects": {
+                "defenseRating": 1
+            },
+            "description": "Boiling oil used to repel attackers."
+        },
+        "arrowSlit": {
+            "acresCost": 1,
+            "buildTime": 2,
+            "effects": {
+                "defenseRating": 1
+            },
+            "description": "Improves ranged defense from castle walls."
+        },
+        "rampart": {
+            "acresCost": 2,
+            "buildTime": 5,
+            "effects": {
+                "defenseRating": 3,
+                "siegeDefense": 2
+            },
+            "description": "Reinforced defensive wall section."
+        }
+    },
+
+    "mageTower": {
+        "mageTower": {
+            "acresCost": 1,
+            "buildTime": 3,
+            "effects": {
+                "manaRegen": 1
+            },
+            "description": "Basic magical tower increasing mana regeneration."
+        },
+        "arcaneSanctum": {
+            "acresCost": 2,
+            "buildTime": 5,
+            "effects": {
+                "spellPower": 2
+            },
+            "description": "A sanctum that enhances magical potency."
+        },
+        "manaWell": {
+            "acresCost": 1,
+            "buildTime": 4,
+            "effects": {
+                "manaStorage": 150
+            },
+            "description": "Stores raw mana for spellcasting."
+        },
+        "runicWard": {
+            "acresCost": 1,
+            "buildTime": 4,
+            "effects": {
+                "arcaneDefense": 3
+            },
+            "description": "Protective runes that shield the keep from magical attacks."
+        },
+        "scryingChamber": {
+            "acresCost": 2,
+            "buildTime": 6,
+            "effects": {
+                "scoutDetection": 2
+            },
+            "description": "Allows magical surveillance of surrounding lands."
+        },
+        "summoningCircle": {
+            "acresCost": 3,
+            "buildTime": 8,
+            "effects": {
+                "spellPower": 3,
+                "manaRegen": 1
+            },
+            "description": "A powerful circle enabling advanced magical rituals."
+        }
+    }
+}

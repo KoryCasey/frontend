@@ -1,0 +1,117 @@
+{
+  "id": "RACE_DEEPKIN",
+  "name": "Deepkin",
+  "portrait": "deepkin_hero.png",
+
+  "description": "Ancient ocean‑dwellers who command the tides and wield abyssal magic.",
+  "identity": "Control‑oriented race with high magic resistance, strong debuffs, and fluid battlefield mobility.",
+
+  "specialAbilities": [
+    "Tidal Flow – Gains speed when switching roles or repositioning.",
+    "Abyssal Pressure – Reduces enemy morale when Deepkin units are nearby.",
+    "Water Veil – Chance to negate physical attacks through fluid evasion."
+  ],
+
+  "passiveTraits": [
+    "Water Affinity",
+    "Pressure Hardened",
+    "Amphibious Movement"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "deepkin_t1",
+      "name": "Reef Initiate",
+      "category": "infantry",
+      "element": "water",
+      "baseStats": {
+        "attack": 8,
+        "defense": 9,
+        "speed": 7,
+        "magicPower": 6,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 12
+      },
+      "lore": "Novice warriors trained in underwater combat, striking with coral‑forged blades."
+    },
+
+    "tier2": {
+      "id": "deepkin_t2",
+      "name": "Tidebreaker Guard",
+      "category": "infantry",
+      "element": "water",
+      "baseStats": {
+        "attack": 16,
+        "defense": 17,
+        "speed": 9,
+        "magicPower": 8,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 125,
+        "mana": 28
+      },
+      "lore": "Elite defenders who manipulate water currents to deflect blows and maintain formation."
+    },
+
+    "tier3": {
+      "id": "deepkin_t3",
+      "name": "Abyssal Channeler",
+      "category": "caster",
+      "element": "water",
+      "baseStats": {
+        "attack": 7,
+        "defense": 10,
+        "speed": 10,
+        "magicPower": 26,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 175,
+        "mana": 65
+      },
+      "lore": "Mystics who draw power from the ocean’s depths, unleashing crushing waves and drowning hexes."
+    },
+
+    "tier4": {
+      "id": "deepkin_t4",
+      "name": "Leviathan Knight",
+      "category": "heavy",
+      "element": "water",
+      "baseStats": {
+        "attack": 24,
+        "defense": 28,
+        "speed": 8,
+        "magicPower": 14,
+        "morale": 24
+      },
+      "trainCost": {
+        "gold": 315,
+        "mana": 85
+      },
+      "lore": "Armored champions who ride massive sea‑beasts into battle, crushing foes beneath tidal force."
+    },
+
+    "mythic": {
+      "id": "deepkin_mythic",
+      "name": "Abyss Sovereign",
+      "category": "mythic",
+      "element": "water",
+      "baseStats": {
+        "attack": 34,
+        "defense": 38,
+        "speed": 12,
+        "magicPower": 38,
+        "morale": 32
+      },
+      "trainCost": {
+        "gold": 860,
+        "mana": 230
+      },
+      "lore": "A ruler of the darkest trenches, commanding the crushing weight of the abyss itself."
+    }
+  }
+}

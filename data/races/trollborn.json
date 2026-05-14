@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_TROLLBORN",
+  "name": "Trollborn",
+  "portrait": "trollborn_hero.png",
+
+  "description": "Massive, regenerative warriors whose bodies knit wounds rapidly, growing stronger as battle intensifies.",
+  "identity": "Regeneration‑focused melee race with berserk scaling, immense durability, and crushing physical power.",
+
+  "specialAbilities": [
+    "Rapid Regeneration – Restores health each round; healing increases when below 50% HP.",
+    "Berserk Fury – Gains attack and speed as they take damage.",
+    "Thick Hide – Natural armor reduces incoming physical damage."
+  ],
+
+  "passiveTraits": [
+    "Regenerative Physiology",
+    "Berserker Instinct",
+    "Mountainborn Endurance"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "trollborn_t1",
+      "name": "Mossback Grunt",
+      "category": "infantry",
+      "element": "nature",
+      "baseStats": {
+        "attack": 11,
+        "defense": 10,
+        "speed": 7,
+        "magicPower": 2,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 8
+      },
+      "lore": "Young Trollborn whose thick skin and natural regeneration already make them tougher than most soldiers."
+    },
+
+    "tier2": {
+      "id": "trollborn_t2",
+      "name": "Stonehide Bruiser",
+      "category": "infantry",
+      "element": "nature",
+      "baseStats": {
+        "attack": 20,
+        "defense": 18,
+        "speed": 8,
+        "magicPower": 4,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 145,
+        "mana": 20
+      },
+      "lore": "Frontline warriors whose stone‑like hide and berserk strength make them devastating in close combat."
+    },
+
+    "tier3": {
+      "id": "trollborn_t3",
+      "name": "Ridgecaller Shaman",
+      "category": "caster",
+      "element": "nature",
+      "baseStats": {
+        "attack": 8,
+        "defense": 14,
+        "speed": 8,
+        "magicPower": 28,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 75
+      },
+      "lore": "Mystics who channel earth and nature magic to enhance regeneration, harden skin, and weaken enemy resolve."
+    },
+
+    "tier4": {
+      "id": "trollborn_t4",
+      "name": "Mountaincrusher",
+      "category": "heavy",
+      "element": "nature",
+      "baseStats": {
+        "attack": 32,
+        "defense": 30,
+        "speed": 8,
+        "magicPower": 12,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 90
+      },
+      "lore": "Massive Trollborn brutes capable of smashing through fortifications and shrugging off wounds that would fell giants."
+    },
+
+    "mythic": {
+      "id": "trollborn_mythic",
+      "name": "Elder Regenerator",
+      "category": "mythic",
+      "element": "nature",
+      "baseStats": {
+        "attack": 44,
+        "defense": 38,
+        "speed": 10,
+        "magicPower": 34,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 260
+      },
+      "lore": "An ancient Trollborn whose regeneration borders on immortality, healing faster than most armies can inflict damage."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+﻿{
+  "factions": [
+    {
+      "id": "faction_shadow_claw",
+      "name": "Shadow Claw",
+      "motto": "From Darkness, Precision",
+      "description": "A faction of assassins and scouts who strike unseen.",
+      "houseId": null,
+      "general": "ShadowGeneral",
+      "officers": [
+        "ShadowOfficer1",
+        "ShadowOfficer2",
+        "ShadowOfficer3",
+        "ShadowOfficer4"
+      ],
+      "members": [
+        "ShadowMember1",
+        "ShadowMember2",
+        "ShadowMember3",
+        "ShadowMember4",
+        "ShadowMember5",
+        "ShadowMember6",
+        "ShadowMember7",
+        "ShadowMember8",
+        "ShadowMember9",
+        "ShadowMember10",
+        "ShadowMember11",
+        "ShadowMember12",
+        "ShadowMember13",
+        "ShadowMember14",
+        "ShadowMember15"
+      ],
+      "invites": [],
+      "createdAt": 1713120000000
+    },
+    {
+      "id": "faction_iron_vanguard",
+      "name": "Iron Vanguard",
+      "motto": "Strength Above All",
+      "description": "A disciplined military faction known for heavy infantry.",
+      "houseId": null,
+      "general": "IronGeneral",
+      "officers": [],
+      "members": [],
+      "invites": [],
+      "createdAt": 1713120000001
+    },
+    {
+      "id": "faction_stormborn",
+      "name": "Stormborn",
+      "motto": "Ride the Tempest",
+      "description": "A faction of riders and skirmishers who excel in mobility.",
+      "houseId": null,
+      "general": "StormGeneral",
+      "officers": [],
+      "members": [],
+      "invites": [],
+      "createdAt": 1713120000002
+    },
+    {
+      "id": "faction_1776209444709",
+      "name": "Kong Island",
+      "motto": "Kill or be Killed",
+      "description": "k",
+      "houseId": null,
+      "general": "k",
+      "officers": [],
+      "members": [],
+      "invites": [],
+      "createdAt": 1776209444709
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_ELF",
+  "name": "Elf",
+  "portrait": "elf_hero.png",
+
+  "description": "Graceful warriors of ancient forests, masters of precision and arcane arts.",
+  "identity": "High‑accuracy, high‑speed race with strong ranged units and potent arcane casters.",
+
+  "specialAbilities": [
+    "Forest Grace – Increased evasion and accuracy when morale is high.",
+    "Arcane Precision – Ranged attacks have a chance to critically strike.",
+    "Sylvan Harmony – Slight regeneration each round while morale remains above 50%."
+  ],
+
+  "passiveTraits": [
+    "Nature Affinity",
+    "Keen Senses",
+    "Arcane Discipline"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "elf_t1",
+      "name": "Grove Initiate",
+      "category": "infantry",
+      "element": "nature",
+      "baseStats": {
+        "attack": 9,
+        "defense": 7,
+        "speed": 10,
+        "magicPower": 6,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 55,
+        "mana": 10
+      },
+      "lore": "Young elves trained in forest combat, swift and precise with light blades."
+    },
+
+    "tier2": {
+      "id": "elf_t2",
+      "name": "Elven Ranger",
+      "category": "ranged",
+      "element": "nature",
+      "baseStats": {
+        "attack": 18,
+        "defense": 10,
+        "speed": 14,
+        "magicPower": 8,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 135,
+        "mana": 22
+      },
+      "lore": "Expert archers capable of striking targets at extreme distances with flawless accuracy."
+    },
+
+    "tier3": {
+      "id": "elf_t3",
+      "name": "Arcane Warden",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 8,
+        "defense": 10,
+        "speed": 11,
+        "magicPower": 28,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 185,
+        "mana": 70
+      },
+      "lore": "Mages who weave ancient elven spells, blending nature and arcane energies into devastating magic."
+    },
+
+    "tier4": {
+      "id": "elf_t4",
+      "name": "Bladesong Sentinel",
+      "category": "heavy",
+      "element": "nature",
+      "baseStats": {
+        "attack": 26,
+        "defense": 22,
+        "speed": 12,
+        "magicPower": 14,
+        "morale": 24
+      },
+      "trainCost": {
+        "gold": 320,
+        "mana": 85
+      },
+      "lore": "Elite warriors who fight with a rhythmic, dance‑like style, blending swordplay and magic."
+    },
+
+    "mythic": {
+      "id": "elf_mythic",
+      "name": "Elder Sylvanlord",
+      "category": "mythic",
+      "element": "nature",
+      "baseStats": {
+        "attack": 36,
+        "defense": 32,
+        "speed": 16,
+        "magicPower": 38,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 880,
+        "mana": 240
+      },
+      "lore": "An ancient elven sovereign who commands the full power of the living forest and its arcane spirits."
+    }
+  }
+}

@@ -1,0 +1,107 @@
+<div id="throne-root">
+
+    <!-- Dummy focus absorber -->
+    <input tabindex="0" style="opacity:0; position:absolute; pointer-events:none; height:0; width:0;">
+
+    <!-- Background Layer -->
+    <div class="throne-bg"></div>
+
+    <!-- Centered Arcane Frame -->
+    <div class="throne-frame">
+
+        <!-- Header -->
+        <div class="throne-header">
+            <h1>Throne Room</h1>
+        </div>
+
+        <!-- Main Layout -->
+        <div class="throne-content">
+
+            <!-- LEFT: Player Block -->
+            <div class="player-block">
+
+                <!-- ⭐ Corrected portrait wrapper + class -->
+                <div class="throne-race-portrait-frame">
+                    <img
+                        id="throne-race-portrait"
+                        class="throne-race-portrait"
+                        src=""
+                        alt="Race Portrait"
+                    >
+                </div>
+
+                <div class="player-info">
+                    <div class="player-name" id="throne-player-name">Player Name</div>
+                    <div class="player-race" id="throne-player-race">Race Name</div>
+                </div>
+            </div>
+
+            <!-- CENTER: Resource Grid -->
+            <div class="resource-grid">
+
+                <!-- ECONOMY -->
+                <div class="resource-item"><span>Acres</span><div id="res-acres">0</div></div>
+                <div class="resource-item"><span>Gold</span><div id="res-gold">0</div></div>
+                <div class="resource-item"><span>Vault</span><div id="res-vault-gold">0</div></div>
+                <div class="resource-item"><span>Mana</span><div id="res-mana">0</div></div>
+                <div class="resource-item"><span>Income</span><div id="res-income">0</div></div>
+                <div class="resource-item"><span>Upkeep</span><div id="res-upkeep">0</div></div>
+
+                <!-- MILITARY -->
+                <div class="resource-item"><span>Troops</span><div id="res-troops">0</div></div>
+                <div class="resource-item"><span>Thieves</span><div id="res-thieves">0</div></div>
+                <div class="resource-item"><span>Army Power</span><div id="res-army-power">0</div></div>
+                <div class="resource-item"><span>Defense Power</span><div id="res-defense-power">0</div></div>
+
+                <!-- STRUCTURES -->
+                <div class="resource-item"><span>Castle</span><div id="res-castle">0</div></div>
+                <div class="resource-item"><span>Tower</span><div id="res-tower">0</div></div>
+
+                <!-- LEGACY -->
+                <div class="resource-item"><span>Razes</span><div id="stat-razes">0</div></div>
+                <div class="resource-item"><span>Troops Killed</span><div id="stat-troops-killed">0</div></div>
+                <div class="resource-item"><span>Defensive Kills</span><div id="stat-defensive-kills">0</div></div>
+
+                <!-- ACHIEVEMENTS -->
+                <div class="resource-item"><span>Achievements</span><div id="stat-achievements">0</div></div>
+                <div class="resource-item"><span>Title</span><div id="stat-achievement-title">None</div></div>
+
+                <!-- KINGDOM LEVEL -->
+                <div class="resource-item"><span>Kingdom Level</span><div id="stat-kingdom-level">1</div></div>
+
+            </div>
+
+            <!-- RIGHT: Warlord Seat Image -->
+            <div class="warlord-seat-wrapper">
+                <img
+                    src="assets/Thone Room/warlordseat.png"
+                    alt="Warlord Seat"
+                    class="warlord-seat-image"
+                >
+            </div>
+
+        </div>
+
+        <!-- COMMAND BAR -->
+        <div class="command-bar">
+            <button class="cmd-btn" data-panel="heroesPanel" tabindex="-1">Heroes</button>
+            <button class="cmd-btn" data-panel="questsPanel" tabindex="-1">Quests</button>
+
+            <button class="cmd-btn" data-panel="mapOverlay" tabindex="-1">Map</button>
+
+            <button class="cmd-btn" data-panel="combatHub" tabindex="-1">Combat</button>
+
+            <button class="cmd-btn" data-panel="keepPanel" tabindex="-1">Keep</button>
+
+            <button class="cmd-btn" data-panel="shadowNetworkPanel" tabindex="-1">Shadow Network</button>
+
+            <button class="cmd-btn" data-panel="kingdomsPanel" tabindex="-1">Known Kingdoms</button>
+            <button class="cmd-btn" data-panel="marketPanel" tabindex="-1">Marketplace</button>
+            <button class="cmd-btn" data-panel="reportsPanel" tabindex="-1">Reports</button>
+            <button class="cmd-btn" data-panel="researchPanel" tabindex="-1">Research</button>
+            <button class="cmd-btn" data-panel="factionsPanel" tabindex="-1">Factions</button>
+        </div>
+
+    </div>
+
+</div>

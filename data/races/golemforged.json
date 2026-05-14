@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_GOLEMFORGED",
+  "name": "Golemforged",
+  "portrait": "golemforged_hero.png",
+
+  "description": "Sentient constructs animated by ancient runes and arcane engineering.",
+  "identity": "Extremely durable construct race with high defense, rune‑powered magic, and immunity to morale effects.",
+
+  "specialAbilities": [
+    "Runic Core – Immune to morale loss and fear effects.",
+    "Stoneplate Armor – Reduces incoming physical damage significantly.",
+    "Arcane Overload – Chance to unleash a burst of arcane damage when struck."
+  ],
+
+  "passiveTraits": [
+    "Construct Physiology",
+    "Magic Resistance",
+    "Unbreakable Will"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "golemforged_t1",
+      "name": "Stonebound Servitor",
+      "category": "infantry",
+      "element": "earth",
+      "baseStats": {
+        "attack": 8,
+        "defense": 14,
+        "speed": 5,
+        "magicPower": 4,
+        "morale": 999
+      },
+      "trainCost": {
+        "gold": 65,
+        "mana": 8
+      },
+      "lore": "Basic constructs carved from stone and animated with simple runes, serving as reliable frontline units."
+    },
+
+    "tier2": {
+      "id": "golemforged_t2",
+      "name": "Runeguard Protector",
+      "category": "infantry",
+      "element": "earth",
+      "baseStats": {
+        "attack": 14,
+        "defense": 22,
+        "speed": 6,
+        "magicPower": 8,
+        "morale": 999
+      },
+      "trainCost": {
+        "gold": 150,
+        "mana": 20
+      },
+      "lore": "Heavily reinforced constructs etched with defensive runes, capable of absorbing tremendous punishment."
+    },
+
+    "tier3": {
+      "id": "golemforged_t3",
+      "name": "Arcforge Channeler",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 10,
+        "defense": 16,
+        "speed": 7,
+        "magicPower": 28,
+        "morale": 999
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 75
+      },
+      "lore": "Constructs designed to channel arcane energy through runic conduits, unleashing devastating magical blasts."
+    },
+
+    "tier4": {
+      "id": "golemforged_t4",
+      "name": "Obsidian Juggernaut",
+      "category": "heavy",
+      "element": "earth",
+      "baseStats": {
+        "attack": 24,
+        "defense": 34,
+        "speed": 6,
+        "magicPower": 14,
+        "morale": 999
+      },
+      "trainCost": {
+        "gold": 360,
+        "mana": 95
+      },
+      "lore": "Massive constructs forged from obsidian and reinforced with ancient titan‑runes, nearly impervious to harm."
+    },
+
+    "mythic": {
+      "id": "golemforged_mythic",
+      "name": "Runetitan Prime",
+      "category": "mythic",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 36,
+        "defense": 46,
+        "speed": 8,
+        "magicPower": 40,
+        "morale": 999
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 260
+      },
+      "lore": "A colossal construct of ancient origin, powered by a core of pure arcane energy and etched with forgotten runes."
+    }
+  }
+}

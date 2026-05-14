@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_SERPENTKIN",
+  "name": "Serpentkin",
+  "portrait": "serpentkin_hero.png",
+
+  "description": "Agile, venomous warriors descended from ancient serpent bloodlines, striking with precision and deadly toxins.",
+  "identity": "High‑speed, poison‑stacking skirmishers with constriction control and evasive ambush tactics.",
+
+  "specialAbilities": [
+    "Venom Lash – Attacks apply stacking poison that increases damage over time.",
+    "Serpentine Evasion – Increased dodge chance after moving or striking.",
+    "Constriction – Chance to immobilize enemies on melee hit."
+  ],
+
+  "passiveTraits": [
+    "Poison Affinity",
+    "Cold‑Blooded",
+    "Silent Movement"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "serpentkin_t1",
+      "name": "Viperling Scout",
+      "category": "skirmisher",
+      "element": "nature",
+      "baseStats": {
+        "attack": 10,
+        "defense": 6,
+        "speed": 13,
+        "magicPower": 4,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 10
+      },
+      "lore": "Swift scouts who strike from concealment, delivering quick venomous hits before slipping away."
+    },
+
+    "tier2": {
+      "id": "serpentkin_t2",
+      "name": "Fangblade Warrior",
+      "category": "infantry",
+      "element": "nature",
+      "baseStats": {
+        "attack": 18,
+        "defense": 12,
+        "speed": 12,
+        "magicPower": 6,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 140,
+        "mana": 22
+      },
+      "lore": "Frontline fighters who combine martial skill with venom‑coated blades and rapid, darting strikes."
+    },
+
+    "tier3": {
+      "id": "serpentkin_t3",
+      "name": "Venomcaller Oracle",
+      "category": "caster",
+      "element": "nature",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 11,
+        "magicPower": 30,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 190,
+        "mana": 75
+      },
+      "lore": "Mystics who command toxic mists, weakening curses, and serpentine spirits to erode enemy strength."
+    },
+
+    "tier4": {
+      "id": "serpentkin_t4",
+      "name": "Coilcrusher Brute",
+      "category": "heavy",
+      "element": "nature",
+      "baseStats": {
+        "attack": 28,
+        "defense": 24,
+        "speed": 10,
+        "magicPower": 12,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 90
+      },
+      "lore": "Massive serpent‑blooded warriors who crush foes with overwhelming strength and constricting power."
+    },
+
+    "mythic": {
+      "id": "serpentkin_mythic",
+      "name": "Ancient Naga Sovereign",
+      "category": "mythic",
+      "element": "nature",
+      "baseStats": {
+        "attack": 42,
+        "defense": 34,
+        "speed": 14,
+        "magicPower": 38,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 960,
+        "mana": 260
+      },
+      "lore": "A towering naga monarch whose venom, magic, and hypnotic presence dominate entire battlefields."
+    }
+  }
+}

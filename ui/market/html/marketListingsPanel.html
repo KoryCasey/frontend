@@ -1,0 +1,55 @@
+<div id="market-listings-panel" class="overlay-dashboard market-listings-panel">
+
+    <!-- HEADER -->
+    <div class="panel-header">
+        <h2>Global Marketplace Listings</h2>
+        <button id="close-market-listings-btn" class="close-btn">✕</button>
+    </div>
+
+    <!-- SEARCH + FILTER BAR -->
+    <div class="market-listings-searchbar">
+        <input type="text" id="market-search-input" placeholder="Search listings..." />
+
+        <select id="market-filter-type">
+            <option value="all">All Types</option>
+            <option value="troop">Troops</option>
+            <option value="resource">Resources</option>
+            <option value="special">Special Units</option>
+        </select>
+
+        <select id="market-filter-rarity">
+            <option value="all">All Rarities</option>
+            <option value="common">Common</option>
+            <option value="uncommon">Uncommon</option>
+            <option value="rare">Rare</option>
+            <option value="epic">Epic</option>
+            <option value="legendary">Legendary</option>
+        </select>
+
+        <select id="market-sort">
+            <option value="newest">Newest</option>
+            <option value="price_low">Price: Low → High</option>
+            <option value="price_high">Price: High → Low</option>
+            <option value="rarity">Rarity</option>
+        </select>
+    </div>
+
+    <!-- TWO-PANE LAYOUT -->
+    <div class="market-listings-layout">
+
+        <!-- LEFT: LISTINGS -->
+        <div id="market-listings-left" class="market-listings-left">
+            <!-- Filled dynamically -->
+        </div>
+
+        <!-- RIGHT: DETAILS -->
+        <div id="market-listings-right" class="market-listings-right">
+            <h3>Listing Details</h3>
+            <div id="market-listing-details" class="market-listing-details">
+                Select a listing to view details.
+            </div>
+        </div>
+
+    </div>
+
+</div>

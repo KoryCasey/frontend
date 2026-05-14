@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_ORC",
+  "name": "Orc",
+  "portrait": "orc_hero.png",
+
+  "description": "Savage warriors driven by battle lust, thriving in brutal melee combat and overwhelming force.",
+  "identity": "High‑damage, momentum‑driven melee race with war frenzy scaling and exceptional vitality.",
+
+  "specialAbilities": [
+    "War Frenzy – Gains attack and morale each time they strike or are struck.",
+    "Bloodrush – Temporary speed boost when reducing an enemy below 50% health.",
+    "Brutal Momentum – Increased damage on consecutive attacks against the same target."
+  ],
+
+  "passiveTraits": [
+    "Battle Hardened",
+    "Savage Strength",
+    "Thick Hide"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "orc_t1",
+      "name": "Tribe Brawler",
+      "category": "infantry",
+      "element": "none",
+      "baseStats": {
+        "attack": 12,
+        "defense": 7,
+        "speed": 9,
+        "magicPower": 2,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 0
+      },
+      "lore": "Young orcs eager to prove themselves, fighting with reckless aggression and raw strength."
+    },
+
+    "tier2": {
+      "id": "orc_t2",
+      "name": "Warblade Raider",
+      "category": "infantry",
+      "element": "none",
+      "baseStats": {
+        "attack": 20,
+        "defense": 12,
+        "speed": 10,
+        "magicPower": 4,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 140,
+        "mana": 10
+      },
+      "lore": "Frontline shock troops who charge into battle with massive cleavers and unrestrained fury."
+    },
+
+    "tier3": {
+      "id": "orc_t3",
+      "name": "Bloodshaman",
+      "category": "caster",
+      "element": "fire",
+      "baseStats": {
+        "attack": 10,
+        "defense": 10,
+        "speed": 10,
+        "magicPower": 28,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 185,
+        "mana": 70
+      },
+      "lore": "Mystics who channel primal fire and blood magic, empowering allies and scorching foes."
+    },
+
+    "tier4": {
+      "id": "orc_t4",
+      "name": "Warchief Enforcer",
+      "category": "heavy",
+      "element": "none",
+      "baseStats": {
+        "attack": 32,
+        "defense": 24,
+        "speed": 10,
+        "magicPower": 12,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 40
+      },
+      "lore": "Elite warriors who enforce the Warchief’s will, smashing through enemy lines with unstoppable brutality."
+    },
+
+    "mythic": {
+      "id": "orc_mythic",
+      "name": "Warbringer Titan",
+      "category": "mythic",
+      "element": "fire",
+      "baseStats": {
+        "attack": 46,
+        "defense": 34,
+        "speed": 12,
+        "magicPower": 30,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 980,
+        "mana": 260
+      },
+      "lore": "A colossal orc champion whose presence ignites armies into frenzy, embodying the unstoppable force of war."
+    }
+  }
+}

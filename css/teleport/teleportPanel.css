@@ -1,0 +1,106 @@
+/* E:\Shadowskings_1.0\css\teleport\teleportPanel.css */
+
+/* PANEL WRAPPER — prevents all bleed */
+#teleport-panel {
+    padding: 20px;
+    color: #d6c9ff; /* soft violet */
+    background: rgba(10, 8, 14, 0.85); /* obsidian */
+    border: 1px solid #3a2a55;
+    border-radius: 6px;
+    max-width: 420px;
+}
+
+/* TITLE */
+#teleport-panel .panel-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #b79cff;
+    text-shadow: 0 0 6px #4b2e7f;
+}
+
+/* INPUT SECTION */
+#teleport-panel .teleport-input-section {
+    margin-bottom: 20px;
+}
+
+#teleport-panel label {
+    display: block;
+    margin-bottom: 6px;
+    color: #cbb8ff;
+}
+
+#teleport-panel input[type="number"] {
+    width: 120px;
+    padding: 6px;
+    margin-right: 10px;
+    background: #1a1522;
+    border: 1px solid #4a3a66;
+    color: #e8ddff;
+}
+
+/* TILE CHECK RESULT */
+#teleport-panel .tile-result {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+#teleport-panel .tile-result.available {
+    color: #7cff9c;
+}
+
+#teleport-panel .tile-result.occupied {
+    color: #ff7c7c;
+}
+
+#teleport-panel .tile-result.invalid {
+    color: #ffcc7c;
+}
+
+/* BUTTON WRAPPERS */
+#teleport-panel .teleport-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#teleport-panel .teleport-button-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* BUTTONS */
+#teleport-panel .btn {
+    padding: 10px 14px;
+    background: #2a2235;
+    border: 1px solid #5a3f8f;
+    color: #e8ddff;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+#teleport-panel .btn:hover {
+    background: #3a2a55;
+    border-color: #8a63d9;
+}
+
+/* TOOLTIP — BELOW BUTTON */
+#teleport-panel .mana-tooltip {
+    display: none;
+    margin-top: 6px;
+    padding: 6px 10px;
+    background: #1a1522;
+    border: 1px solid #4a3a66;
+    color: #d6c9ff;
+    font-size: 13px;
+    border-radius: 4px;
+    white-space: nowrap;
+    text-shadow: 0 0 4px #4b2e7f;
+}
+
+/* SHOW TOOLTIP ON HOVER */
+#teleport-panel .teleport-button-wrapper:hover .mana-tooltip {
+    display: block;
+}

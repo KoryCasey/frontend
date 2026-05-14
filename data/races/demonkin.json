@@ -1,0 +1,117 @@
+﻿{
+  "id": "RACE_DEMONKIN",
+  "name": "Demonkin",
+  "portrait": "demonkin_hero.png",
+
+  "description": "Fiend‑touched warriors born of infernal pacts and corrupted power.",
+  "identity": "Explosive damage dealers with dark magic, self‑buffing abilities, and volatile morale swings.",
+
+  "specialAbilities": [
+    "Hellfire Surge – Damage increases dramatically when morale drops.",
+    "Infernal Pact – Small chance to ignore fatal damage once per battle.",
+    "Dread Aura – Reduces enemy morale at the start of combat."
+  ],
+
+  "passiveTraits": [
+    "Dark Affinity",
+    "Corrupted Vitality",
+    "Unholy Ferocity"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "demonkin_t1",
+      "name": "Imp Raider",
+      "category": "skirmisher",
+      "element": "dark",
+      "baseStats": {
+        "attack": 11,
+        "defense": 6,
+        "speed": 11,
+        "magicPower": 5,
+        "morale": 10
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 14
+      },
+      "lore": "Mischievous but deadly fiends who swarm enemies with reckless abandon."
+    },
+
+    "tier2": {
+      "id": "demonkin_t2",
+      "name": "Hellblade Warrior",
+      "category": "infantry",
+      "element": "dark",
+      "baseStats": {
+        "attack": 20,
+        "defense": 12,
+        "speed": 10,
+        "magicPower": 8,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 135,
+        "mana": 32
+      },
+      "lore": "Brutal frontline fighters who channel infernal energy through cursed blades."
+    },
+
+    "tier3": {
+      "id": "demonkin_t3",
+      "name": "Abyssal Warlock",
+      "category": "caster",
+      "element": "dark",
+      "baseStats": {
+        "attack": 9,
+        "defense": 10,
+        "speed": 9,
+        "magicPower": 30,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 190,
+        "mana": 75
+      },
+      "lore": "Masters of forbidden magic who unleash curses, shadowflame, and soul‑draining hexes."
+    },
+
+    "tier4": {
+      "id": "demonkin_t4",
+      "name": "Infernal Ravager",
+      "category": "heavy",
+      "element": "dark",
+      "baseStats": {
+        "attack": 32,
+        "defense": 22,
+        "speed": 9,
+        "magicPower": 14,
+        "morale": 22
+      },
+      "trainCost": {
+        "gold": 330,
+        "mana": 95
+      },
+      "lore": "Towering fiends wreathed in hellfire, tearing through enemy lines with unstoppable fury."
+    },
+
+    "mythic": {
+      "id": "demonkin_mythic",
+      "name": "Archfiend Overlord",
+      "category": "mythic",
+      "element": "dark",
+      "baseStats": {
+        "attack": 44,
+        "defense": 34,
+        "speed": 12,
+        "magicPower": 38,
+        "morale": 30
+      },
+      "trainCost": {
+        "gold": 900,
+        "mana": 260
+      },
+      "lore": "A supreme demon of ancient power, commanding legions of the damned and wielding apocalyptic magic."
+    }
+  }
+}

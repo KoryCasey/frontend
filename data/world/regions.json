@@ -1,0 +1,33 @@
+[
+  { "id": 0,  "ring": 0, "slice": 0, "owner": "Neutral", "type": "Positive", "name": "Crownward Outlands" },
+  { "id": 1,  "ring": 0, "slice": 1, "owner": "Neutral", "type": "Positive", "name": "Shroudedge Wilds" },
+  { "id": 2,  "ring": 0, "slice": 2, "owner": "Neutral", "type": "Positive", "name": "Fellbound Fringe" },
+  { "id": 3,  "ring": 0, "slice": 3, "owner": "Neutral", "type": "Negative", "name": "Hollowgate Expanse" },
+  { "id": 4,  "ring": 0, "slice": 4, "owner": "Neutral", "type": "Negative", "name": "Wraithfen Border" },
+  { "id": 5,  "ring": 0, "slice": 5, "owner": "Neutral", "type": "Negative", "name": "Gloomspire Edge" },
+  { "id": 6,  "ring": 0, "slice": 6, "owner": "Neutral", "type": "Negative", "name": "Nightfen Verge" },
+
+  { "id": 7,  "ring": 1, "slice": 0, "owner": "Neutral", "type": "Positive", "name": "Crownward March" },
+  { "id": 8,  "ring": 1, "slice": 1, "owner": "Neutral", "type": "Positive", "name": "Shroudreach Ward" },
+  { "id": 9,  "ring": 1, "slice": 2, "owner": "Neutral", "type": "Positive", "name": "Fellbound Rise" },
+  { "id": 10, "ring": 1, "slice": 3, "owner": "Neutral", "type": "Negative", "name": "Hollow Dominion" },
+  { "id": 11, "ring": 1, "slice": 4, "owner": "Neutral", "type": "Negative", "name": "Wraithlands" },
+  { "id": 12, "ring": 1, "slice": 5, "owner": "Neutral", "type": "Negative", "name": "Gloomspire Flats" },
+  { "id": 13, "ring": 1, "slice": 6, "owner": "Neutral", "type": "Negative", "name": "Nightfen Lowlands" },
+
+  { "id": 14, "ring": 2, "slice": 0, "owner": "Neutral", "type": "Positive", "name": "Crownward Bastion" },
+  { "id": 15, "ring": 2, "slice": 1, "owner": "Neutral", "type": "Positive", "name": "Shroudspire Hold" },
+  { "id": 16, "ring": 2, "slice": 2, "owner": "Neutral", "type": "Positive", "name": "Fellbound Crest" },
+  { "id": 17, "ring": 2, "slice": 3, "owner": "Neutral", "type": "Negative", "name": "Hollowdeep Ward" },
+  { "id": 18, "ring": 2, "slice": 4, "owner": "Neutral", "type": "Negative", "name": "Wraithmoor" },
+  { "id": 19, "ring": 2, "slice": 5, "owner": "Neutral", "type": "Negative", "name": "Gloomspire Reach" },
+  { "id": 20, "ring": 2, "slice": 6, "owner": "Neutral", "type": "Negative", "name": "Nightfen Hollow" },
+
+  { "id": 21, "ring": 3, "slice": 0, "owner": "Neutral", "type": "Positive", "name": "Crownward Seat" },
+  { "id": 22, "ring": 3, "slice": 1, "owner": "Neutral", "type": "Positive", "name": "Shroudspire Seat" },
+  { "id": 23, "ring": 3, "slice": 2, "owner": "Neutral", "type": "Positive", "name": "Fellbound Seat" },
+  { "id": 24, "ring": 3, "slice": 3, "owner": "Neutral", "type": "Negative", "name": "Hollow Seat" },
+  { "id": 25, "ring": 3, "slice": 4, "owner": "Neutral", "type": "Negative", "name": "Wraith Seat" },
+  { "id": 26, "ring": 3, "slice": 5, "owner": "Neutral", "type": "Negative", "name": "Gloomspire Seat" },
+  { "id": 27, "ring": 3, "slice": 6, "owner": "Neutral", "type": "Negative", "name": "Nightfen Seat" }
+]

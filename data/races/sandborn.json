@@ -1,0 +1,117 @@
+{
+  "id": "RACE_SANDBORN",
+  "name": "Sandborn",
+  "portrait": "sandborn_hero.png",
+
+  "description": "Nomadic warriors of the desert, wielding heat magic, dehydration curses, and unmatched mastery of open terrain.",
+  "identity": "Heat‑magic, attrition‑focused race with terrain mobility, burning effects, and strong endurance.",
+
+  "specialAbilities": [
+    "Solar Burn – Attacks may inflict burning damage over time.",
+    "Desert Stride – Increased speed and evasion in open or sandy terrain.",
+    "Dehydration Curse – Spells may reduce enemy stamina and accuracy."
+  ],
+
+  "passiveTraits": [
+    "Heat Affinity",
+    "Wasteland Endurance",
+    "Sun‑Forged Spirit"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "sandborn_t1",
+      "name": "Dunestalker Scout",
+      "category": "skirmisher",
+      "element": "fire",
+      "baseStats": {
+        "attack": 10,
+        "defense": 7,
+        "speed": 12,
+        "magicPower": 4,
+        "morale": 12
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 10
+      },
+      "lore": "Swift desert scouts who strike from shifting sands, using heat‑honed instincts to outmaneuver foes."
+    },
+
+    "tier2": {
+      "id": "sandborn_t2",
+      "name": "Sunblade Warrior",
+      "category": "infantry",
+      "element": "fire",
+      "baseStats": {
+        "attack": 18,
+        "defense": 14,
+        "speed": 11,
+        "magicPower": 8,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 140,
+        "mana": 24
+      },
+      "lore": "Frontline fighters who channel solar heat through their blades, scorching enemies with every strike."
+    },
+
+    "tier3": {
+      "id": "sandborn_t3",
+      "name": "Sirocco Mystic",
+      "category": "caster",
+      "element": "fire",
+      "baseStats": {
+        "attack": 8,
+        "defense": 12,
+        "speed": 10,
+        "magicPower": 30,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 190,
+        "mana": 80
+      },
+      "lore": "Desert spellcasters who conjure blistering winds, dehydration curses, and waves of scorching heat."
+    },
+
+    "tier4": {
+      "id": "sandborn_t4",
+      "name": "Wasteland Juggernaut",
+      "category": "heavy",
+      "element": "fire",
+      "baseStats": {
+        "attack": 28,
+        "defense": 26,
+        "speed": 10,
+        "magicPower": 14,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 95
+      },
+      "lore": "Massive warriors hardened by desert storms, shrugging off blows while radiating oppressive heat."
+    },
+
+    "mythic": {
+      "id": "sandborn_mythic",
+      "name": "Avatar of the Sunstorm",
+      "category": "mythic",
+      "element": "fire",
+      "baseStats": {
+        "attack": 42,
+        "defense": 34,
+        "speed": 14,
+        "magicPower": 40,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 960,
+        "mana": 280
+      },
+      "lore": "A radiant desert demigod who commands sunfire and sandstorms, overwhelming armies with blistering heat."
+    }
+  }
+}

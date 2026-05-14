@@ -1,0 +1,90 @@
+<div id="manage-faction-panel" class="manage-faction-panel">
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+    <div class="mf-header">
+        <div class="mf-crest">
+            <div id="mf-faction-crest" class="mf-crest-icon"></div>
+        </div>
+
+        <div class="mf-header-text">
+            <div id="mf-faction-name" class="mf-faction-name">Faction Name</div>
+            <div id="mf-faction-motto" class="mf-faction-motto">"Faction motto"</div>
+            <div id="mf-faction-description" class="mf-faction-description">
+                Faction description goes here.
+            </div>
+
+            <div class="mf-header-meta">
+                <span id="mf-faction-house" class="mf-faction-house">House: None</span>
+                <span id="mf-faction-stats" class="mf-faction-stats">Members: 0 • Created: -</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================= -->
+    <!-- BODY -->
+    <!-- ========================= -->
+    <div class="mf-body">
+
+        <!-- LEFT COLUMN -->
+        <div class="mf-left-column">
+
+            <!-- Leadership -->
+            <div class="mf-section">
+                <div class="mf-section-title">Leadership</div>
+
+                <div class="mf-leadership">
+
+                    <div class="mf-leadership-row">
+                        <div class="mf-role-label">General</div>
+                        <div id="mf-general-slot" class="mf-slot"></div>
+                    </div>
+
+                    <div class="mf-leadership-row">
+                        <div class="mf-role-label">Officers (4 max)</div>
+                        <div id="mf-officer-slots" class="mf-slot-row"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Members -->
+            <div class="mf-section">
+                <div class="mf-section-title">Members (15 max)</div>
+                <div id="mf-members-list" class="mf-members-list"></div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="mf-right-column">
+
+            <!-- Invites -->
+            <div class="mf-section">
+                <div class="mf-section-title">Invites</div>
+                <div id="mf-invites-list" class="mf-invites-list"></div>
+
+                <div class="mf-invite-actions">
+                    <input id="mf-invite-name-input" type="text" placeholder="Player name">
+                    <button id="mf-invite-button" class="btn-primary">Invite</button>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="mf-section">
+                <div class="mf-section-title">Faction Actions</div>
+
+                <div class="mf-actions">
+                    <button id="mf-edit-motto-button" class="btn-secondary">Edit Motto</button>
+                    <button id="mf-edit-description-button" class="btn-secondary">Edit Description</button>
+                    <button id="mf-leave-button" class="btn-warning">Leave Faction</button>
+                    <button id="mf-disband-button" class="btn-danger">Disband Faction</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,117 @@
+{
+  "id": "RACE_HIGHBORNE",
+  "name": "Highborne",
+  "portrait": "highborne_hero.png",
+
+  "description": "Noble descendants of ancient elven dynasties, wielding refined magic and unmatched discipline.",
+  "identity": "Elite arcane‑focused race with high accuracy, strong magical scaling, and disciplined formations.",
+
+  "specialAbilities": [
+    "Arcane Supremacy – Increased spell potency when morale is high.",
+    "Mana Conduction – Reduced mana cost for magical abilities.",
+    "Royal Discipline – Increased accuracy and reduced chance to be staggered."
+  ],
+
+  "passiveTraits": [
+    "Arcane Affinity",
+    "Noble Bearing",
+    "Disciplined Mind"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "highborne_t1",
+      "name": "Arcanist Apprentice",
+      "category": "infantry",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 8,
+        "defense": 8,
+        "speed": 9,
+        "magicPower": 8,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 60,
+        "mana": 14
+      },
+      "lore": "Young Highborne trained from childhood in both martial and magical arts, forming a disciplined foundation."
+    },
+
+    "tier2": {
+      "id": "highborne_t2",
+      "name": "Spellblade Knight",
+      "category": "infantry",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 18,
+        "defense": 14,
+        "speed": 11,
+        "magicPower": 12,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 150,
+        "mana": 30
+      },
+      "lore": "Elite warriors who channel arcane energy through their blades, striking with precision and elegance."
+    },
+
+    "tier3": {
+      "id": "highborne_t3",
+      "name": "Royal Battlemage",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 10,
+        "defense": 12,
+        "speed": 11,
+        "magicPower": 32,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 200,
+        "mana": 80
+      },
+      "lore": "Masters of refined arcane warfare, capable of unleashing devastating spells with flawless control."
+    },
+
+    "tier4": {
+      "id": "highborne_t4",
+      "name": "Mooncrest Champion",
+      "category": "heavy",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 26,
+        "defense": 26,
+        "speed": 10,
+        "magicPower": 18,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 340,
+        "mana": 95
+      },
+      "lore": "Heavily armored arcane knights who combine magical shielding with disciplined martial prowess."
+    },
+
+    "mythic": {
+      "id": "highborne_mythic",
+      "name": "Ascended Archmagister",
+      "category": "mythic",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 34,
+        "defense": 34,
+        "speed": 14,
+        "magicPower": 44,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 940,
+        "mana": 280
+      },
+      "lore": "A Highborne master who has transcended mortal limits, wielding arcane power with absolute precision."
+    }
+  }
+}

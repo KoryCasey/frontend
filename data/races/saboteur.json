@@ -1,0 +1,53 @@
+{
+  "id": "saboteur",
+  "name": "Saboteur",
+  "category": "agent",
+  "element": "fire",
+
+  "tiers": {
+    "1": {
+      "name": "Rookie Saboteur",
+      "baseStats": {
+        "attack": 8,
+        "defense": 5,
+        "speed": 10,
+        "morale": 12,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 80,
+        "mana": 20
+      }
+    },
+
+    "2": {
+      "name": "Demolition Specialist",
+      "baseStats": {
+        "attack": 14,
+        "defense": 9,
+        "speed": 12,
+        "morale": 16,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 180,
+        "mana": 40
+      }
+    },
+
+    "3": {
+      "name": "Master Saboteur",
+      "baseStats": {
+        "attack": 20,
+        "defense": 12,
+        "speed": 14,
+        "morale": 20,
+        "magicPower": 0
+      },
+      "trainCost": {
+        "gold": 300,
+        "mana": 80
+      }
+    }
+  }
+}

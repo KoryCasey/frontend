@@ -1,0 +1,134 @@
+/* ============================================================
+   SCOUTING PANEL — SHADOWSKINGS
+   Full modal for scout report preview
+   ============================================================ */
+
+.scouting-panel {
+    padding: 20px;
+    color: #e0d8ff;
+    font-family: "Cinzel", serif;
+}
+
+/* Status text */
+.scout-status {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #b0a0ff;
+}
+
+.scout-status.error {
+    color: #ff6b6b;
+}
+
+/* ============================
+   SCOUT REPORT MODAL
+   ============================ */
+
+.scout-report-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5000;
+    opacity: 1;
+    transition: opacity 0.25s ease;
+}
+
+.scout-report-modal.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.scout-report-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(2px);
+}
+
+.scout-report-content {
+    position: relative;
+    width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: #0d0b12;
+    border: 2px solid #4b2e83;
+    box-shadow: 0 0 25px rgba(120, 70, 200, 0.5);
+    padding: 20px;
+    border-radius: 6px;
+    z-index: 10;
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.96); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+.scout-report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.scout-report-header h3 {
+    margin: 0;
+    color: #dcd0ff;
+}
+
+.close-btn {
+    background: transparent;
+    border: none;
+    color: #dcd0ff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.scout-report-body {
+    padding: 10px 0;
+}
+
+.scout-report-card {
+    background: #15121d;
+    border: 1px solid #4b2e83;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.scout-report-meta div,
+.scout-report-stats div {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.scout-report-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn.primary {
+    background: #4b2e83;
+    border: 1px solid #6a42b1;
+    color: #e8ddff;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.btn.secondary {
+    background: #2e2540;
+    border: 1px solid #4b2e83;
+    color: #dcd0ff;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.btn.tertiary {
+    background: #1a1622;
+    border: 1px solid #3a2a5a;
+    color: #a89acb;
+    padding: 8px 14px;
+    cursor: pointer;
+}

@@ -1,0 +1,67 @@
+<div id="teleport-panel" class="panel hidden">
+
+    <div class="panel-title">Teleportation</div>
+
+    <div class="teleport-input-section">
+        <label for="teleport-tile-input">Tile # (1–5000)</label>
+        <input id="teleport-tile-input" type="number" min="1" max="5000" />
+        <button id="check-tile-button" class="btn">Check Tile</button>
+
+        <div id="tile-check-result" class="tile-result"></div>
+    </div>
+
+    <div class="teleport-actions">
+
+        <!-- TELEPORT BUTTON -->
+        <div class="teleport-button-wrapper">
+            <button id="teleport-button" class="btn teleport-btn">
+                Teleport (30m Shield)
+            </button>
+            <div class="tooltip mana-tooltip" id="teleport-tooltip">
+                Mana Cost: 25
+            </div>
+        </div>
+
+        <!-- 1 HOUR SHIELD -->
+        <div class="teleport-button-wrapper">
+            <button id="shield-1h-button" class="btn shield-btn">
+                1 Hour Shield
+            </button>
+            <div class="tooltip mana-tooltip">
+                Mana Cost: 75
+            </div>
+        </div>
+
+        <!-- 4 HOUR SHIELD -->
+        <div class="teleport-button-wrapper">
+            <button id="shield-4h-button" class="btn shield-btn">
+                4 Hour Shield
+            </button>
+            <div class="tooltip mana-tooltip">
+                Mana Cost: 200
+            </div>
+        </div>
+
+        <!-- 12 HOUR SHIELD -->
+        <div class="teleport-button-wrapper">
+            <button id="shield-12h-button" class="btn shield-btn">
+                12 Hour Shield
+            </button>
+            <div class="tooltip mana-tooltip">
+                Mana Cost: 500
+            </div>
+        </div>
+
+        <!-- 24 HOUR SHIELD -->
+        <div class="teleport-button-wrapper">
+            <button id="shield-24h-button" class="btn shield-btn">
+                24 Hour Shield
+            </button>
+            <div class="tooltip mana-tooltip">
+                Mana Cost: 1200
+            </div>
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,91 @@
+<!-- ============================================================
+     SHADOWSKINGS — TACTICAL COMBAT PANEL
+     ============================================================ -->
+
+<div id="tacticalCombatPanel" class="panel tactical-combat-panel">
+
+    <div class="tactical-header">
+        <h1>Tactical Combat</h1>
+        <div class="subheader">Command your forces in detail.</div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tactical-tabs">
+        <button id="tac-tab-troops" class="tactical-tab active">Troops</button>
+        <button id="tac-tab-training" class="tactical-tab">Training</button>
+        <button id="tac-tab-operations" class="tactical-tab">Operations</button>
+        <!-- Reports tab removed -->
+    </div>
+
+    <!-- Content -->
+    <div class="tactical-content">
+
+        <!-- TROOPS -->
+        <div id="tac-tab-content-troops" class="tactical-tab-content active">
+            <div class="tac-section-header">
+                <h2>Race Troops</h2>
+                <div id="tac-race-label" class="tac-race-label"></div>
+            </div>
+
+            <div id="tac-troops-grid" class="tac-troops-grid"></div>
+        </div>
+
+        <!-- TRAINING -->
+        <div id="tac-tab-content-training" class="tactical-tab-content">
+            <div class="tactical-training-panel">
+                <div class="training-header">
+                    <h2>Training &amp; Upgrades</h2>
+                    <p>Train new troops and improve their stats using gold and mana.</p>
+                </div>
+
+                <div class="training-layout">
+
+                    <!-- LEFT: TROOP LIST -->
+                    <div class="training-list" id="tac-training-list"></div>
+
+                    <!-- RIGHT: DETAILS -->
+                    <div class="training-details" id="tac-training-details">
+
+                        <div id="training-selected-header" class="training-selected-header">
+                            <span id="training-selected-name">Select a troop</span>
+                        </div>
+
+                        <div class="training-details-body" id="training-details-body">
+                            <div class="training-details-empty">
+                                Select a troop type on the left to view training and upgrade options.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OPERATIONS -->
+        <div id="tac-tab-content-operations" class="tactical-tab-content">
+            <div class="tactical-deployment-panel">
+                <div class="deployment-header">
+                    <h2>Operations</h2>
+                    <p>Select multiple stacks and send them together in a single mission.</p>
+                </div>
+
+                <div class="deployment-layout">
+
+                    <!-- LEFT: TROOP LIST -->
+                    <div class="deployment-troop-list" id="tac-ops-troop-list"></div>
+
+                    <!-- RIGHT: ASSIGNMENT -->
+                    <div class="deployment-assignment" id="tac-ops-assignment">
+                        <div class="deployment-assignment-empty">
+                            Select one or more stacks on the left to prepare a mission.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Reports tab content removed -->
+
+    </div>
+</div>

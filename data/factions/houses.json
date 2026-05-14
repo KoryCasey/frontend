@@ -1,0 +1,246 @@
+{
+  "houses": [
+    {
+      "id": "house_blackthorn",
+      "name": "House Blackthorn",
+      "sigil": "assets/HouseSigil/house_blackthorn.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_stormhallow",
+      "name": "House Stormhallow",
+      "sigil": "assets/HouseSigil/house_stormhallow.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_ironvale",
+      "name": "House Ironvale",
+      "sigil": "assets/HouseSigil/house_ironvale.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_nightbloom",
+      "name": "House Nightbloom",
+      "sigil": "assets/HouseSigil/house_nightbloom.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_ashwinter",
+      "name": "House Ashwinter",
+      "sigil": "assets/HouseSigil/house_ashwinter.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_dawnsorrow",
+      "name": "House Dawnsorrow",
+      "sigil": "assets/HouseSigil/house_dawnsorrow.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_emberfall",
+      "name": "House Emberfall",
+      "sigil": "assets/HouseSigil/house_emberfall.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_frostgarde",
+      "name": "House Frostgarde",
+      "sigil": "assets/HouseSigil/house_frostgarde.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_hollowspire",
+      "name": "House Hollowspire",
+      "sigil": "assets/HouseSigil/house_hollowspire.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_bloodreign",
+      "name": "House Bloodreign",
+      "sigil": "assets/HouseSigil/house_bloodreign.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+
+    {
+      "id": "house_shadowmere",
+      "name": "House Shadowmere",
+      "sigil": "assets/HouseSigil/house_shadowmere.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_runecrest",
+      "name": "House Runecrest",
+      "sigil": "assets/HouseSigil/house_runecrest.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_thornwatch",
+      "name": "House Thornwatch",
+      "sigil": "assets/HouseSigil/house_thornwatch.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_voidreach",
+      "name": "House Voidreach",
+      "sigil": "assets/HouseSigil/house_voidreach.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_stoneward",
+      "name": "House Stoneward",
+      "sigil": "assets/HouseSigil/house_stoneward.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_starforge",
+      "name": "House Starforge",
+      "sigil": "assets/HouseSigil/house_starforge.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_grimharrow",
+      "name": "House Grimharrow",
+      "sigil": "assets/HouseSigil/house_grimharrow.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_moonshroud",
+      "name": "House Moonshroud",
+      "sigil": "assets/HouseSigil/house_moonshroud.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_ironroot",
+      "name": "House Ironroot",
+      "sigil": "assets/HouseSigil/house_ironroot.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_embercrest",
+      "name": "House Embercrest",
+      "sigil": "assets/HouseSigil/house_embercrest.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+
+    {
+      "id": "house_duskwalker",
+      "name": "House Duskwalker",
+      "sigil": "assets/HouseSigil/house_duskwalker.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_stormrend",
+      "name": "House Stormrend",
+      "sigil": "assets/HouseSigil/house_stormrend.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_gloomspire",
+      "name": "House Gloomspire",
+      "sigil": "assets/HouseSigil/house_gloomspire.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_wyrmfang",
+      "name": "House Wyrmfang",
+      "sigil": "assets/HouseSigil/house_wyrmfang.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_mireborn",
+      "name": "House Mireborn",
+      "sigil": "assets/HouseSigil/house_mireborn.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_ashenforge",
+      "name": "House Ashenforge",
+      "sigil": "assets/HouseSigil/house_ashenforge.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_riftborne",
+      "name": "House Riftborne",
+      "sigil": "assets/HouseSigil/house_riftborne.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_gravewatch",
+      "name": "House Gravewatch",
+      "sigil": "assets/HouseSigil/house_gravewatch.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_stormveil",
+      "name": "House Stormveil",
+      "sigil": "assets/HouseSigil/house_stormveil.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    },
+    {
+      "id": "house_nightspire",
+      "name": "House Nightspire",
+      "sigil": "assets/HouseSigil/house_nightspire.png",
+      "strength": 0,
+      "glory": 0,
+      "factions": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+    "id": "uncrowned",
+    "name": "The Uncrowned",
+    "portrait": "assets/portraits/heroes/uncrowned.png",
+
+    "stats": {
+        "power": 140,
+        "defense": 95,
+        "health": 1100,
+        "speed": 12,
+        "resistance": 20,
+
+        "attack": 75,
+        "magic": 0,
+        "ranged": 0,
+
+        "dodge": 4,
+        "block": 5,
+        "crit": 6
+    },
+
+    "abilities": [
+        "attack",
+        "bash",
+        "heavyStrike",
+        "cleave",
+        "execute",
+        "shieldWall",
+        "taunt"
+    ],
+
+    "gear": {
+        "helmet": null,
+        "shoulder_left": null,
+        "shoulder_right": null,
+        "breastplate": null,
+        "cloak": null,
+        "gauntlet_left": null,
+        "gauntlet_right": null,
+        "vambrace_left": null,
+        "vambrace_right": null,
+        "belt": null,
+        "cuisse_left": null,
+        "cuisse_right": null,
+        "knee_piece": null,
+        "jambeau": null,
+        "solleret": null,
+        "sword": null
+    }
+}

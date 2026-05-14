@@ -1,0 +1,161 @@
+{
+    "loginPanel": {
+        "html": "ui/loginPanel/html/loginPanel.html",
+        "js": "ui/loginPanel/loginPanel.js"
+    },
+
+    "raceSelectionPanel": {
+        "html": "ui/loginPanel/html/raceSelectionPanel.html",
+        "js": "ui/loginPanel/raceSelectionPanel.js"
+    },
+
+    "createAccountPanel": {
+        "html": "ui/loginPanel/html/createAccountPanel.html",
+        "js": "ui/loginPanel/createAccountPanel.js"
+    },
+
+    "thronePanel": {
+        "html": "ui/throne/html/thronePanel.html",
+        "js": "ui/throne/thronePanel.js"
+    },
+
+    "combatPanel": {
+        "html": "ui/combat/html/combatPanel.html",
+        "js": "ui/combat/CombatPanel.js"
+    },
+
+    "battleReportPanel": {
+        "html": "ui/combat/html/battleReportPanel.html",
+        "js": "ui/combat/battleReportPanel.js"
+    },
+
+    "armiesPanel": {
+        "html": "ui/armies/html/armiesPanel.html",
+        "js": "ui/armies/armiesPanel.js"
+    },
+
+    "combatHub": {
+        "html": "ui/combathub/html/combatHub.html",
+        "js": "ui/combathub/combatHub.js"
+    },
+
+    "factionsPanel": {
+        "html": "ui/factions/html/factionsPanel.html",
+        "js": "ui/factions/factionsPanel.js"
+    },
+
+    "createFactionPanel": {
+        "html": "ui/factions/html/createFactionPanel.html",
+        "js": "ui/factions/createFactionPanel.js"
+    },
+
+    "heroesPanel": {
+        "html": "ui/heroes/html/heroesPanel.html",
+        "js": "ui/heroes/heroesPanel.js"
+    },
+
+    "inventoryPanel": {
+        "html": "ui/heroes/html/inventoryPanel.html",
+        "js": "ui/heroes/inventoryPanel.js"
+    },
+
+    "kingdomsPanel": {
+        "html": "ui/knownKingdoms/html/kingdomsPanel.html",
+        "js": "ui/knownKingdoms/kingdomsPanel.js"
+    },
+
+    "marketPanel": {
+        "html": "ui/market/html/marketPanel.html",
+        "js": "ui/market/marketPanel.js"
+    },
+
+    "marketListingsPanel": {
+        "html": "ui/market/html/marketListingsPanel.html",
+        "js": "ui/market/marketListingsPanel.js"
+    },
+
+    "questsPanel": {
+        "html": "ui/quests/html/questsPanel.html",
+        "js": "ui/quests/questsPanel.js"
+    },
+
+    "reportsPanel": {
+        "html": "ui/reports/html/reportsPanel.html",
+        "js": "ui/reports/reportsPanel.js"
+    },
+
+    "researchPanel": {
+        "html": "ui/research/html/researchPanel.html",
+        "js": "ui/research/researchPanel.js"
+    },
+
+    "teleportPanel": {
+        "html": "ui/teleport/html/teleportPanel.html",
+        "js": "ui/teleport/teleportPanel.js"
+    },
+
+    "arcanePanel": {
+        "html": "ui/arcane/html/arcanePanel.html",
+        "js": "ui/arcane/arcanePanel.js"
+    },
+
+    "keepPanel": {
+        "html": "ui/keep/keep/html/keepPanel.html",
+        "js": "ui/keep/keep/keepPanel.js"
+    },
+
+    "castlePanel": {
+        "html": "ui/keep/castle/html/castlePanel.html",
+        "js": "ui/keep/castle/castlePanel.js"
+    },
+
+    "towerPanel": {
+        "html": "ui/keep/tower/html/towerPanel.html",
+        "js": "ui/keep/tower/towerPanel.js"
+    },
+
+    "mageTowerPanel": {
+        "html": "ui/keep/mageTower/html/mageTowerPanel.html",
+        "js": "ui/keep/mageTower/mageTowerPanel.js"
+    },
+
+    "wallsPanel": {
+        "html": "ui/keep/walls/html/wallsPanel.html",
+        "js": "ui/keep/Walls/wallsPanel.js"
+    },
+
+    "keepUpgradesPanel": {
+        "html": "ui/keep/upgrades/html/keepUpgradesPanel.html",
+        "js": "ui/keep/upgrades/keepUpgradesPanel.js"
+    },
+
+    "jailPanel": {
+        "html": "ui/keep/jail/html/jailPanel.html",
+        "js": "ui/keep/jail/jailPanel.js"
+    },
+
+    "tacticalCombatPanel": {
+        "html": "ui/tacticalCombat/html/tacticalCombatPanel.html",
+        "js": "ui/tacticalCombat/TacticalCombatPanel.js"
+    },
+
+    "officerGeneralPanel": {
+        "html": "ui/factions/elections/html/officerGeneralPanel.html",
+        "js": "ui/factions/elections/officerGeneralPanel.js"
+    },
+
+    "generalMarshalPanel": {
+        "html": "ui/factions/elections/html/generalMarshalPanel.html",
+        "js": "ui/factions/elections/generalMarshalPanel.js"
+    },
+
+    "marshalWarlordPanel": {
+        "html": "ui/factions/elections/html/marshalWarlordPanel.html",
+        "js": "ui/factions/elections/marshalWarlordPanel.js"
+    },
+
+    "shadowNetworkPanel": {
+        "html": "ui/shadowNetwork/html/shadowNetworkPanel.html",
+        "js": "ui/shadowNetwork/shadowNetworkPanel.js"
+    }
+}

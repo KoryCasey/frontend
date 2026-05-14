@@ -1,0 +1,348 @@
+{
+  "gear": [
+    {
+      "id": "helmet_leather_cap",
+      "slot": "helmet",
+      "rarity": "common",
+      "icon": "gear/helmet_leather_cap.png",
+      "stats": { "defense": 2, "speed": 1 }
+    },
+    {
+      "id": "helmet_iron_guard",
+      "slot": "helmet",
+      "rarity": "uncommon",
+      "icon": "gear/helmet_iron_guard.png",
+      "stats": { "defense": 4, "power": 1 }
+    },
+    {
+      "id": "helmet_voidforged",
+      "slot": "helmet",
+      "rarity": "epic",
+      "icon": "gear/helmet_voidforged.png",
+      "stats": { "defense": 6, "resistance": 4, "power": 2 }
+    },
+
+    {
+      "id": "shoulder_left_leather",
+      "slot": "shoulder_left",
+      "rarity": "common",
+      "icon": "gear/shoulder_left_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "shoulder_left_steel",
+      "slot": "shoulder_left",
+      "rarity": "uncommon",
+      "icon": "gear/shoulder_left_steel.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "shoulder_left_shadow",
+      "slot": "shoulder_left",
+      "rarity": "epic",
+      "icon": "gear/shoulder_left_shadow.png",
+      "stats": { "defense": 5, "resistance": 2 }
+    },
+
+    {
+      "id": "shoulder_right_leather",
+      "slot": "shoulder_right",
+      "rarity": "common",
+      "icon": "gear/shoulder_right_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "shoulder_right_steel",
+      "slot": "shoulder_right",
+      "rarity": "uncommon",
+      "icon": "gear/shoulder_right_steel.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "shoulder_right_shadow",
+      "slot": "shoulder_right",
+      "rarity": "epic",
+      "icon": "gear/shoulder_right_shadow.png",
+      "stats": { "defense": 5, "resistance": 2 }
+    },
+
+    {
+      "id": "breastplate_leather",
+      "slot": "breastplate",
+      "rarity": "common",
+      "icon": "gear/breastplate_leather.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "breastplate_iron",
+      "slot": "breastplate",
+      "rarity": "uncommon",
+      "icon": "gear/breastplate_iron.png",
+      "stats": { "defense": 6 }
+    },
+    {
+      "id": "breastplate_shadowsteel",
+      "slot": "breastplate",
+      "rarity": "epic",
+      "icon": "gear/breastplate_shadowsteel.png",
+      "stats": { "defense": 10, "resistance": 4 }
+    },
+
+    {
+      "id": "cloak_worn",
+      "slot": "cloak",
+      "rarity": "common",
+      "icon": "gear/cloak_worn.png",
+      "stats": { "speed": 1 }
+    },
+    {
+      "id": "cloak_ranger",
+      "slot": "cloak",
+      "rarity": "uncommon",
+      "icon": "gear/cloak_ranger.png",
+      "stats": { "speed": 2, "dodge": 1 }
+    },
+    {
+      "id": "cloak_void",
+      "slot": "cloak",
+      "rarity": "legendary",
+      "icon": "gear/cloak_void.png",
+      "stats": { "resistance": 6, "speed": 2, "dodge": 3 }
+    },
+
+    {
+      "id": "gauntlet_left_leather",
+      "slot": "gauntlet_left",
+      "rarity": "common",
+      "icon": "gear/gauntlet_left_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "gauntlet_left_iron",
+      "slot": "gauntlet_left",
+      "rarity": "uncommon",
+      "icon": "gear/gauntlet_left_iron.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "gauntlet_left_shadow",
+      "slot": "gauntlet_left",
+      "rarity": "epic",
+      "icon": "gear/gauntlet_left_shadow.png",
+      "stats": { "defense": 5, "power": 2 }
+    },
+
+    {
+      "id": "gauntlet_right_leather",
+      "slot": "gauntlet_right",
+      "rarity": "common",
+      "icon": "gear/gauntlet_right_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "gauntlet_right_iron",
+      "slot": "gauntlet_right",
+      "rarity": "uncommon",
+      "icon": "gear/gauntlet_right_iron.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "gauntlet_right_shadow",
+      "slot": "gauntlet_right",
+      "rarity": "epic",
+      "icon": "gear/gauntlet_right_shadow.png",
+      "stats": { "defense": 5, "power": 2 }
+    },
+
+    {
+      "id": "vambrace_left_leather",
+      "slot": "vambrace_left",
+      "rarity": "common",
+      "icon": "gear/vambrace_left_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "vambrace_left_steel",
+      "slot": "vambrace_left",
+      "rarity": "uncommon",
+      "icon": "gear/vambrace_left_steel.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "vambrace_left_shadow",
+      "slot": "vambrace_left",
+      "rarity": "epic",
+      "icon": "gear/vambrace_left_shadow.png",
+      "stats": { "defense": 5, "resistance": 2 }
+    },
+
+    {
+      "id": "vambrace_right_leather",
+      "slot": "vambrace_right",
+      "rarity": "common",
+      "icon": "gear/vambrace_right_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "vambrace_right_steel",
+      "slot": "vambrace_right",
+      "rarity": "uncommon",
+      "icon": "gear/vambrace_right_steel.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "vambrace_right_shadow",
+      "slot": "vambrace_right",
+      "rarity": "epic",
+      "icon": "gear/vambrace_right_shadow.png",
+      "stats": { "defense": 5, "resistance": 2 }
+    },
+
+    {
+      "id": "belt_leather",
+      "slot": "belt",
+      "rarity": "common",
+      "icon": "gear/belt_leather.png",
+      "stats": { "health": 5 }
+    },
+    {
+      "id": "belt_iron",
+      "slot": "belt",
+      "rarity": "uncommon",
+      "icon": "gear/belt_iron.png",
+      "stats": { "health": 10 }
+    },
+    {
+      "id": "belt_void",
+      "slot": "belt",
+      "rarity": "epic",
+      "icon": "gear/belt_void.png",
+      "stats": { "health": 15, "resistance": 3 }
+    },
+
+    {
+      "id": "cuisse_left_iron",
+      "slot": "cuisse_left",
+      "rarity": "uncommon",
+      "icon": "gear/cuisse_left_iron.png",
+      "stats": { "defense": 4 }
+    },
+    {
+      "id": "cuisse_left_shadow",
+      "slot": "cuisse_left",
+      "rarity": "epic",
+      "icon": "gear/cuisse_left_shadow.png",
+      "stats": { "defense": 6, "resistance": 2 }
+    },
+    {
+      "id": "cuisse_left_void",
+      "slot": "cuisse_left",
+      "rarity": "legendary",
+      "icon": "gear/cuisse_left_void.png",
+      "stats": { "defense": 8, "resistance": 4 }
+    },
+
+    {
+      "id": "cuisse_right_iron",
+      "slot": "cuisse_right",
+      "rarity": "uncommon",
+      "icon": "gear/cuisse_right_iron.png",
+      "stats": { "defense": 4 }
+    },
+    {
+      "id": "cuisse_right_shadow",
+      "slot": "cuisse_right",
+      "rarity": "epic",
+      "icon": "gear/cuisse_right_shadow.png",
+      "stats": { "defense": 6, "resistance": 2 }
+    },
+    {
+      "id": "cuisse_right_void",
+      "slot": "cuisse_right",
+      "rarity": "legendary",
+      "icon": "gear/cuisse_right_void.png",
+      "stats": { "defense": 8, "resistance": 4 }
+    },
+
+    {
+      "id": "knee_piece_steel",
+      "slot": "knee_piece",
+      "rarity": "uncommon",
+      "icon": "gear/knee_piece_steel.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "knee_piece_shadow",
+      "slot": "knee_piece",
+      "rarity": "epic",
+      "icon": "gear/knee_piece_shadow.png",
+      "stats": { "defense": 5 }
+    },
+    {
+      "id": "knee_piece_void",
+      "slot": "knee_piece",
+      "rarity": "legendary",
+      "icon": "gear/knee_piece_void.png",
+      "stats": { "defense": 7, "resistance": 3 }
+    },
+
+    {
+      "id": "jambeau_iron",
+      "slot": "jambeau",
+      "rarity": "uncommon",
+      "icon": "gear/jambeau_iron.png",
+      "stats": { "defense": 4 }
+    },
+    {
+      "id": "jambeau_shadowsteel",
+      "slot": "jambeau",
+      "rarity": "epic",
+      "icon": "gear/jambeau_shadowsteel.png",
+      "stats": { "defense": 7, "resistance": 2 }
+    },
+    {
+      "id": "jambeau_void",
+      "slot": "jambeau",
+      "rarity": "legendary",
+      "icon": "gear/jambeau_void.png",
+      "stats": { "defense": 9, "resistance": 4 }
+    },
+
+    {
+      "id": "solleret_leather",
+      "slot": "solleret",
+      "rarity": "common",
+      "icon": "gear/solleret_leather.png",
+      "stats": { "defense": 1 }
+    },
+    {
+      "id": "solleret_iron",
+      "slot": "solleret",
+      "rarity": "uncommon",
+      "icon": "gear/solleret_iron.png",
+      "stats": { "defense": 3 }
+    },
+    {
+      "id": "solleret_voidforged",
+      "slot": "solleret",
+      "rarity": "legendary",
+      "icon": "gear/solleret_voidforged.png",
+      "stats": { "defense": 6, "resistance": 3 }
+    },
+
+    {
+      "id": "conan_the_slayer",
+      "slot": "sword",
+      "rarity": "legendary",
+      "icon": "gear/conan_the_slayer.png",
+      "stats": { "power": 24, "crit": 12, "speed": 4 }
+    },
+    {
+      "id": "zelda_sword_destiny",
+      "slot": "sword",
+      "rarity": "legendary",
+      "icon": "gear/zelda_sword_destiny.png",
+      "stats": { "power": 20, "crit": 8, "speed": 6 }
+    }
+  ]
+}

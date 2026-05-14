@@ -1,0 +1,712 @@
+Overlay1 Block 1
+
+// mapOverlay1.js
+// Handles canvas setup, input, resize, and camera control for the flat world map.
+// Works with: ui/core/worldMapEngine.js
+
+window.MapOverlay = window.MapOverlay || {};
+
+(function (M, WME) {
+
+    // ============================================================
+    // CANVAS + CONTEXT
+    // ============================================================
+    M.canvas = null;
+    M.ctx = null;
+
+    M.width = 0;
+    M.height = 0;
+
+    // ============================================================
+    // INPUT STATE
+    // ============================================================
+    M.isDragging = false;
+    M.lastMouseX = 0;
+    M.lastMouseY = 0;
+
+    // ============================================================
+    // INITIALIZE CANVAS
+    // ============================================================
+    M.initCanvas = function () {
+
+        M.canvas = document.getElementById("mapOverlayCanvas");
+        M.ctx = M.canvas.getContext("2d");
+
+        M.handleResize(true);
+
+        // Mouse events
+        M.canvas.addEventListener("mousedown", M.onMouseDown);
+        M.canvas.addEventListener("mousemove", M.onMouseMove);
+        M.canvas.addEventListener("mouseup", M.onMouseUp);
+        M.canvas.addEventListener("mouseleave", M.onMouseUp);
+
+        // Zoom
+        M.canvas.addEventListener("wheel", M.onMouseWheel, { passive: false });
+
+        // Resize
+        window.addEventListener("resize", () => M.handleResize(false));
+    };
+
+    // ============================================================
+    // RESIZE HANDLING
+    // ============================================================
+    M.handleResize = function (resetCamera) {
+
+        M.width = window.innerWidth;
+        M.height = window.innerHeight;
+
+        M.canvas.width = M.width;
+        M.canvas.height = M.height;
+
+        if (resetCamera) {
+            WME.cameraX = WME.CENTER_X;
+            WME.cameraY = WME.CENTER_Y;
+            WME.zoom = 0.35;
+        }
+    };
+
+    // ============================================================
+    // MOUSE INPUT
+    // ============================================================
+    M.onMouseDown = function (e) {
+        M.isDragging = true;
+        M.lastMouseX = e.clientX;
+        M.lastMouseY = e.clientY;
+    };
+
+    M.onMouseMove = function (e) {
+        if (!M.isDragging) return;
+
+        const dx = e.clientX - M.lastMouseX;
+        const dy = e.clientY - M.lastMouseY;
+
+        WME.panCamera(dx, dy);
+
+        M.lastMouseX = e.clientX;
+        M.lastMouseY = e.clientY;
+    };
+
+    M.onMouseUp = function () {
+        M.isDragging = false;
+    };
+
+    M.onMouseWheel = function (e) {
+        e.preventDefault();
+        WME.adjustZoom(e.deltaY, e.clientX, e.clientY, M.canvas);
+    };
+
+    // ============================================================
+    // PUBLIC INIT (called by overlay.js)
+    // ============================================================
+    M.init = function () {
+        WME.init();      // generate seats + nodes
+        M.initCanvas();  // setup canvas + input
+    };
+
+})(window.MapOverlay, window.WorldMapEngine);
+
+
+
+Overlay2 Block2
+
+// mapOverlay2.js
+// Render loop + drawing for the flat world map.
+// Works with: worldMapEngine.js and mapOverlay1.js
+
+window.MapOverlay = window.MapOverlay || {};
+
+(function (M, WME) {
+
+    // ============================================================
+    // RENDER LOOP
+    // ============================================================
+    M.lastFrameTime = 0;
+
+    M.startRenderLoop = function () {
+        requestAnimationFrame(M.renderFrame);
+    };
+
+    M.renderFrame = function (timestamp) {
+        const dt = timestamp - M.lastFrameTime;
+        M.lastFrameTime = timestamp;
+
+        M.draw(dt);
+
+        requestAnimationFrame(M.renderFrame);
+    };
+
+    // ============================================================
+    // DRAW EVERYTHING
+    // ============================================================
+    M.draw = function (dt) {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        if (!ctx) return;
+
+        // Clear screen
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Draw world background
+        M.drawWorldBackground();
+
+        // Draw land nodes
+        M.drawLandNodes();
+
+        // Draw seats (staggered rings)
+        M.drawSeats();
+
+        // Draw throne
+        M.drawThrone();
+
+        // Draw world clock
+        M.drawClock(dt);
+    };
+
+    // ============================================================
+    // WORLD BACKGROUND
+    // ============================================================
+    M.drawWorldBackground = function () {
+        const ctx = M.ctx;
+        ctx.save();
+
+        // Simple dark gradient background
+        const grad = ctx.createLinearGradient(0, 0, 0, M.canvas.height);
+        grad.addColorStop(0, "#0d0d12");
+        grad.addColorStop(1, "#1a1a22");
+
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, M.canvas.width, M.canvas.height);
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // DRAW LAND NODES
+    // ============================================================
+    M.drawLandNodes = function () {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        ctx.save();
+        ctx.fillStyle = "rgba(180, 180, 200, 0.25)";
+
+        const r = 3 * WME.zoom; // scale node size with zoom
+
+        for (const node of WME.landNodes) {
+            const p = WME.worldToScreen(node.x, node.y, canvas);
+
+            // Skip if off-screen
+            if (p.x < -20 || p.x > canvas.width + 20) continue;
+            if (p.y < -20 || p.y > canvas.height + 20) continue;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // DRAW SEATS (STAGGERED RINGS)
+    // ============================================================
+    M.drawSeats = function () {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        ctx.save();
+
+        for (const seat of WME.seats) {
+
+            const p = WME.worldToScreen(seat.x, seat.y, canvas);
+
+            // Skip off-screen
+            if (p.x < -50 || p.x > canvas.width + 50) continue;
+            if (p.y < -50 || p.y > canvas.height + 50) continue;
+
+            // Seat color
+            if (seat.rank === "warlord") {
+                ctx.fillStyle = "rgba(255, 200, 80, 0.95)";
+            } else {
+                ctx.fillStyle = "rgba(120, 160, 255, 0.85)";
+            }
+
+            const r = seat.rank === "warlord"
+                ? 14 * WME.zoom
+                : 8 * WME.zoom;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // DRAW THRONE (CENTER)
+    // ============================================================
+    M.drawThrone = function () {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        const p = WME.worldToScreen(WME.CENTER_X, WME.CENTER_Y, canvas);
+
+        ctx.save();
+
+        // Throne glow
+        const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, 200 * WME.zoom);
+        glow.addColorStop(0, "rgba(255, 220, 120, 0.35)");
+        glow.addColorStop(1, "rgba(255, 220, 120, 0)");
+
+        ctx.fillStyle = glow;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 200 * WME.zoom, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Throne core
+        ctx.fillStyle = "rgba(255, 220, 120, 1)";
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 20 * WME.zoom, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // WORLD CLOCK
+    // ============================================================
+    M.currentDay = 1;
+    M.timeAccumulator = 0;
+
+    M.drawClock = function (dt) {
+        M.timeAccumulator += dt;
+
+        // Advance day every 5 seconds (placeholder)
+        if (M.timeAccumulator > 5000) {
+            M.currentDay++;
+            M.timeAccumulator = 0;
+        }
+
+        const ctx = M.ctx;
+
+        ctx.save();
+        ctx.fillStyle = "white";
+        ctx.font = "20px Cinzel, serif";
+        ctx.fillText("Day " + M.currentDay, 20, 40);
+        ctx.restore();
+    };
+
+})(window.MapOverlay, window.WorldMapEngine);
+
+overlay3 block 3
+
+ // mapOverlay3.js
+// Handles player icon, seat highlighting, node highlighting, and border rendering.
+// Works with: worldMapEngine.js, mapOverlay1.js, mapOverlay2.js
+
+window.MapOverlay = window.MapOverlay || {};
+
+(function (M, WME) {
+
+    // ============================================================
+    // PLAYER ICON
+    // ============================================================
+    M.player = {
+        x: WME.CENTER_X + 300,   // placeholder starting position
+        y: WME.CENTER_Y + 300,
+        color: "rgba(80, 255, 120, 1)"
+    };
+
+    M.drawPlayer = function () {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        const p = WME.worldToScreen(M.player.x, M.player.y, canvas);
+
+        ctx.save();
+
+        // Glow
+        const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, 60 * WME.zoom);
+        glow.addColorStop(0, "rgba(80, 255, 120, 0.4)");
+        glow.addColorStop(1, "rgba(80, 255, 120, 0)");
+
+        ctx.fillStyle = glow;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 60 * WME.zoom, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Core
+        ctx.fillStyle = M.player.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 10 * WME.zoom, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // HIGHLIGHTED SEAT (set by mapOverlay4.js)
+    // ============================================================
+    M.highlightedSeat = null;
+
+    M.drawHighlightedSeat = function () {
+        if (!M.highlightedSeat) return;
+
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        const seat = M.highlightedSeat;
+        const p = WME.worldToScreen(seat.x, seat.y, canvas);
+
+        ctx.save();
+
+        ctx.strokeStyle = "rgba(255, 255, 120, 0.9)";
+        ctx.lineWidth = 4 * WME.zoom;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 22 * WME.zoom, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // HIGHLIGHTED NODE (set by mapOverlay4.js)
+    // ============================================================
+    M.highlightedNode = null;
+
+    M.drawHighlightedNode = function () {
+        if (!M.highlightedNode) return;
+
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        const node = M.highlightedNode;
+        const p = WME.worldToScreen(node.x, node.y, canvas);
+
+        ctx.save();
+
+        ctx.strokeStyle = "rgba(255, 180, 180, 0.9)";
+        ctx.lineWidth = 3 * WME.zoom;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 12 * WME.zoom, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // BORDERS (placeholder for future region/faction borders)
+    // ============================================================
+    M.borders = []; // future: load from data/world/regions.json
+
+    M.drawBorders = function () {
+        const ctx = M.ctx;
+        const canvas = M.canvas;
+
+        ctx.save();
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.15)";
+        ctx.lineWidth = 2 * WME.zoom;
+
+        for (const border of M.borders) {
+            ctx.beginPath();
+
+            for (let i = 0; i < border.points.length; i++) {
+                const p = WME.worldToScreen(border.points[i].x, border.points[i].y, canvas);
+
+                if (i === 0) ctx.moveTo(p.x, p.y);
+                else ctx.lineTo(p.x, p.y);
+            }
+
+            ctx.stroke();
+        }
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // PUBLIC DRAW LAYER (called by mapOverlay2.js)
+    // ============================================================
+    M.drawLayer3 = function () {
+        M.drawBorders();
+        M.drawPlayer();
+        M.drawHighlightedSeat();
+        M.drawHighlightedNode();
+    };
+
+})(window.MapOverlay, window.WorldMapEngine);
+
+
+overlay4 block 4
+
+// mapOverlay4.js – Hover, selection, other players, API, overrides (module 4 of 4)
+
+window.MapOverlay = window.MapOverlay || {};
+
+(function (M) {
+
+    // ============================================================
+    // ⭐ HOVER + SELECTION SYSTEM
+    // ============================================================
+    M.hoveredNode = null;
+    M.selectedNode = null;
+
+    // Attach events AFTER canvas exists
+    requestAnimationFrame(() => {
+        if (!M.canvas) return;
+
+        M.canvas.addEventListener("mousemove", function (evt) {
+
+            const rect = M.canvas.getBoundingClientRect();
+            const sx = evt.clientX - rect.left;
+            const sy = evt.clientY - rect.top;
+
+            const world = M.screenToWorld(sx, sy);
+            M.hoveredNode = M.findNearestLandNode(world.x, world.y);
+        });
+
+        M.canvas.addEventListener("click", function (evt) {
+
+            const rect = M.canvas.getBoundingClientRect();
+            const sx = evt.clientX - rect.left;
+            const sy = evt.clientY - rect.top;
+
+            const world = M.screenToWorld(sx, sy);
+            const clicked = M.findNearestLandNode(world.x, world.y);
+
+            if (clicked) {
+
+                M.selectedNode = clicked;
+
+                // Teleport player if engine is available
+                if (window.PlayerPlacementEngine && GameEngine.state.player) {
+
+                    PlayerPlacementEngine.handleTeleportToTile(
+                        GameEngine.state.player,
+                        clicked.id
+                    );
+
+                    M.updateTerritoryBorders();
+                    M.panCameraTo(clicked.x, clicked.y);
+                }
+            }
+        });
+    });
+
+    M.drawHoverHighlight = function () {
+
+        if (!M.hoveredNode) return;
+
+        const ctx = M.ctx;
+        const r = M.worldRadius * 0.012;
+
+        ctx.save();
+        ctx.strokeStyle = "rgba(200, 160, 255, 0.6)";
+        ctx.lineWidth = M.worldRadius * 0.002;
+
+        ctx.beginPath();
+        ctx.arc(M.hoveredNode.x, M.hoveredNode.y, r, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+    };
+
+    M.drawSelectionRing = function () {
+
+        if (!M.selectedNode) return;
+
+        const ctx = M.ctx;
+        const pulse = 0.85 + 0.15 * Math.sin(Date.now() / 250);
+        const r = M.worldRadius * 0.018 * pulse;
+
+        ctx.save();
+
+        ctx.strokeStyle = "rgba(180, 120, 255, 0.9)";
+        ctx.lineWidth = M.worldRadius * 0.003;
+
+        ctx.beginPath();
+        ctx.arc(M.selectedNode.x, M.selectedNode.y, r, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // ⭐ OTHER PLAYERS
+    // ============================================================
+    M.otherPlayers = [];
+
+    M.setOtherPlayers = function (players) {
+        M.otherPlayers = players.map(p => ({ ...p }));
+    };
+
+    M.updateOtherPlayer = function (playerObj) {
+
+        const idx = M.otherPlayers.findIndex(p => p.id === playerObj.id);
+
+        if (idx >= 0) {
+            M.otherPlayers[idx] = { ...playerObj };
+        } else {
+            M.otherPlayers.push({ ...playerObj });
+        }
+    };
+
+    M.drawOtherPlayers = function () {
+
+        const ctx = M.ctx;
+
+        if (!M.otherPlayers.length) return;
+
+        ctx.save();
+
+        for (const p of M.otherPlayers) {
+
+            if (!p.tileId) continue;
+
+            const node = M.landNodes.find(n => n.id === p.tileId);
+            if (!node) continue;
+
+            const r = M.worldRadius * 0.010;
+
+            const gradient = ctx.createRadialGradient(
+                node.x, node.y, 0,
+                node.x, node.y, r * 2.2
+            );
+
+            gradient.addColorStop(0, "rgba(120, 60, 220, 0.8)");
+            gradient.addColorStop(1, "rgba(120, 60, 220, 0)");
+
+            ctx.fillStyle = gradient;
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, r * 2.2, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = "rgba(20, 20, 30, 1)";
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, r, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.strokeStyle = "rgba(160, 120, 255, 0.7)";
+            ctx.lineWidth = M.worldRadius * 0.002;
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, r * 1.3, 0, Math.PI * 2);
+            ctx.stroke();
+        }
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // ⭐ MAPOVERLAY API FOR PLAYERPLACEMENTENGINE
+    // ============================================================
+    M.getTileNode = function (tileId) {
+        return M.landNodes.find(n => n.id === tileId) || null;
+    };
+
+    M.getRandomFreeTile = function () {
+        const free = M.landNodes.filter(n => !n.occupied);
+        if (free.length === 0) return null;
+        return free[Math.floor(Math.random() * free.length)];
+    };
+
+    M.occupyTile = function (tileId, houseId = null) {
+
+        const node = M.landNodes.find(n => n.id === tileId);
+        if (!node) return;
+
+        node.occupied = true;
+        node.houseId = houseId;
+    };
+
+    M.vacateTile = function (tileId) {
+
+        const node = M.landNodes.find(n => n.id === tileId);
+        if (!node) return;
+
+        node.occupied = false;
+        node.houseId = null;
+    };
+
+    M.setPlayerTile = function (tileId, houseId = null) {
+
+        M.playerTileId = tileId;
+
+        const node = M.landNodes.find(n => n.id === tileId);
+        if (node) {
+            node.occupied = true;
+            node.houseId = houseId;
+        }
+    };
+
+    M._setLandNodes = function (nodes) {
+        M.landNodes = nodes;
+    };
+
+    // ============================================================
+    // ⭐ FIND NEAREST LAND NODE
+    // ============================================================
+    M.findNearestLandNode = function (wx, wy) {
+
+        let best = null;
+        let bestDist = Infinity;
+
+        for (const node of M.landNodes) {
+
+            const dx = wx - node.x;
+            const dy = wy - node.y;
+            const dist = dx * dx + dy * dy;
+
+            if (dist < bestDist) {
+                bestDist = dist;
+                best = node;
+            }
+        }
+
+        return best;
+    };
+
+    // ============================================================
+    // ⭐ RENDER LOOP OVERRIDE (inject new systems)
+    // ============================================================
+    const _oldRenderThroneWorld = M.renderThroneWorld;
+
+    M.renderThroneWorld = function (now) {
+
+        const ctx = M.ctx;
+
+        ctx.save();
+
+        M.updateCameraPan(now || performance.now());
+
+        _oldRenderThroneWorld();
+
+        M.drawLandNodes();
+        M.drawHoverHighlight();
+        M.drawSelectionRing();
+        M.drawTerritoryBorders();
+        M.drawOtherPlayers();
+        M.drawPlayerIcon();
+
+        ctx.restore();
+    };
+
+    // ============================================================
+    // ⭐ INITIALIZE LAND NODES AFTER MAP INIT
+    // ============================================================
+    const _oldInit = M.init;
+
+    M.init = async function (resetCamera = true) {
+
+        await _oldInit(resetCamera);
+
+        if (M.landNodes.length === 0) {
+            M.generateLandNodes();
+            M.updateTerritoryBorders();
+        }
+    };
+
+})(window.MapOverlay);
+

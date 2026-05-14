@@ -1,0 +1,117 @@
+{
+  "id": "RACE_HIGH_ELF",
+  "name": "High Elf",
+  "portrait": "high_elf_hero.png",
+
+  "description": "Elegant masters of pure arcane power, renowned for precision, speed, and magical supremacy.",
+  "identity": "High‑speed, high‑magic race with exceptional accuracy, powerful spellcasting, and fragile defenses.",
+
+  "specialAbilities": [
+    "Arcane Mastery – Increased spell damage and accuracy.",
+    "Mana Flow – Regenerates a small amount of mana each round.",
+    "Ethereal Step – Chance to evade attacks through brief phasing."
+  ],
+
+  "passiveTraits": [
+    "Arcane Affinity",
+    "Keen Focus",
+    "Ethereal Grace"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "high_elf_t1",
+      "name": "Arcane Initiate",
+      "category": "infantry",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 8,
+        "defense": 7,
+        "speed": 11,
+        "magicPower": 10,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 60,
+        "mana": 16
+      },
+      "lore": "Young High Elves trained from childhood in the fundamentals of arcane combat and precision spellwork."
+    },
+
+    "tier2": {
+      "id": "high_elf_t2",
+      "name": "Spellbow Ranger",
+      "category": "ranged",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 20,
+        "defense": 10,
+        "speed": 15,
+        "magicPower": 12,
+        "morale": 18
+      },
+      "trainCost": {
+        "gold": 150,
+        "mana": 30
+      },
+      "lore": "Elite archers who infuse arrows with arcane energy, striking with unmatched speed and precision."
+    },
+
+    "tier3": {
+      "id": "high_elf_t3",
+      "name": "Sunspire Magus",
+      "category": "caster",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 10,
+        "defense": 12,
+        "speed": 13,
+        "magicPower": 34,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 210,
+        "mana": 85
+      },
+      "lore": "Powerful mages who channel pure arcane radiance, overwhelming foes with blinding bursts of magic."
+    },
+
+    "tier4": {
+      "id": "high_elf_t4",
+      "name": "Starcrest Duelist",
+      "category": "heavy",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 28,
+        "defense": 22,
+        "speed": 13,
+        "magicPower": 20,
+        "morale": 26
+      },
+      "trainCost": {
+        "gold": 350,
+        "mana": 100
+      },
+      "lore": "Swift, magically enhanced warriors who blend swordplay and spellcraft into a deadly, fluid dance."
+    },
+
+    "mythic": {
+      "id": "high_elf_mythic",
+      "name": "Archon of the Radiant Spire",
+      "category": "mythic",
+      "element": "arcane",
+      "baseStats": {
+        "attack": 34,
+        "defense": 32,
+        "speed": 16,
+        "magicPower": 46,
+        "morale": 34
+      },
+      "trainCost": {
+        "gold": 960,
+        "mana": 300
+      },
+      "lore": "A transcendent High Elf who commands pure arcane brilliance, reshaping the battlefield with radiant power."
+    }
+  }
+}

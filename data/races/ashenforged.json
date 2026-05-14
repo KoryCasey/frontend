@@ -1,0 +1,117 @@
+{
+  "id": "RACE_ASHENFORGED",
+  "name": "Ashenforged",
+  "portrait": "ashenforged_hero.png",
+
+  "description": "Warriors born from volcanic flame and hardened ash.",
+  "identity": "Aggressive frontline race with fire‑based abilities.",
+
+  "specialAbilities": [
+    "Molten Blood – Returns minor fire damage to attackers.",
+    "Cinder Surge – Attack increases when army strength drops below 50%.",
+    "Lava Ward – Reduced damage from fire and heat‑based attacks."
+  ],
+
+  "passiveTraits": [
+    "Fire Affinity",
+    "Heat Resistance",
+    "Volcanic Endurance"
+  ],
+
+  "troops": {
+    "tier1": {
+      "id": "ashenforged_t1",
+      "name": "Cinder Acolyte",
+      "category": "infantry",
+      "element": "fire",
+      "baseStats": {
+        "attack": 10,
+        "defense": 8,
+        "speed": 6,
+        "magicPower": 4,
+        "morale": 10
+      },
+      "trainCost": {
+        "gold": 50,
+        "mana": 10
+      },
+      "lore": "Young warriors molded in volcanic ash, serving as the backbone of Ashenforged ranks."
+    },
+
+    "tier2": {
+      "id": "ashenforged_t2",
+      "name": "Flamebound Soldier",
+      "category": "infantry",
+      "element": "fire",
+      "baseStats": {
+        "attack": 18,
+        "defense": 14,
+        "speed": 7,
+        "magicPower": 6,
+        "morale": 14
+      },
+      "trainCost": {
+        "gold": 120,
+        "mana": 25
+      },
+      "lore": "Veteran fighters whose bodies radiate heat, capable of igniting their weapons in battle."
+    },
+
+    "tier3": {
+      "id": "ashenforged_t3",
+      "name": "Ashen Pyromancer",
+      "category": "caster",
+      "element": "fire",
+      "baseStats": {
+        "attack": 12,
+        "defense": 10,
+        "speed": 8,
+        "magicPower": 22,
+        "morale": 16
+      },
+      "trainCost": {
+        "gold": 180,
+        "mana": 60
+      },
+      "lore": "Masters of volcanic magic who channel molten fury into devastating ranged attacks."
+    },
+
+    "tier4": {
+      "id": "ashenforged_t4",
+      "name": "Volcanic Juggernaut",
+      "category": "heavy",
+      "element": "fire",
+      "baseStats": {
+        "attack": 26,
+        "defense": 30,
+        "speed": 5,
+        "magicPower": 10,
+        "morale": 20
+      },
+      "trainCost": {
+        "gold": 300,
+        "mana": 80
+      },
+      "lore": "Towering warriors encased in obsidian armor, shrugging off blows as if they were sparks."
+    },
+
+    "mythic": {
+      "id": "ashenforged_mythic",
+      "name": "Inferno Titan",
+      "category": "mythic",
+      "element": "fire",
+      "baseStats": {
+        "attack": 40,
+        "defense": 35,
+        "speed": 7,
+        "magicPower": 30,
+        "morale": 30
+      },
+      "trainCost": {
+        "gold": 800,
+        "mana": 200
+      },
+      "lore": "A colossal being of living flame and molten stone, feared across all realms."
+    }
+  }
+}
